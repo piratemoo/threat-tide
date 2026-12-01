@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:26:10Z",
+  "updatedAt": "2026-12-01T03:44:50Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -87,6 +87,34 @@
   ],
   "research": [
     {
+      "title": "What Do ARTEX Attacks Reveal About the Need for Runtime Security?",
+      "source": "Aqua Nautilus",
+      "sourceUrl": "https://www.aquasec.com/cloud-native-academy/aqua-research/",
+      "url": "https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/",
+      "summary": "TL;DR: ARTEX shows how AI is accelerating cyberattacks while security teams struggle to keep pace with vulnerability remediation. As attackers exploit weaknesses faster than organizations can fix them, runtime protection becomes essential. Aquasec enforces.",
+      "publishedAt": "2026-11-30T16:00:41Z",
+      "dayOffset": 0,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [],
+      "tags": []
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "source": "GitHub Security Lab",
+      "sourceUrl": "https://github.com/github/securitylab",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "summary": "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster,.",
+      "publishedAt": "2026-11-30T16:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [],
+      "tags": []
+    },
+    {
       "title": "What Two Million Canary Prompts Reveal About AI Supply Chain Security",
       "source": "Qualys Research",
       "sourceUrl": "https://blog.qualys.com/",
@@ -104,7 +132,7 @@
       ]
     },
     {
-      "title": "CVE-2026-123890 | VMware vCenter Directory Service Authentication Bypass Vulnerability",
+      "title": "CVE-2026-123890 | Technical Details",
       "source": "Horizon3 Attack Team",
       "sourceUrl": "https://x.com/Horizon3Attack",
       "url": "https://horizon3.ai/attack-research/vulnerabilities/cve-2026-123890/",
@@ -271,42 +299,6 @@
         "Webstack",
         "Auth Bypass"
       ]
-    },
-    {
-      "title": "ZDI-26-1154: Oracle Outside In Technology PNG File Parsing Integer Overflow Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1154/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious.",
-      "publishedAt": "2026-11-24T06:00:00Z",
-      "dayOffset": 6,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-91483"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1153: Oracle Outside In Technology BMP File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1153/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the.",
-      "publishedAt": "2026-11-24T06:00:00Z",
-      "dayOffset": 6,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-91459"
-      ],
-      "tags": [
-        "RCE"
-      ]
     }
   ],
   "vulns": [
@@ -317,37 +309,36 @@
       "category": "ssh",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/asvorg/CVE-2026-123158-SSHole-poc",
+      "pocUrl": "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "poc.py"
+          "Exploit/sshole.py"
         ],
         "attackFiles": [
-          "poc.py"
+          "Exploit/sshole.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-123157",
           "CVE-2026-123158"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "asvorg",
-      "researcherUrl": "https://github.com/asvorg",
+      "researcher": "alpha-bet-404",
+      "researcherUrl": "https://github.com/alpha-bet-404",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "6:36 PM CST",
-      "firstSeenAt": "2026-11-26T00:36:18Z",
+      "added": "6:18 PM CST",
+      "firstSeenAt": "2026-12-01T00:18:41Z",
       "language": "Python",
-      "summary": "A proof of concept python exploit for CVE-2026-123157 SSHole CVSS3.1 8.1 HIGH",
-      "technicalSummary": "A proof of concept python exploit for CVE-2026-123157 SSHole CVSS3.1 8.1 HIGH",
-      "breakdown": "A proof of concept python exploit for CVE-2026-123157 SSHole CVSS3.1 8.1 HIGH",
-      "whatBroke": "A proof of concept python exploit for CVE-2026-123157 SSHole CVSS3.1 8.1 HIGH",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at asvorg/CVE-2026-123158-SSHole-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/asvorg/CVE-2026-123158-SSHole-poc\ncd CVE-2026-123158-SSHole-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Exploit for SSHole (), an authentication bypass flaw where sending an overly long password string during login allows command execution on vulnerable targets.",
+      "technicalSummary": "Exploit for SSHole (), an authentication bypass flaw where sending an overly long password string during login allows command execution on vulnerable targets.",
+      "breakdown": "Exploit for SSHole (), an authentication bypass flaw where sending an overly long password string during login allows command execution on vulnerable targets.",
+      "whatBroke": "Exploit for SSHole (), an authentication bypass flaw where sending an overly long password string during login allows command execution on vulnerable targets.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at alpha-bet-404/SSHole-CVE-2026-123158-Exploit.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit\ncd SSHole-CVE-2026-123158-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed OpenSSH",
         "credential access from service context",
@@ -363,11 +354,11 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 5,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
-          "https://github.com/asvorg/CVE-2026-123158-SSHole-poc"
+          "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit"
         ],
         [
           "Vendor Advisory",
@@ -449,77 +440,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-119977",
-      "title": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/googlesky/CVE-2026-119977",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "exploit/exploit.py",
-          "lab/harness-guard.py",
-          "lab/harness-vuln.py",
-          "lab/service.py",
-          "poc/poc.py",
-          "run-lab.sh"
-        ],
-        "attackFiles": [
-          "exploit/exploit.py",
-          "poc/poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-119977"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "googlesky",
-      "researcherUrl": "https://github.com/googlesky",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "6:30 AM CST",
-      "firstSeenAt": "2026-11-26T12:30:10Z",
-      "language": "Python",
-      "summary": "WordPress Core 4.7-7.1.3: a TOCTOU race in the core upgrade window lets an unauthenticated attacker run a staged installer for RCE. Fixed in 7.1.4; CISA KEV and actively exploited. Differential: RCE on vuln, refused on fixed",
-      "technicalSummary": "WordPress Core 4.7-7.1.3: a TOCTOU race in the core upgrade window lets an unauthenticated attacker run a staged installer for RCE. Fixed in 7.1.4; CISA KEV and actively exploited. Differential: RCE on vuln, refused on fixed",
-      "breakdown": "WordPress Core 4.7-7.1.3: a TOCTOU race in the core upgrade window lets an unauthenticated attacker run a staged installer for RCE. Fixed in 7.1.4; CISA KEV and actively exploited. Differential: RCE on vuln, refused on fixed",
-      "whatBroke": "WordPress Core 4.7-7.1.3: a TOCTOU race in the core upgrade window lets an unauthenticated attacker run a staged installer for RCE. Fixed in 7.1.4; CISA KEV and actively exploited. Differential: RCE on vuln, refused on fixed",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-119977.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-119977\ncd CVE-2026-119977\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed WordPress Core",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 4,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/googlesky/CVE-2026-119977"
-        ],
-        [
-          "Vendor Advisory",
-          "https://wordpress.org/news/2026/10/wordpress-7-1-4"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-109619",
       "title": "PHP Stale Internal Request-State Vulnerability",
       "ecosystem": "linux",
@@ -593,6 +513,80 @@
       ]
     },
     {
+      "cve": "CVE-2026-132165",
+      "title": "Drupal Core Remote Code Execution Vulnerability",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/lxdwnpiper/CVE-2026-132165-Drupal",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "check-exposure.sh",
+          "cleanup.sh",
+          "cve-2026-132165.py",
+          "dbproxy/proxy.py",
+          "demo.sh",
+          "docker-compose.yml",
+          "exploit.py",
+          "fetch-sources.sh"
+        ],
+        "attackFiles": [
+          "check-exposure.sh",
+          "cve-2026-132165.py",
+          "exploit.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-132165"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "lxdwnpiper",
+      "researcherUrl": "https://github.com/lxdwnpiper",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "1:42 PM CST",
+      "firstSeenAt": "2026-11-25T19:42:57Z",
+      "language": "Python",
+      "summary": "Drupal POC RCE",
+      "technicalSummary": "Drupal POC RCE",
+      "breakdown": "Drupal POC RCE",
+      "whatBroke": "Drupal POC RCE",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at lxdwnpiper/CVE-2026-132165-Drupal.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/lxdwnpiper/CVE-2026-132165-Drupal\ncd CVE-2026-132165-Drupal\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed Core",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "RCE",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 84,
+      "dayOffset": 5,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/lxdwnpiper/CVE-2026-132165-Drupal"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.drupal.org/sa-core-2026-017"
+        ]
+      ]
+    },
+    {
       "cve": "CVE-2026-88771",
       "title": "Citrix NetScaler Improper Input Validation Vulnerability",
       "ecosystem": "cloud",
@@ -653,472 +647,6 @@
         [
           "Vendor Advisory",
           "https://community.citrix.com/techzone-blogs/110_security-updates/netscaler-adc-and-netscaler-gateway-security-bulletin-for-cve-2026-88771-through-cve-2026-88778"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-132165",
-      "title": "Drupal Core Remote Code Execution Vulnerability",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/seguridadentrerios/CVE-2026-132165",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "cve_2026_132165_poc.py",
-          "verify_cve_2026_132165.sh"
-        ],
-        "attackFiles": [
-          "cve_2026_132165_poc.py",
-          "verify_cve_2026_132165.sh"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-132165"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "seguridadentrerios",
-      "researcherUrl": "https://github.com/seguridadentrerios",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "6:43 AM CST",
-      "firstSeenAt": "2026-11-27T12:43:05Z",
-      "language": "Python",
-      "summary": "Verificador PoC de (Fail2Install, Drupal core SA-CORE-2026-017)",
-      "technicalSummary": "Verificador PoC de (Fail2Install, Drupal core SA-CORE-2026-017)",
-      "breakdown": "Verificador PoC de (Fail2Install, Drupal core SA-CORE-2026-017)",
-      "whatBroke": "Verificador PoC de (Fail2Install, Drupal core SA-CORE-2026-017)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at seguridadentrerios/CVE-2026-132165.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/seguridadentrerios/CVE-2026-132165\ncd CVE-2026-132165\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed Core",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 84,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/seguridadentrerios/CVE-2026-132165"
-        ],
-        [
-          "Vendor Advisory",
-          "https://www.drupal.org/sa-core-2026-017"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-120705",
-      "title": "OSGeo GeoServer XML Injection Vulnerability",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-      "pocValidation": {
-        "valid": true,
-        "score": 6,
-        "codeFiles": [
-          "geoserver_preauth_rce.py",
-          "payload-src/CommandTranslet.java",
-          "payload-src/GeneratePayload.java"
-        ],
-        "attackFiles": [
-          "geoserver_preauth_rce.py",
-          "payload-src/CommandTranslet.java",
-          "payload-src/GeneratePayload.java"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-120705",
-          "CVE-2026-129242",
-          "CVE-2026-129243",
-          "CVE-2026-129244",
-          "CVE-2026-129245"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Crypto-Cat",
-      "researcherUrl": "https://github.com/Crypto-Cat",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:26 AM CST",
-      "firstSeenAt": "2026-11-30T11:26:10Z",
-      "language": "Python",
-      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS.",
-      "technicalSummary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS.",
-      "breakdown": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS.",
-      "whatBroke": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Crypto-Cat/geoserver-unauth-rce-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Crypto-Cat/geoserver-unauth-rce-poc\ncd geoserver-unauth-rce-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed GeoServer",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc"
-        ],
-        [
-          "Vendor Advisory",
-          "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-129243",
-      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-      "pocValidation": {
-        "valid": true,
-        "score": 6,
-        "codeFiles": [
-          "geoserver_preauth_rce.py",
-          "payload-src/CommandTranslet.java",
-          "payload-src/GeneratePayload.java"
-        ],
-        "attackFiles": [
-          "geoserver_preauth_rce.py",
-          "payload-src/CommandTranslet.java",
-          "payload-src/GeneratePayload.java"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-120705",
-          "CVE-2026-129242",
-          "CVE-2026-129243",
-          "CVE-2026-129244",
-          "CVE-2026-129245"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Crypto-Cat",
-      "researcherUrl": "https://github.com/Crypto-Cat",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:26 AM CST",
-      "firstSeenAt": "2026-11-30T11:26:10Z",
-      "language": "Python",
-      "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed.",
-      "technicalSummary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed.",
-      "breakdown": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed.",
-      "whatBroke": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Crypto-Cat/geoserver-unauth-rce-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Crypto-Cat/geoserver-unauth-rce-poc\ncd geoserver-unauth-rce-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed GeoServer",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc"
-        ],
-        [
-          "Vendor Advisory",
-          "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-135202",
-      "title": "PoC for CVE-2026-135202 \u2014 WP Connect Unauthenticated RCE via PHP Object Injection (CVSS 9.8)",
-      "ecosystem": "web",
-      "category": "adcs",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/cveForge/CVE-2026-135202",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-135202"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "cveForge",
-      "researcherUrl": "https://github.com/cveForge",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "9:08 AM CST",
-      "firstSeenAt": "2026-11-24T15:08:49Z",
-      "language": "Python",
-      "summary": "PoC for \u2014 WP Connect Unauthenticated RCE via PHP Object Injection (CVSS 9.8)",
-      "technicalSummary": "PoC for \u2014 WP Connect Unauthenticated RCE via PHP Object Injection (CVSS 9.8)",
-      "breakdown": "PoC for \u2014 WP Connect Unauthenticated RCE via PHP Object Injection (CVSS 9.8)",
-      "whatBroke": "PoC for \u2014 WP Connect Unauthenticated RCE via PHP Object Injection (CVSS 9.8)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at cveForge/CVE-2026-135202.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/cveForge/CVE-2026-135202\ncd CVE-2026-135202\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "identity escalation or relay path",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "ADCS",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 75,
-      "dayOffset": 6,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/cveForge/CVE-2026-135202"
-        ],
-        [
-          "Vendor Advisory",
-          "https://plugins.trac.wordpress.org/browser/add-on-cf7-for-airtable/tags/2.5.4/includes/airwp-online.php#L258"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-61512",
-      "title": "command injection privilege escalation exploit",
-      "ecosystem": "linux",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Haitam-lazaar/veracrypt-checkfs-lpe",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "exploit/poc_checkfs_inject.c"
-        ],
-        "attackFiles": [
-          "exploit/poc_checkfs_inject.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-61512"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Haitam-lazaar",
-      "researcherUrl": "https://github.com/Haitam-lazaar",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:26 AM CST",
-      "firstSeenAt": "2026-11-30T11:26:10Z",
-      "language": "C",
-      "summary": "VeraCrypt Linux CoreService CheckFilesystem command injection local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "technicalSummary": "VeraCrypt Linux CoreService CheckFilesystem command injection local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "breakdown": "VeraCrypt Linux CoreService CheckFilesystem command injection local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "whatBroke": "VeraCrypt Linux CoreService CheckFilesystem command injection local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Haitam-lazaar/veracrypt-checkfs-lpe.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Haitam-lazaar/veracrypt-checkfs-lpe\ncd veracrypt-checkfs-lpe\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Webstack",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Haitam-lazaar/veracrypt-checkfs-lpe"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/Haitam-lazaar/veracrypt-checkfs-lpe"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-61513",
-      "title": "VeraCrypt Linux CoreService arbitrary chown local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "ecosystem": "linux",
-      "category": "webstack",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Haitam-lazaar/veracrypt-setfileowner-lpe",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "exploit/poc_pipe_inject.c"
-        ],
-        "attackFiles": [
-          "exploit/poc_pipe_inject.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-61513"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Haitam-lazaar",
-      "researcherUrl": "https://github.com/Haitam-lazaar",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:26 AM CST",
-      "firstSeenAt": "2026-11-30T11:26:10Z",
-      "language": "C",
-      "summary": "VeraCrypt Linux CoreService arbitrary chown local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "technicalSummary": "VeraCrypt Linux CoreService arbitrary chown local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "breakdown": "VeraCrypt Linux CoreService arbitrary chown local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "whatBroke": "VeraCrypt Linux CoreService arbitrary chown local privilege escalation (LPE) via unauthenticated pipe IPC.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Haitam-lazaar/veracrypt-setfileowner-lpe.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Haitam-lazaar/veracrypt-setfileowner-lpe\ncd veracrypt-setfileowner-lpe\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Webstack",
-        "Local LPE"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Haitam-lazaar/veracrypt-setfileowner-lpe"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/Haitam-lazaar/veracrypt-setfileowner-lpe"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-111357",
-      "title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-      "ecosystem": "web",
-      "category": "vpn-edge",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/cveForge/CVE-2026-111357",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-111357"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "cveForge",
-      "researcherUrl": "https://github.com/cveForge",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:26 AM CST",
-      "firstSeenAt": "2026-11-30T11:26:10Z",
-      "language": "Python",
-      "summary": "PoC for \u2014 Ivanti Connect Secure Path Traversal Zero-Day",
-      "technicalSummary": "PoC for \u2014 Ivanti Connect Secure Path Traversal Zero-Day",
-      "breakdown": "PoC for \u2014 Ivanti Connect Secure Path Traversal Zero-Day",
-      "whatBroke": "PoC for \u2014 Ivanti Connect Secure Path Traversal Zero-Day",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at cveForge/CVE-2026-111357.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/cveForge/CVE-2026-111357\ncd CVE-2026-111357\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed Connect Secure",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "VPN Edge",
-        "File Read",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/cveForge/CVE-2026-111357"
-        ],
-        [
-          "Vendor Advisory",
-          "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935?language=en_US"
         ]
       ]
     },
@@ -1188,177 +716,61 @@
       ]
     },
     {
-      "cve": "CVE-2026-120777",
-      "title": "PoC for CVE-2026-120777 \u2014 Azure MSI IMDS Incorrect AuthZ Token Disclosure (CVSS 7.1)",
-      "ecosystem": "cloud",
-      "category": "webstack",
-      "severity": "critical",
+      "cve": "CVE-2026-120435",
+      "title": "Netpbm before 11.02.30 xpmtoppm heap buffer overflow (CVE-2026-120435, CVSS 8.5): an unvalidated XPM.",
+      "ecosystem": "android",
+      "category": "mobile",
+      "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/cveForge/CVE-2026-120777",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-120435",
       "pocValidation": {
         "valid": true,
-        "score": 11,
+        "score": 12,
         "codeFiles": [
-          "poc.py"
+          "evidence/xpmtoppm-fixed.c",
+          "evidence/xpmtoppm-vuln.c",
+          "exploit/exploit.py",
+          "lab/build.sh",
+          "lab/service.py",
+          "lab/xpm.c",
+          "poc/exploit.py",
+          "poc/poc.py"
         ],
         "attackFiles": [
-          "poc.py"
+          "exploit/exploit.py",
+          "poc/exploit.py",
+          "poc/poc.py"
         ],
-        "hasUsage": false,
+        "hasUsage": true,
         "cveRefs": [
-          "CVE-2026-120777"
+          "CVE-2026-120435"
         ],
-        "language": "Python"
+        "language": "C"
       },
       "reliability": "reliable exploit",
-      "researcher": "cveForge",
-      "researcherUrl": "https://github.com/cveForge",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "10:26 AM CST",
-      "firstSeenAt": "2026-11-24T16:26:15Z",
-      "language": "Python",
-      "summary": "PoC for \u2014 Azure MSI IMDS Incorrect AuthZ Token Disclosure (CVSS 7.1)",
-      "technicalSummary": "PoC for \u2014 Azure MSI IMDS Incorrect AuthZ Token Disclosure (CVSS 7.1)",
-      "breakdown": "PoC for \u2014 Azure MSI IMDS Incorrect AuthZ Token Disclosure (CVSS 7.1)",
-      "whatBroke": "PoC for \u2014 Azure MSI IMDS Incorrect AuthZ Token Disclosure (CVSS 7.1)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at cveForge/CVE-2026-120777.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/cveForge/CVE-2026-120777\ncd CVE-2026-120777\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "Webstack",
-        "Session Theft"
-      ],
-      "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 6,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/cveForge/CVE-2026-120777"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-120777"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-135298",
-      "title": "PoC for CVE-2026-135298 \u2014 Convoy Portal API IDOR Cross-Tenant Endpoint Disclosure (CVSS 7.1)",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/cveForge/CVE-2026-135298",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-135298"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "cveForge",
-      "researcherUrl": "https://github.com/cveForge",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "10:26 AM CST",
-      "firstSeenAt": "2026-11-24T16:26:04Z",
-      "language": "Python",
-      "summary": "PoC for \u2014 Convoy Portal API IDOR Cross-Tenant Endpoint Disclosure (CVSS 7.1)",
-      "technicalSummary": "PoC for \u2014 Convoy Portal API IDOR Cross-Tenant Endpoint Disclosure (CVSS 7.1)",
-      "breakdown": "PoC for \u2014 Convoy Portal API IDOR Cross-Tenant Endpoint Disclosure (CVSS 7.1)",
-      "whatBroke": "PoC for \u2014 Convoy Portal API IDOR Cross-Tenant Endpoint Disclosure (CVSS 7.1)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at cveForge/CVE-2026-135298.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/cveForge/CVE-2026-135298\ncd CVE-2026-135298\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "Session Theft"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 6,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/cveForge/CVE-2026-135298"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/frain-dev/convoy/blob/v26.3.5/api/api.go#L718-L800"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-129039",
-      "title": "Tribulant Newsletters WordPress Deserialization RCE",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/cveForge/CVE-2026-129039",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-129039"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "cveForge",
-      "researcherUrl": "https://github.com/cveForge",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:26 AM CST",
-      "firstSeenAt": "2026-11-30T11:26:10Z",
-      "language": "Python",
-      "summary": "Tribulant Newsletters WordPress Deserialization RCE",
-      "technicalSummary": "Tribulant Newsletters WordPress Deserialization RCE",
-      "breakdown": "Tribulant Newsletters WordPress Deserialization RCE",
-      "whatBroke": "Tribulant Newsletters WordPress Deserialization RCE",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at cveForge/CVE-2026-129039.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/cveForge/CVE-2026-129039\ncd CVE-2026-129039\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "2:14 PM CST",
+      "firstSeenAt": "2026-11-30T20:14:13Z",
+      "language": "C",
+      "summary": "Netpbm before 11.02.30 xpmtoppm heap buffer overflow (CVSS 8.5): an unvalidated XPM characters-per-pixel value is copied into a fixed three-byte colorName array. ASan differential: vulnerable aborts with an OOB write, fixed.",
+      "technicalSummary": "Netpbm before 11.02.30 xpmtoppm heap buffer overflow (CVSS 8.5): an unvalidated XPM characters-per-pixel value is copied into a fixed three-byte colorName array. ASan differential: vulnerable aborts with an OOB write, fixed.",
+      "breakdown": "Netpbm before 11.02.30 xpmtoppm heap buffer overflow (CVSS 8.5): an unvalidated XPM characters-per-pixel value is copied into a fixed three-byte colorName array. ASan differential: vulnerable aborts with an OOB write, fixed.",
+      "whatBroke": "Netpbm before 11.02.30 xpmtoppm heap buffer overflow (CVSS 8.5): an unvalidated XPM characters-per-pixel value is copied into a fixed three-byte colorName array. ASan differential: vulnerable aborts with an OOB write, fixed.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-120435.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-120435\ncd CVE-2026-120435\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "credential access from service context",
         "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Web",
-        "Webstack",
+        "Android",
+        "Mobile",
         "RCE"
       ],
       "confidence": 98,
@@ -1367,11 +779,80 @@
       "links": [
         [
           "GitHub",
-          "https://github.com/cveForge/CVE-2026-129039"
+          "https://github.com/googlesky/CVE-2026-120435"
         ],
         [
           "Vendor Advisory",
-          "https://patchstack.com/database/wordpress/plugin/newsletters-lite/vulnerability/wordpress-newsletters-plugin-4-18-2-php-object-injection-vulnerability-2?_s_id=cve"
+          "https://sourceforge.net/p/netpbm/code/5336/"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-137907",
+      "title": "FFmpeg 3.0 before 8.1.3 boxblur heap buffer overflow (CVE-2026-137907): query_formats accepts 32-bit float.",
+      "ecosystem": "android",
+      "category": "mobile",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-137907",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "exploit/exploit.py",
+          "lab/build.sh",
+          "lab/service.py",
+          "lab/sweep.py",
+          "poc/exploit.py",
+          "poc/poc.py",
+          "run-lab.sh"
+        ],
+        "attackFiles": [
+          "exploit/exploit.py",
+          "poc/exploit.py",
+          "poc/poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-137907"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "1:09 PM CST",
+      "firstSeenAt": "2026-11-28T19:09:46Z",
+      "language": "Python",
+      "summary": "FFmpeg 3.0 before 8.1.3 boxblur heap buffer overflow (): query_formats accepts 32-bit float media while blur buffers hold 2 bytes per pixel. Differential ASan lab: 8.1.2 aborts with an OOB write, 8.1.3 rejects the format..",
+      "technicalSummary": "FFmpeg 3.0 before 8.1.3 boxblur heap buffer overflow (): query_formats accepts 32-bit float media while blur buffers hold 2 bytes per pixel. Differential ASan lab: 8.1.2 aborts with an OOB write, 8.1.3 rejects the format..",
+      "breakdown": "FFmpeg 3.0 before 8.1.3 boxblur heap buffer overflow (): query_formats accepts 32-bit float media while blur buffers hold 2 bytes per pixel. Differential ASan lab: 8.1.2 aborts with an OOB write, 8.1.3 rejects the format..",
+      "whatBroke": "FFmpeg 3.0 before 8.1.3 boxblur heap buffer overflow (): query_formats accepts 32-bit float media while blur buffers hold 2 bytes per pixel. Differential ASan lab: 8.1.2 aborts with an OOB write, 8.1.3 rejects the format..",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-137907.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-137907\ncd CVE-2026-137907\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Android",
+        "Mobile",
+        "Memory Corruption"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/googlesky/CVE-2026-137907"
+        ],
+        [
+          "Vendor Advisory",
+          "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/23658"
         ]
       ]
     },
@@ -1434,48 +915,182 @@
         [
           "GitHub",
           "https://github.com/qwecvw/ps5-unix"
+        ],
+        [
+          "Vendor Advisory",
+          "https://support.apple.com/en-us/127594"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-77873",
-      "title": "authentication bypass privilege escalation exploit",
-      "ecosystem": "windows",
-      "category": "webstack",
-      "severity": "critical",
+      "cve": "CVE-2026-99362",
+      "title": "Runtime-ASLR-resolved PoC for CVE-2026-99362, a pre-auth Linux nfsd NFSv4 heap overflow.",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/ForefrontITSecurityServices/CVE-2026-77882-CVE-2026-77873",
+      "pocUrl": "https://github.com/dinosn/CVE-2026-99362",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "LSU001-Exploit.cs",
-          "LSU001-Probe.cs"
+          "poc.py"
         ],
         "attackFiles": [
-          "LSU001-Exploit.cs"
+          "poc.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-77873",
-          "CVE-2026-77882"
+          "CVE-2026-99362"
         ],
-        "language": "C#"
+        "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "ForefrontITSecurityServices",
-      "researcherUrl": "https://github.com/ForefrontITSecurityServices",
+      "researcher": "dinosn",
+      "researcherUrl": "https://github.com/dinosn",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "5:26 AM CST",
-      "firstSeenAt": "2026-11-30T11:26:10Z",
-      "language": "C#",
-      "summary": "& Local privilege escalation to SYSTEM in Lenovo System Update for Windows. Authentication bypass + insecure folder permissions. Proof of concept and full technical write-up.",
-      "technicalSummary": "& Local privilege escalation to SYSTEM in Lenovo System Update for Windows. Authentication bypass + insecure folder permissions. Proof of concept and full technical write-up.",
-      "breakdown": "& Local privilege escalation to SYSTEM in Lenovo System Update for Windows. Authentication bypass + insecure folder permissions. Proof of concept and full technical write-up.",
-      "whatBroke": "& Local privilege escalation to SYSTEM in Lenovo System Update for Windows. Authentication bypass + insecure folder permissions. Proof of concept and full technical write-up.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at ForefrontITSecurityServices/CVE-2026-77882-CVE-2026-77873.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/ForefrontITSecurityServices/CVE-2026-77882-CVE-2026-77873\ncd CVE-2026-77882-CVE-2026-77873\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "8:29 PM CST",
+      "firstSeenAt": "2026-11-28T02:29:31Z",
+      "language": "Python",
+      "summary": "Runtime-ASLR-resolved PoC for a pre-auth Linux nfsd NFSv4 heap overflow.",
+      "technicalSummary": "Runtime-ASLR-resolved PoC for a pre-auth Linux nfsd NFSv4 heap overflow.",
+      "breakdown": "Runtime-ASLR-resolved PoC for a pre-auth Linux nfsd NFSv4 heap overflow.",
+      "whatBroke": "Runtime-ASLR-resolved PoC for a pre-auth Linux nfsd NFSv4 heap overflow.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dinosn/CVE-2026-99362.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dinosn/CVE-2026-99362\ncd CVE-2026-99362\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Memory Corruption"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 3,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/dinosn/CVE-2026-99362"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/1a5a227bca6a8a9f9d31230697aeb84c62a21da6"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-114938",
+      "title": "Java4Shell checker for CVE-2026-114938, the OpenJDK HotSpot Base64 heap overflow: tests whether a Java.",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Oviainc/java4shell-check-ovia-inc",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "java4shell_check.py",
+          "test_java4shell_check.py"
+        ],
+        "attackFiles": [
+          "java4shell_check.py",
+          "test_java4shell_check.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-114938"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Oviainc",
+      "researcherUrl": "https://github.com/Oviainc",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:48 AM CST",
+      "firstSeenAt": "2026-11-29T16:48:26Z",
+      "language": "Python",
+      "summary": "Java4Shell checker for the OpenJDK HotSpot Base64 heap overflow: tests whether a Java runtime carries the AVX-512 and BMI2 conditions the exploit needs. An OVIA original, free front door to licensed estate coverage.",
+      "technicalSummary": "Java4Shell checker for the OpenJDK HotSpot Base64 heap overflow: tests whether a Java runtime carries the AVX-512 and BMI2 conditions the exploit needs. An OVIA original, free front door to licensed estate coverage.",
+      "breakdown": "Java4Shell checker for the OpenJDK HotSpot Base64 heap overflow: tests whether a Java runtime carries the AVX-512 and BMI2 conditions the exploit needs. An OVIA original, free front door to licensed estate coverage.",
+      "whatBroke": "Java4Shell checker for the OpenJDK HotSpot Base64 heap overflow: tests whether a Java runtime carries the AVX-512 and BMI2 conditions the exploit needs. An OVIA original, free front door to licensed estate coverage.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Oviainc/java4shell-check-ovia-inc.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Oviainc/java4shell-check-ovia-inc\ncd java4shell-check-ovia-inc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "Memory Corruption"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Oviainc/java4shell-check-ovia-inc"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.oracle.com/security-alerts/cspunov2026.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-137389",
+      "title": "Openfind MailGates/MailAudit: authenticated remote command injection through a crafted parameter. Vendor.",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-137389",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "exploit/exploit.py",
+          "lab/harness-guard.py",
+          "lab/harness-vuln.py",
+          "lab/service.py",
+          "poc/poc.py",
+          "run-lab.sh"
+        ],
+        "attackFiles": [
+          "exploit/exploit.py",
+          "poc/poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-137389"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:10 AM CST",
+      "firstSeenAt": "2026-11-26T11:10:49Z",
+      "language": "Python",
+      "summary": "Openfind MailGates/MailAudit: authenticated remote command injection through a crafted parameter. Vendor remediation passes the value as an argument. Differential: shell syntax injected on vuln, rejected on fixed",
+      "technicalSummary": "Openfind MailGates/MailAudit: authenticated remote command injection through a crafted parameter. Vendor remediation passes the value as an argument. Differential: shell syntax injected on vuln, rejected on fixed",
+      "breakdown": "Openfind MailGates/MailAudit: authenticated remote command injection through a crafted parameter. Vendor remediation passes the value as an argument. Differential: shell syntax injected on vuln, rejected on fixed",
+      "whatBroke": "Openfind MailGates/MailAudit: authenticated remote command injection through a crafted parameter. Vendor remediation passes the value as an argument. Differential: shell syntax injected on vuln, rejected on fixed",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-137389.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-137389\ncd CVE-2026-137389\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "credential access from service context",
@@ -1485,9 +1100,208 @@
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
+        "Cloud",
+        "Webstack",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 4,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/googlesky/CVE-2026-137389"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.twcert.org.tw/en/cp-139-11437-c75b3-2.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-137390",
+      "title": "Openfind Mail2000: authenticated remote command injection through a crafted parameter. Vendor remediation.",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-137390",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "exploit/exploit.py",
+          "lab/harness-guard.py",
+          "lab/harness-vuln.py",
+          "lab/service.py",
+          "poc/poc.py",
+          "run-lab.sh"
+        ],
+        "attackFiles": [
+          "exploit/exploit.py",
+          "poc/poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-137390"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:10 AM CST",
+      "firstSeenAt": "2026-11-26T11:10:19Z",
+      "language": "Python",
+      "summary": "Openfind Mail2000: authenticated remote command injection through a crafted parameter. Vendor remediation passes the value as an argument. Differential: shell syntax injected on vuln, rejected on fixed",
+      "technicalSummary": "Openfind Mail2000: authenticated remote command injection through a crafted parameter. Vendor remediation passes the value as an argument. Differential: shell syntax injected on vuln, rejected on fixed",
+      "breakdown": "Openfind Mail2000: authenticated remote command injection through a crafted parameter. Vendor remediation passes the value as an argument. Differential: shell syntax injected on vuln, rejected on fixed",
+      "whatBroke": "Openfind Mail2000: authenticated remote command injection through a crafted parameter. Vendor remediation passes the value as an argument. Differential: shell syntax injected on vuln, rejected on fixed",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-137390.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-137390\ncd CVE-2026-137390\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 4,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/googlesky/CVE-2026-137390"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.twcert.org.tw/en/cp-139-11435-427f2-2.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-137043",
+      "title": "TOTOLINK N350RT: setLanguageCfg applies the lang argument without authentication in /cgi-bin/cstecgi.cgi;.",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-137043",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "exploit/exploit.py",
+          "lab/harness-guard.py",
+          "lab/harness-vuln.py",
+          "lab/service.py",
+          "poc/poc.py",
+          "run-lab.sh"
+        ],
+        "attackFiles": [
+          "exploit/exploit.py",
+          "poc/poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-137043"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:17 AM CST",
+      "firstSeenAt": "2026-11-26T11:17:54Z",
+      "language": "Python",
+      "summary": "TOTOLINK N350RT: setLanguageCfg applies the lang argument without authentication in /cgi-bin/cstecgi.cgi; exploit is public. No public fix commit; derived guard from lab: bypass on vuln, refused on guard",
+      "technicalSummary": "TOTOLINK N350RT: setLanguageCfg applies the lang argument without authentication in /cgi-bin/cstecgi.cgi; exploit is public. No public fix commit; derived guard from lab: bypass on vuln, refused on guard",
+      "breakdown": "TOTOLINK N350RT: setLanguageCfg applies the lang argument without authentication in /cgi-bin/cstecgi.cgi; exploit is public. No public fix commit; derived guard from lab: bypass on vuln, refused on guard",
+      "whatBroke": "TOTOLINK N350RT: setLanguageCfg applies the lang argument without authentication in /cgi-bin/cstecgi.cgi; exploit is public. No public fix commit; derived guard from lab: bypass on vuln, refused on guard",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-137043.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-137043\ncd CVE-2026-137043\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
         "Webstack",
         "Auth Bypass"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 4,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/googlesky/CVE-2026-137043"
+        ],
+        [
+          "Vendor Advisory",
+          "https://gist.github.com/aslanbekthedefender/15846cb866cab1e7a1dfb197a84ee823"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-103873",
+      "title": "Reproducer for CVE-2026-103873 - Apache Camel camel-spring-ws did not apply the HeaderFilterStrategy to.",
+      "ecosystem": "windows",
+      "category": "exchange",
+      "severity": "medium",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-103873",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "camel-spring-boot/docker-compose.yml"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-103873"
+        ],
+        "language": "Java"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "oscerd",
+      "researcherUrl": "https://github.com/oscerd",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "8:08 AM CST",
+      "firstSeenAt": "2026-11-30T14:08:10Z",
+      "language": "Java",
+      "summary": "Reproducer for Apache Camel camel-spring-ws did not apply the HeaderFilterStrategy to outbound SOAP responses, disclosing Camel-internal headers to the remote client. Camel Spring Boot.",
+      "technicalSummary": "Reproducer for Apache Camel camel-spring-ws did not apply the HeaderFilterStrategy to outbound SOAP responses, disclosing Camel-internal headers to the remote client. Camel Spring Boot.",
+      "breakdown": "Reproducer for Apache Camel camel-spring-ws did not apply the HeaderFilterStrategy to outbound SOAP responses, disclosing Camel-internal headers to the remote client. Camel Spring Boot.",
+      "whatBroke": "Reproducer for Apache Camel camel-spring-ws did not apply the HeaderFilterStrategy to outbound SOAP responses, disclosing Camel-internal headers to the remote client. Camel Spring Boot.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-103873.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-103873\ncd CVE-2026-103873\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Windows",
+        "Exchange",
+        "Exploit"
       ],
       "confidence": 98,
       "weaponization": 73,
@@ -1495,7 +1309,206 @@
       "links": [
         [
           "GitHub",
-          "https://github.com/ForefrontITSecurityServices/CVE-2026-77882-CVE-2026-77873"
+          "https://github.com/oscerd/CVE-2026-103873"
+        ],
+        [
+          "Vendor Advisory",
+          "https://camel.apache.org/security/CVE-2026-103873.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-105966",
+      "title": "Reproducer for CVE-2026-105966 - Apache Camel camel-undertow did not enforce securityProvider/allowedRoles.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-105966",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "camel-spring-boot/docker-compose.yml"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-105966"
+        ],
+        "language": "Java"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "oscerd",
+      "researcherUrl": "https://github.com/oscerd",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "8:02 AM CST",
+      "firstSeenAt": "2026-11-30T14:02:45Z",
+      "language": "Java",
+      "summary": "Reproducer for Apache Camel camel-undertow did not enforce securityProvider/allowedRoles on WebSocket endpoints, so an unauthenticated client could open a protected consumer. Camel Spring Boot.",
+      "technicalSummary": "Reproducer for Apache Camel camel-undertow did not enforce securityProvider/allowedRoles on WebSocket endpoints, so an unauthenticated client could open a protected consumer. Camel Spring Boot.",
+      "breakdown": "Reproducer for Apache Camel camel-undertow did not enforce securityProvider/allowedRoles on WebSocket endpoints, so an unauthenticated client could open a protected consumer. Camel Spring Boot.",
+      "whatBroke": "Reproducer for Apache Camel camel-undertow did not enforce securityProvider/allowedRoles on WebSocket endpoints, so an unauthenticated client could open a protected consumer. Camel Spring Boot.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-105966.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-105966\ncd CVE-2026-105966\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "Exploit"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/oscerd/CVE-2026-105966"
+        ],
+        [
+          "Vendor Advisory",
+          "https://camel.apache.org/security/CVE-2026-105966.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-105968",
+      "title": "Reproducer for CVE-2026-105968 - Apache Camel camel-netty-http compared security-constraint roles by.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "medium",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-105968",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "camel-quarkus/docker-compose.yml",
+          "camel-spring-boot/docker-compose.yml"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-105968"
+        ],
+        "language": "Java"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "oscerd",
+      "researcherUrl": "https://github.com/oscerd",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "8:00 AM CST",
+      "firstSeenAt": "2026-11-30T14:00:15Z",
+      "language": "Java",
+      "summary": "Reproducer for Apache Camel camel-netty-http compared security-constraint roles by substring, so a 'user' role satisfied a 'superuser' constraint. Camel Spring Boot + Camel Quarkus.",
+      "technicalSummary": "Reproducer for Apache Camel camel-netty-http compared security-constraint roles by substring, so a 'user' role satisfied a 'superuser' constraint. Camel Spring Boot + Camel Quarkus.",
+      "breakdown": "Reproducer for Apache Camel camel-netty-http compared security-constraint roles by substring, so a 'user' role satisfied a 'superuser' constraint. Camel Spring Boot + Camel Quarkus.",
+      "whatBroke": "Reproducer for Apache Camel camel-netty-http compared security-constraint roles by substring, so a 'user' role satisfied a 'superuser' constraint. Camel Spring Boot + Camel Quarkus.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-105968.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-105968\ncd CVE-2026-105968\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "Exploit"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/oscerd/CVE-2026-105968"
+        ],
+        [
+          "Vendor Advisory",
+          "https://camel.apache.org/security/CVE-2026-105968.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-43499",
+      "title": "HUAWEI Mate 30 Pro 4G (LIO-AL00) one-click root toolkit - CVE-2026-43499 kernel exploit + Magisk live.",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/djakh564/LIO-AL00-Proot",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "lion-port/src/ashmem_selftest.c",
+          "lion-port/src/targets/LIO-AL00/api.c",
+          "lion-port/src/targets/LIO-AL00/exp64/main.c",
+          "lion-port/src/targets/LIO-AL00/exp64/stack.c",
+          "lion-port/src/targets/LIO-AL00/fops.c",
+          "lion-port/src/targets/LIO-AL00/hu.c",
+          "lion-port/src/targets/LIO-AL00/hvc_rw.c",
+          "lion-port/src/targets/LIO-AL00/main.c"
+        ],
+        "attackFiles": [
+          "repro/bin/magisk-payload/assets/addon.d.sh",
+          "repro/bin/magisk-payload/assets/app_functions.sh",
+          "repro/bin/magisk-payload/assets/boot_patch.sh",
+          "repro/bin/magisk-payload/assets/module_installer.sh",
+          "repro/bin/magisk-payload/assets/uninstaller.sh",
+          "repro/bin/magisk-payload/assets/util_functions.sh"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-43499"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "djakh564",
+      "researcherUrl": "https://github.com/djakh564",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "1:23 AM CST",
+      "firstSeenAt": "2026-11-29T07:23:37Z",
+      "language": "C",
+      "summary": "HUAWEI Mate 30 Pro 4G (LIO-AL00) one-click root toolkit - kernel exploit + Magisk live install + Zygisk/LSPosed, HarmonyOS 4.2 / Linux 5.10.43",
+      "technicalSummary": "HUAWEI Mate 30 Pro 4G (LIO-AL00) one-click root toolkit - kernel exploit + Magisk live install + Zygisk/LSPosed, HarmonyOS 4.2 / Linux 5.10.43",
+      "breakdown": "HUAWEI Mate 30 Pro 4G (LIO-AL00) one-click root toolkit - kernel exploit + Magisk live install + Zygisk/LSPosed, HarmonyOS 4.2 / Linux 5.10.43",
+      "whatBroke": "HUAWEI Mate 30 Pro 4G (LIO-AL00) one-click root toolkit - kernel exploit + Magisk live install + Zygisk/LSPosed, HarmonyOS 4.2 / Linux 5.10.43",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at djakh564/LIO-AL00-Proot.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/djakh564/LIO-AL00-Proot\ncd LIO-AL00-Proot\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Memory Corruption"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/djakh564/LIO-AL00-Proot"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/3bfdc63936dd4773109b7b8c280c0f3b5ae7d349"
         ]
       ]
     }
