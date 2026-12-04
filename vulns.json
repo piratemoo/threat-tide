@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:46:47Z",
+  "updatedAt": "2026-12-04T09:53:36Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -87,13 +87,67 @@
   ],
   "research": [
     {
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "source": "Unit 42",
+      "sourceUrl": "https://unit42.paloaltonetworks.com/",
+      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .",
+      "publishedAt": "2026-12-03T23:00:13Z",
+      "dayOffset": 1,
+      "ecosystem": "phishing",
+      "category": "phishing",
+      "topic": "phishing",
+      "cves": [],
+      "tags": [
+        "Phishing"
+      ]
+    },
+    {
+      "title": "CVE-2026-21606",
+      "source": "Horizon3 Attack Team",
+      "sourceUrl": "https://x.com/Horizon3Attack",
+      "url": "https://horizon3.ai/attack-research/vulnerabilities/cve-2026-21606/",
+      "summary": "CVE-2026-21606 is a path traversal vulnerability in Atlassian Jira Software Data Center, which Atlassian\u2019s security bulletin also lists for Jira Service Management Data Center. An unauthenticated remote attacker can read files inside the Jira web application.",
+      "publishedAt": "2026-12-03T21:49:06Z",
+      "dayOffset": 1,
+      "ecosystem": "web",
+      "category": "webstack",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-21606"
+      ],
+      "tags": [
+        "Web",
+        "Webstack",
+        "File Read"
+      ]
+    },
+    {
+      "title": "The Good Chocolate",
+      "source": "Cisco Talos",
+      "sourceUrl": "https://blog.talosintelligence.com/",
+      "url": "https://blog.talosintelligence.com/the-good-chocolate/",
+      "summary": "I\u2019m 41 and my mum still sends me an advent calendar every year. Shame? I have none. Because, and I don\u2019t like to think about this too much, there is a day on the horizon where she won\u2019t send me a calendar anymore. Until then, I will indulge in all the.",
+      "publishedAt": "2026-12-03T19:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "windows",
+      "category": "kubernetes",
+      "topic": "research",
+      "cves": [],
+      "tags": [
+        "Windows",
+        "Kubernetes",
+        "SQLi"
+      ]
+    },
+    {
       "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
       "source": "Huntress",
       "sourceUrl": "https://www.huntress.com/blog",
       "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
       "summary": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
       "publishedAt": "2026-12-03T14:00:00Z",
-      "dayOffset": 0,
+      "dayOffset": 1,
       "ecosystem": "phishing",
       "category": "phishing",
       "topic": "phishing",
@@ -109,7 +163,7 @@
       "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
       "summary": "Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells. The data included target lists and scanning activity associated with more than 650,000.",
       "publishedAt": "2026-12-03T11:00:00Z",
-      "dayOffset": 0,
+      "dayOffset": 1,
       "ecosystem": "windows",
       "category": "adcs",
       "topic": "research",
@@ -127,175 +181,132 @@
       ]
     },
     {
-      "title": "ZDI-26-1172: Apple macOS USD Integer Overflow Remote Code Execution Vulnerability",
+      "title": "ZDI-26-1181: FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability",
       "source": "ZDI",
       "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1172/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The ZDI has.",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1181/",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has.",
       "publishedAt": "2026-12-03T06:00:00Z",
-      "dayOffset": 0,
+      "dayOffset": 1,
+      "ecosystem": "linux",
+      "category": "kernel",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-127759"
+      ],
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local Lpe"
+      ]
+    },
+    {
+      "title": "ZDI-26-1180: FreeBSD Kernel Resource Limit Use-After-Free Local Privilege Escalation Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1180/",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has.",
+      "publishedAt": "2026-12-03T06:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "linux",
+      "category": "kernel",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-127760"
+      ],
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local Lpe"
+      ]
+    },
+    {
+      "title": "ZDI-26-1179: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1179/",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
+      "publishedAt": "2026-12-03T06:00:00Z",
+      "dayOffset": 1,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
       "cves": [
-        "CVE-2026-113953"
+        "CVE-2026-84234"
       ],
       "tags": [
         "RCE"
       ]
     },
     {
-      "title": "ZDI-26-1171: AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability",
+      "title": "ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
       "source": "ZDI",
       "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1171/",
-      "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.6. The following CVEs are assigned:.",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1178/",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary.",
       "publishedAt": "2026-12-03T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "web",
-      "category": "webstack",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-131826"
-      ],
-      "tags": [
-        "Web",
-        "Webstack",
-        "Auth Bypass"
-      ]
-    },
-    {
-      "title": "ZDI-26-1170: AOMEI Cyber Backup explorer Directory Traversal Information Disclosure Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1170/",
-      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI.",
-      "publishedAt": "2026-12-03T06:00:00Z",
-      "dayOffset": 0,
+      "dayOffset": 1,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
       "cves": [
-        "CVE-2026-131825"
+        "CVE-2026-98100"
       ],
       "tags": []
     },
     {
-      "title": "ZDI-26-1169: AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability",
+      "title": "ZDI-26-1177: LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability",
       "source": "ZDI",
       "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1169/",
-      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are.",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1177/",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
       "publishedAt": "2026-12-03T06:00:00Z",
-      "dayOffset": 0,
+      "dayOffset": 1,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
       "cves": [
-        "CVE-2026-131824"
-      ],
-      "tags": []
-    },
-    {
-      "title": "ZDI-26-1168: AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1168/",
-      "summary": "This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned:.",
-      "publishedAt": "2026-12-03T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-131823"
+        "CVE-2026-101352"
       ],
       "tags": [
-        "Local Lpe"
+        "RCE"
       ]
     },
     {
-      "title": "How do you build securely when AI is writing more of the code?",
-      "source": "GitHub Security Lab",
-      "sourceUrl": "https://github.com/github/securitylab",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "summary": "Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure? AI agents are accelerating software development, but they can.",
-      "publishedAt": "2026-12-02T18:30:34Z",
+      "title": "ZDI-26-1176: LibreOffice Writer NTLM Response Information Disclosure Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1176/",
+      "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
+      "publishedAt": "2026-12-03T06:00:00Z",
       "dayOffset": 1,
       "ecosystem": "windows",
-      "category": "webstack",
+      "category": "ntlm",
       "topic": "research",
-      "cves": [],
+      "cves": [
+        "CVE-2026-5202"
+      ],
       "tags": [
         "Windows",
-        "Webstack",
-        "Session Theft"
+        "Ntlm"
       ]
     },
     {
-      "title": "Cybersecurity Predictions for 2027: Speed and Proof Redefine Cyber Risk",
-      "source": "Qualys Research",
-      "sourceUrl": "https://blog.qualys.com/",
-      "url": "https://blog.qualys.com/product-tech/2026/12/02/cybersecurity-predictions-2027-speed-and-proof",
-      "summary": "Key Takeaways Tempo replaces volume. Boards will stop asking how many critical vulnerabilities exist and start asking how long exploitable exposures survive. AI is changing exploitation, not just discovery. Expect fewer new zero-days and much faster.",
-      "publishedAt": "2026-12-02T17:29:09Z",
+      "title": "ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
+      "summary": "This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
+      "publishedAt": "2026-12-03T06:00:00Z",
       "dayOffset": 1,
-      "ecosystem": "phishing",
-      "category": "phishing",
-      "topic": "phishing",
-      "cves": [],
-      "tags": [
-        "Phishing"
-      ]
-    },
-    {
-      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-      "source": "Unit 42",
-      "sourceUrl": "https://unit42.paloaltonetworks.com/",
-      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-      "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA.",
-      "publishedAt": "2026-12-02T15:00:42Z",
-      "dayOffset": 1,
-      "ecosystem": "windows",
-      "category": "phishing",
-      "topic": "phishing",
-      "cves": [],
-      "tags": [
-        "Phishing",
-        "Windows"
-      ]
-    },
-    {
-      "title": "Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface",
-      "source": "Qualys Research",
-      "sourceUrl": "https://blog.qualys.com/",
-      "url": "https://blog.qualys.com/qualys-insights/2026/12/01/blueprint-inheritance-abuse-in-entra-agent-id-a-hidden-attack-surface",
-      "summary": "Key Takeaways One consent now covers many agents . Permissions approved on a parent Blueprint automatically flow to every child agent, including those created later, without per-agent consent. The riskiest object is the hardest to see . Blueprints don\u2019t.",
-      "publishedAt": "2026-12-02T04:35:02Z",
-      "dayOffset": 2,
-      "ecosystem": "phishing",
-      "category": "phishing",
-      "topic": "phishing",
-      "cves": [],
-      "tags": [
-        "Phishing",
-        "Session Theft"
-      ]
-    },
-    {
-      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-      "source": "Unit 42",
-      "sourceUrl": "https://unit42.paloaltonetworks.com/",
-      "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-      "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
-      "publishedAt": "2026-12-01T23:00:43Z",
-      "dayOffset": 2,
-      "ecosystem": "windows",
+      "ecosystem": "research",
       "category": "research",
       "topic": "research",
-      "cves": [],
+      "cves": [
+        "CVE-2026-90625"
+      ],
       "tags": [
-        "Windows"
+        "File Read"
       ]
     }
   ],
@@ -307,14 +318,16 @@
       "category": "ssh",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/ch3m1cl/CVE-2026-123158",
+      "pocUrl": "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 11,
         "codeFiles": [
-          "sshole.py"
+          "Exploit/sshole.py"
         ],
-        "attackFiles": [],
+        "attackFiles": [
+          "Exploit/sshole.py"
+        ],
         "hasUsage": false,
         "cveRefs": [
           "CVE-2026-123158"
@@ -322,19 +335,19 @@
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "ch3m1cl",
-      "researcherUrl": "https://github.com/ch3m1cl",
+      "researcher": "alpha-bet-404",
+      "researcherUrl": "https://github.com/alpha-bet-404",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "8:17 PM CST",
-      "firstSeenAt": "2026-11-30T02:17:11Z",
+      "added": "6:18 PM CST",
+      "firstSeenAt": "2026-12-01T00:18:41Z",
       "language": "Python",
-      "summary": "Educational PoC for (SSHole): a musl libc/OpenSSH auth bypass affecting Alpine Linux without PAM. Demonstrates the two-stage salt-cache mechanism. For authorized security research only. Use only on systems you own or have.",
-      "technicalSummary": "Educational PoC for (SSHole): a musl libc/OpenSSH auth bypass affecting Alpine Linux without PAM. Demonstrates the two-stage salt-cache mechanism. For authorized security research only. Use only on systems you own or have.",
-      "breakdown": "Educational PoC for (SSHole): a musl libc/OpenSSH auth bypass affecting Alpine Linux without PAM. Demonstrates the two-stage salt-cache mechanism. For authorized security research only. Use only on systems you own or have.",
-      "whatBroke": "Educational PoC for (SSHole): a musl libc/OpenSSH auth bypass affecting Alpine Linux without PAM. Demonstrates the two-stage salt-cache mechanism. For authorized security research only. Use only on systems you own or have.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at ch3m1cl/CVE-2026-123158.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/ch3m1cl/CVE-2026-123158\ncd CVE-2026-123158\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Exploit for SSHole () sends a password over 256 bytes to OpenSSH on musl-libc systems (without PAM), causing crypt() to return *, matching locked /etc/shadow entries (*) to bypass authentication and execute commands without.",
+      "technicalSummary": "Exploit for SSHole () sends a password over 256 bytes to OpenSSH on musl-libc systems (without PAM), causing crypt() to return *, matching locked /etc/shadow entries (*) to bypass authentication and execute commands without.",
+      "breakdown": "Exploit for SSHole () sends a password over 256 bytes to OpenSSH on musl-libc systems (without PAM), causing crypt() to return *, matching locked /etc/shadow entries (*) to bypass authentication and execute commands without.",
+      "whatBroke": "Exploit for SSHole () sends a password over 256 bytes to OpenSSH on musl-libc systems (without PAM), causing crypt() to return *, matching locked /etc/shadow entries (*) to bypass authentication and execute commands without.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at alpha-bet-404/SSHole-CVE-2026-123158-Exploit.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit\ncd SSHole-CVE-2026-123158-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed OpenSSH",
         "credential access from service context",
@@ -354,7 +367,7 @@
       "links": [
         [
           "GitHub",
-          "https://github.com/ch3m1cl/CVE-2026-123158"
+          "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit"
         ],
         [
           "Vendor Advisory",
@@ -425,7 +438,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -489,7 +502,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 5,
+      "dayOffset": 6,
       "links": [
         [
           "GitHub",
@@ -558,7 +571,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 5,
+      "dayOffset": 6,
       "links": [
         [
           "GitHub",
@@ -621,7 +634,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -630,6 +643,69 @@
         [
           "Vendor Advisory",
           "https://github.com/zaguiini/react-native-pure-jwt/blob/v3.1.0/android/src/main/java/com/zaguiini/RNPureJwt/RNPureJwtModule.java#L129-L133"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-133469",
+      "title": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/alpha-bet-404/CVE-2026-133469-Exploit",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "Exploit/CVE-2026-133469.py"
+        ],
+        "attackFiles": [
+          "Exploit/CVE-2026-133469.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-133469"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "alpha-bet-404",
+      "researcherUrl": "https://github.com/alpha-bet-404",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "3:34 AM CST",
+      "firstSeenAt": "2026-12-04T09:34:05Z",
+      "language": "Python",
+      "summary": "Exploit for bypasses authentication in Xen Orchestra (xo-server) by sending an empty object (j:{}) as an authenticationToken in an unfiltered Redis token lookup to enumerate system resources.",
+      "technicalSummary": "Exploit for bypasses authentication in Xen Orchestra (xo-server) by sending an empty object (j:{}) as an authenticationToken in an unfiltered Redis token lookup to enumerate system resources.",
+      "breakdown": "Exploit for bypasses authentication in Xen Orchestra (xo-server) by sending an empty object (j:{}) as an authenticationToken in an unfiltered Redis token lookup to enumerate system resources.",
+      "whatBroke": "Exploit for bypasses authentication in Xen Orchestra (xo-server) by sending an empty object (j:{}) as an authenticationToken in an unfiltered Redis token lookup to enumerate system resources.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at alpha-bet-404/CVE-2026-133469-Exploit.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/alpha-bet-404/CVE-2026-133469-Exploit\ncd CVE-2026-133469-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed Xen Orchestra",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "Session Theft",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/alpha-bet-404/CVE-2026-133469-Exploit"
+        ],
+        [
+          "Vendor Advisory",
+          "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/"
         ]
       ]
     },
@@ -692,7 +768,7 @@
       ],
       "confidence": 98,
       "weaponization": 91,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -701,68 +777,6 @@
         [
           "Vendor Advisory",
           "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-99362",
-      "title": "Runtime-ASLR-resolved PoC for CVE-2026-99362, a pre-auth Linux nfsd NFSv4 heap overflow.",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/dinosn/CVE-2026-99362",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-99362"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "dinosn",
-      "researcherUrl": "https://github.com/dinosn",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "8:29 PM CST",
-      "firstSeenAt": "2026-11-28T02:29:31Z",
-      "language": "Python",
-      "summary": "Runtime-ASLR-resolved PoC for a pre-auth Linux nfsd NFSv4 heap overflow.",
-      "technicalSummary": "Runtime-ASLR-resolved PoC for a pre-auth Linux nfsd NFSv4 heap overflow.",
-      "breakdown": "Runtime-ASLR-resolved PoC for a pre-auth Linux nfsd NFSv4 heap overflow.",
-      "whatBroke": "Runtime-ASLR-resolved PoC for a pre-auth Linux nfsd NFSv4 heap overflow.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dinosn/CVE-2026-99362.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dinosn/CVE-2026-99362\ncd CVE-2026-99362\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Memory Corruption"
-      ],
-      "confidence": 98,
-      "weaponization": 76,
-      "dayOffset": 6,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/dinosn/CVE-2026-99362"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/1a5a227bca6a8a9f9d31230697aeb84c62a21da6"
         ]
       ]
     },
@@ -826,7 +840,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -898,7 +912,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -943,8 +957,8 @@
       "researcherUrl": "https://github.com/qwecvw",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "2:31 PM CST",
-      "firstSeenAt": "2026-11-27T20:31:25Z",
+      "added": "3:53 AM CST",
+      "firstSeenAt": "2026-12-04T09:53:36Z",
       "language": "HTML",
       "summary": "PS5 FW 14.23 Linux research - WebKit Canvas UAF exploit ()",
       "technicalSummary": "PS5 FW 14.23 Linux research - WebKit Canvas UAF exploit ()",
@@ -964,7 +978,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 6,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
@@ -1028,7 +1042,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 4,
+      "dayOffset": 5,
       "links": [
         [
           "GitHub",
@@ -1041,48 +1055,43 @@
       ]
     },
     {
-      "cve": "CVE-2026-46364",
-      "title": "phpMyFAQ 4.2.0-alpha unauthenticated User-Agent SQL injection (CVE-2026-46364, CRITICAL): BuiltinCaptcha.",
-      "ecosystem": "web",
+      "cve": "CVE-2026-43499",
+      "title": "Linux 4.19.157-perf+ (SM8250) local privilege escalation POC - rtmutex PI chain dangling + perf_event_open.",
+      "ecosystem": "linux",
       "category": "webstack",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/googlesky/CVE-2026-46364",
+      "pocUrl": "https://github.com/173808933/cve-2026-43499-419-poc",
       "pocValidation": {
         "valid": true,
-        "score": 11,
+        "score": 9,
         "codeFiles": [
-          "exploit/exploit.py",
-          "lab/service.py",
-          "lab/sqli.php",
-          "poc/exploit.py",
-          "poc/poc.py"
+          "src/idroot.c",
+          "src/perfleak.c",
+          "src/pi_attr_419.c",
+          "src/run.sh"
         ],
-        "attackFiles": [
-          "exploit/exploit.py",
-          "poc/exploit.py",
-          "poc/poc.py"
-        ],
+        "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-46364"
+          "CVE-2026-43499"
         ],
-        "language": "Python"
+        "language": "C"
       },
       "reliability": "reliable exploit",
-      "researcher": "googlesky",
-      "researcherUrl": "https://github.com/googlesky",
+      "researcher": "173808933",
+      "researcherUrl": "https://github.com/173808933",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "3:07 PM CST",
-      "firstSeenAt": "2026-12-02T21:07:31Z",
-      "language": "Python",
-      "summary": "phpMyFAQ 4.2.0-alpha unauthenticated User-Agent SQL injection (CRITICAL): BuiltinCaptcha interpolates the User-Agent into DELETE/INSERT SQL without escaping on every /api/captcha hit. Differential from exact upstream code: vuln.",
-      "technicalSummary": "phpMyFAQ 4.2.0-alpha unauthenticated User-Agent SQL injection (CRITICAL): BuiltinCaptcha interpolates the User-Agent into DELETE/INSERT SQL without escaping on every /api/captcha hit. Differential from exact upstream code: vuln.",
-      "breakdown": "phpMyFAQ 4.2.0-alpha unauthenticated User-Agent SQL injection (CRITICAL): BuiltinCaptcha interpolates the User-Agent into DELETE/INSERT SQL without escaping on every /api/captcha hit. Differential from exact upstream code: vuln.",
-      "whatBroke": "phpMyFAQ 4.2.0-alpha unauthenticated User-Agent SQL injection (CRITICAL): BuiltinCaptcha interpolates the User-Agent into DELETE/INSERT SQL without escaping on every /api/captcha hit. Differential from exact upstream code: vuln.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-46364.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-46364\ncd CVE-2026-46364\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "3:18 PM CST",
+      "firstSeenAt": "2026-12-02T21:18:55Z",
+      "language": "C",
+      "summary": "Linux 4.19.157-perf+ (SM8250) local privilege escalation POC - rtmutex PI chain dangling + perf_event_open KASLR bypass",
+      "technicalSummary": "Linux 4.19.157-perf+ (SM8250) local privilege escalation POC - rtmutex PI chain dangling + perf_event_open KASLR bypass",
+      "breakdown": "Linux 4.19.157-perf+ (SM8250) local privilege escalation POC - rtmutex PI chain dangling + perf_event_open KASLR bypass",
+      "whatBroke": "Linux 4.19.157-perf+ (SM8250) local privilege escalation POC - rtmutex PI chain dangling + perf_event_open KASLR bypass",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at 173808933/cve-2026-43499-419-poc.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/173808933/cve-2026-43499-419-poc\ncd cve-2026-43499-419-poc\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "internal pivot from an internet-facing control point",
@@ -1090,30 +1099,26 @@
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Web",
+        "Linux",
         "Webstack",
-        "SQLi"
+        "Local LPE"
       ],
       "confidence": 98,
       "weaponization": 74,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/googlesky/CVE-2026-46364"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/thorsten/phpMyFAQ/commit/b9f25109fddb38eee19987183798638d07943f92"
+          "https://github.com/173808933/cve-2026-43499-419-poc"
         ]
       ]
     },
     {
       "cve": "CVE-2026-60002",
       "title": "Reference PoC harness for CVE-2026-60002: OpenSSH client use-after-free on a post-auth host-key change..",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "critical",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
       "proof": "working public poc",
       "pocUrl": "https://github.com/PedroAugOliveira/CVE-2026-60002",
       "pocValidation": {
@@ -1150,25 +1155,22 @@
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/PedroAugOliveira/CVE-2026-60002\ncd CVE-2026-60002\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
-        "Exchange",
+        "Linux",
+        "Kernel",
         "Memory Corruption"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
           "https://github.com/PedroAugOliveira/CVE-2026-60002"
-        ],
-        [
-          "Vendor Advisory",
-          "https://marc.info/?l=openssh-unix-dev&m=178333966933090&w=2"
         ]
       ]
     },
@@ -1230,15 +1232,11 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
           "https://github.com/googlesky/CVE-2026-120437"
-        ],
-        [
-          "Vendor Advisory",
-          "https://sourceforge.net/p/netpbm/code/5334/"
         ]
       ]
     },
@@ -1247,7 +1245,7 @@
       "title": "cross-spawn < 6.0.7/7.1.0 Windows batch argument injection (CVE-2026-137199, CRITICAL): ^-escaped args are.",
       "ecosystem": "windows",
       "category": "webstack",
-      "severity": "critical",
+      "severity": "high",
       "proof": "working public poc",
       "pocUrl": "https://github.com/googlesky/CVE-2026-137199",
       "pocValidation": {
@@ -1287,8 +1285,6 @@
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-137199\ncd CVE-2026-137199\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
         "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
@@ -1296,28 +1292,24 @@
       "tags": [
         "Windows",
         "Webstack",
-        "RCE"
+        "Exploit"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
           "https://github.com/googlesky/CVE-2026-137199"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/moxystudio/node-cross-spawn/commit/1b71aa519a2e4f97d1f3ee27f0e2fc24ba17cf1a"
         ]
       ]
     },
     {
       "cve": "CVE-2026-103873",
       "title": "Reproducer for CVE-2026-103873 - Apache Camel camel-spring-ws did not apply the HeaderFilterStrategy to.",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "medium",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "high",
       "proof": "working public poc",
       "pocUrl": "https://github.com/oscerd/CVE-2026-103873",
       "pocValidation": {
@@ -1349,25 +1341,22 @@
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-103873\ncd CVE-2026-103873\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
-        "Exchange",
+        "Web",
+        "Webstack",
         "Exploit"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
           "https://github.com/oscerd/CVE-2026-103873"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-103873.html"
         ]
       ]
     },
@@ -1419,15 +1408,11 @@
       ],
       "confidence": 98,
       "weaponization": 74,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
           "https://github.com/oscerd/CVE-2026-105966"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-105966.html"
         ]
       ]
     },
@@ -1480,15 +1465,11 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
           "https://github.com/oscerd/CVE-2026-105968"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-105968.html"
         ]
       ]
     }
