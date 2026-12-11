@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:10:44Z",
+  "updatedAt": "2026-12-11T06:30:32Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -87,109 +87,98 @@
   ],
   "research": [
     {
-      "title": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned:.",
-      "publishedAt": "2026-12-10T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-136817"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The.",
-      "publishedAt": "2026-12-10T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-140208"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The.",
-      "publishedAt": "2026-12-10T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-140198"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The.",
-      "publishedAt": "2026-12-10T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-140195"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
-      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious.",
-      "publishedAt": "2026-12-10T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "kernel",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-140192"
-      ],
-      "tags": [
-        "Kernel",
-        "Memory Corruption"
-      ]
-    },
-    {
-      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
       "source": "Cisco Talos",
       "sourceUrl": "https://blog.talosintelligence.com/",
-      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-      "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed \u201cNemesIIS\u201d is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and.",
-      "publishedAt": "2026-12-10T00:22:19Z",
+      "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519 , affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches.",
+      "publishedAt": "2026-12-11T01:30:30Z",
+      "dayOffset": 1,
+      "ecosystem": "windows",
+      "category": "webstack",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "Windows",
+        "Webstack",
+        "RCE"
+      ]
+    },
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "source": "GitHub Security Lab",
+      "sourceUrl": "https://github.com/github/securitylab",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "summary": "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from.",
+      "publishedAt": "2026-12-10T22:01:44Z",
+      "dayOffset": 1,
+      "ecosystem": "web",
+      "category": "webstack",
+      "topic": "research",
+      "cves": [],
+      "tags": [
+        "Web",
+        "Webstack",
+        "Session Theft"
+      ]
+    },
+    {
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "source": "Huntress",
+      "sourceUrl": "https://www.huntress.com/blog",
+      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "summary": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "publishedAt": "2026-12-10T21:27:00Z",
+      "dayOffset": 1,
+      "ecosystem": "web",
+      "category": "webstack",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "Web",
+        "Webstack"
+      ]
+    },
+    {
+      "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+      "source": "Elastic Security Labs",
+      "sourceUrl": "https://www.elastic.co/security-labs",
+      "url": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+      "summary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
+      "publishedAt": "2026-12-10T20:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "windows",
+      "category": "ntlm",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "tags": [
+        "Windows",
+        "Ntlm",
+        "RCE"
+      ]
+    },
+    {
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "source": "Cisco Talos",
+      "sourceUrl": "https://blog.talosintelligence.com/",
+      "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+      "summary": "It that time of the year for many of us where we are planning, shopping, and thinking of seasonal dishes, celebrations, and distractions. I know my family and I are already planning what to do weeks from now when there are vacations from school and Cisco's.",
+      "publishedAt": "2026-12-10T19:00:00Z",
       "dayOffset": 1,
       "ecosystem": "windows",
       "category": "exchange",
       "topic": "research",
       "cves": [
-        "CVE-2026-142748",
+        "CVE-2026-139934",
+        "CVE-2026-145693",
         "CVE-2026-145705"
       ],
       "tags": [
@@ -204,7 +193,7 @@
       "sourceUrl": "https://unit42.paloaltonetworks.com/",
       "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
       "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited.",
-      "publishedAt": "2026-12-09T22:30:29Z",
+      "publishedAt": "2026-12-10T18:07:29Z",
       "dayOffset": 1,
       "ecosystem": "windows",
       "category": "webstack",
@@ -219,103 +208,109 @@
       ]
     },
     {
-      "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
-      "source": "Qualys Research",
-      "sourceUrl": "https://blog.qualys.com/",
-      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now",
-      "summary": "Executive Summary CVE-2026-142748, nicknamed NemesIIS, is a critical (CVSS 9.8) code injection vulnerability in Microsoft .NET Framework. It can let an unauthenticated attacker run code remotely (remote code execution, or RCE) on servers using the vulnerable.",
-      "publishedAt": "2026-12-09T21:49:33Z",
+      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+      "source": "Kaspersky GReAT",
+      "sourceUrl": "https://securelist.com/",
+      "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
+      "summary": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+      "publishedAt": "2026-12-10T14:00:31Z",
       "dayOffset": 1,
       "ecosystem": "windows",
-      "category": "exchange",
-      "topic": "phishing",
-      "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
-      ],
-      "tags": [
-        "Phishing",
-        "Windows",
-        "Exchange",
-        "RCE"
-      ]
-    },
-    {
-      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-      "source": "Huntress",
-      "sourceUrl": "https://www.huntress.com/blog",
-      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-      "summary": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-      "publishedAt": "2026-12-09T21:00:00Z",
-      "dayOffset": 1,
-      "ecosystem": "web",
       "category": "webstack",
       "topic": "research",
       "cves": [
         "CVE-2026-142748"
       ],
       "tags": [
-        "Web",
-        "Webstack"
-      ]
-    },
-    {
-      "title": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
-      "source": "Elastic Security Labs",
-      "sourceUrl": "https://www.elastic.co/security-labs",
-      "url": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
-      "summary": "NemesIIS ( CVE-2026-142748 ) runs attacker code inside w3wp.exe from one unauthenticated HTTP request. iis2bleed ( CVE-2026-145705 ) reads past a cached file in HTTP.sys and can hand back web.config with its machineKey . Microsoft patched both on December 8,.",
-      "publishedAt": "2026-12-09T20:08:01Z",
-      "dayOffset": 1,
-      "ecosystem": "windows",
-      "category": "kernel",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
-      ],
-      "tags": [
         "Windows",
-        "Kernel",
-        "RCE"
-      ]
-    },
-    {
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "source": "GitHub Security Lab",
-      "sourceUrl": "https://github.com/github/securitylab",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "summary": "Every year, we celebrate the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. This year marks 12 years of the GitHub Security Bug Bounty program , and it was one of our.",
-      "publishedAt": "2026-12-09T17:01:50Z",
-      "dayOffset": 1,
-      "ecosystem": "web",
-      "category": "webstack",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-3854"
-      ],
-      "tags": [
-        "Web",
         "Webstack",
         "RCE"
       ]
     },
     {
-      "title": "How multilayered verification finds OWASP Top 10:2025 risks",
-      "source": "SonarSource",
-      "sourceUrl": "https://x.com/SonarSource",
-      "url": "https://www.sonarsource.com/blog/how-multilayered-verification-finds-owasp-top-10-2025-risks/",
-      "summary": "The threat landscape keeps shifting, code volumes keep growing, and the pressure on defenders grows with both, which leaves little room for friction: every extra tool or handoff between finding a problem and fixing it is time the team does not have. Those.",
-      "publishedAt": "2026-12-09T14:00:00Z",
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "source": "Project Zero",
+      "sourceUrl": "https://projectzero.google/",
+      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using.",
+      "publishedAt": "2026-12-10T08:00:00Z",
       "dayOffset": 1,
-      "ecosystem": "web",
-      "category": "kubernetes",
+      "ecosystem": "research",
+      "category": "research",
       "topic": "research",
       "cves": [],
+      "tags": []
+    },
+    {
+      "title": "ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149741.",
+      "publishedAt": "2026-12-10T06:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-149741"
+      ],
       "tags": [
-        "Web",
+        "RCE"
+      ]
+    },
+    {
+      "title": "ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to.",
+      "publishedAt": "2026-12-10T06:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "research",
+      "category": "kubernetes",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-149734"
+      ],
+      "tags": [
         "Kubernetes",
-        "File Read"
+        "Local Lpe"
+      ]
+    },
+    {
+      "title": "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
+      "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be.",
+      "publishedAt": "2026-12-10T06:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-149733"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this.",
+      "publishedAt": "2026-12-10T06:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "research",
+      "category": "kubernetes",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-149731"
+      ],
+      "tags": [
+        "Kubernetes",
+        "Local Lpe"
       ]
     }
   ],
@@ -327,24 +322,17 @@
       "category": "webstack",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
+      "pocUrl": "https://github.com/stevenyu113228/nemesiis-cve-2026-142748",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "core/__init__.py",
-          "core/client.py",
-          "core/fsbrowser.py",
-          "core/i18n.py",
-          "core/netutil.py",
-          "core/paths.py",
-          "core/revshell.py",
-          "core/scanner.py"
+          "nemesiis_rce.py",
+          "verify_only.py"
         ],
         "attackFiles": [
-          "core/scanner.py",
-          "ui/tab_check.py",
-          "ui/tab_shell.py"
+          "nemesiis_rce.py",
+          "verify_only.py"
         ],
         "hasUsage": false,
         "cveRefs": [
@@ -357,15 +345,15 @@
       "researcherUrl": "https://www.elastic.co/security-labs",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "1:28 AM CST",
-      "firstSeenAt": "2026-12-10T07:28:19Z",
+      "added": "3:45 AM CST",
+      "firstSeenAt": "2026-12-09T09:45:29Z",
       "language": "Python",
-      "summary": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
-      "technicalSummary": "NemesIIS ( CVE-2026-142748 ) runs attacker code inside w3wp.exe from one unauthenticated HTTP request. <a.",
-      "breakdown": "NemesIIS ( CVE-2026-142748 ) runs attacker code inside w3wp.exe from one unauthenticated HTTP request. <a.",
-      "whatBroke": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI\ncd NemesIIS-CVE-2026-142748-exploit-GUI\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "NemesIIS () \u2014 pre-auth RCE in IIS + ASP.NET Framework: reproduction and reflected-RCE PoC",
+      "technicalSummary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
+      "breakdown": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
+      "whatBroke": "NemesIIS () \u2014 pre-auth RCE in IIS + ASP.NET Framework: reproduction and reflected-RCE PoC",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at stevenyu113228/nemesiis-cve-2026-142748.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/stevenyu113228/nemesiis-cve-2026-142748\ncd nemesiis-cve-2026-142748\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed .NET Framework",
         "credential access from service context",
@@ -381,20 +369,88 @@
         "KEV"
       ],
       "confidence": 98,
-      "weaponization": 80,
-      "dayOffset": 0,
+      "weaponization": 99,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI"
+          "https://github.com/stevenyu113228/nemesiis-cve-2026-142748"
         ],
         [
           "Technical Paper",
-          "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection"
+          "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis"
         ],
         [
           "Vendor Advisory",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "ecosystem": "windows",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "Assess-IIS-Dec2026.ps1"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-105519",
+          "CVE-2026-142748"
+        ],
+        "language": "PowerShell"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Cisco Talos",
+      "researcherUrl": "https://blog.talosintelligence.com/",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "3:32 PM CST",
+      "firstSeenAt": "2026-12-10T21:32:43Z",
+      "language": "PowerShell",
+      "summary": "Read-only white-box PowerShell audit for the December 2026 IIS/ASP.NET vulnerabilities CVE-2026-142748 (NemesIIS, RCE) and (access-restriction bypass). Authorized use only; no exploit code.",
+      "technicalSummary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of <a.",
+      "breakdown": "Cisco Talos is tracking the out-of-band (OOB) disclosure of <a.",
+      "whatBroke": "Read-only white-box PowerShell audit for the December 2026 IIS/ASP.NET vulnerabilities CVE-2026-142748 (NemesIIS, RCE) and (access-restriction bypass). Authorized use only; no exploit code.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit\ncd CVE-2026-142748-CVE-2026-105519-IIS-audit\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed Windows",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Windows",
+        "Webstack",
+        "RCE",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit"
+        ],
+        [
+          "Technical Paper",
+          "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/"
+        ],
+        [
+          "Vendor Advisory",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
         ]
       ]
     },
@@ -448,7 +504,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -461,319 +517,66 @@
       ]
     },
     {
-      "cve": "CVE-2026-133005",
-      "title": "Reproducer for CVE-2026-133005 \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis.",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-133005",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "camel-spring-boot/docker-compose.yml"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-133005"
-        ],
-        "language": "Java"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "oscerd",
-      "researcherUrl": "https://github.com/oscerd",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "3:23 AM CST",
-      "firstSeenAt": "2026-12-09T09:23:14Z",
-      "language": "Java",
-      "summary": "Reproducer for \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis values with Redisson's default codec (unsafe deserialization / RCE, HIGH)",
-      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis values with Redisson's default codec (unsafe deserialization / RCE, HIGH)",
-      "breakdown": "Reproducer for \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis values with Redisson's default codec (unsafe deserialization / RCE, HIGH)",
-      "whatBroke": "Reproducer for \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis values with Redisson's default codec (unsafe deserialization / RCE, HIGH)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-133005.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-133005\ncd CVE-2026-133005\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/oscerd/CVE-2026-133005"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-133005.html"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-143147",
-      "title": "ROP privilege escalation exploit",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/tsalulsatou/CVE-2026-143147-PoC",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "src/exploit.c"
-        ],
-        "attackFiles": [
-          "src/exploit.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-143147"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "tsalulsatou",
-      "researcherUrl": "https://github.com/tsalulsatou",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "1:59 AM CST",
-      "firstSeenAt": "2026-12-08T07:59:17Z",
-      "language": "C",
-      "summary": "Linux kernel LPE (): XFRM AH-tunnel + UDP corked skb_shared_info OOB write, stack pivot to a user-page ROP stack",
-      "technicalSummary": "Linux kernel LPE (): XFRM AH-tunnel + UDP corked skb_shared_info OOB write, stack pivot to a user-page ROP stack",
-      "breakdown": "Linux kernel LPE (): XFRM AH-tunnel + UDP corked skb_shared_info OOB write, stack pivot to a user-page ROP stack",
-      "whatBroke": "Linux kernel LPE (): XFRM AH-tunnel + UDP corked skb_shared_info OOB write, stack pivot to a user-page ROP stack",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at tsalulsatou/CVE-2026-143147-PoC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/tsalulsatou/CVE-2026-143147-PoC\ncd CVE-2026-143147-PoC\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Local LPE"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 2,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/tsalulsatou/CVE-2026-143147-PoC"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/0f47fce51a98d3d9f439c16861d519a7b833a176"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-143152",
-      "title": "\u2014 `tcp: do not coalesce segments after FIN`",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "harness/build-kernel.sh",
-          "harness/build.sh",
-          "harness/push-cve143152.sh",
-          "harness/run-qemu.sh",
-          "harness/setpriv-shim.c",
-          "notes/diag/diag.c",
-          "notes/diag61/diag61.c",
-          "notes/exploration/exploit-6.6.c"
-        ],
-        "attackFiles": [
-          "notes/exploration/exploit-6.6.c",
-          "poc/exploit.c",
-          "poc/repro.c",
-          "poc/xcpfin.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-143152"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "CaptainAI-Labs",
-      "researcherUrl": "https://github.com/CaptainAI-Labs",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "2:00 AM CST",
-      "firstSeenAt": "2026-12-09T08:00:29Z",
-      "language": "C",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not coalesce segments after FIN A FIN consumes a sequence number. If another FIN segment is coalesced into an skb that already carries FIN, end_seq.",
-      "technicalSummary": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not coalesce segments after FIN A FIN consumes a sequence number. If another FIN segment is coalesced into an skb that already carries FIN, end_seq.",
-      "breakdown": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not coalesce segments after FIN A FIN consumes a sequence number. If another FIN segment is coalesced into an skb that already carries FIN, end_seq.",
-      "whatBroke": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not coalesce segments after FIN A FIN consumes a sequence number. If another FIN segment is coalesced into an skb that already carries FIN, end_seq.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152\ncd CaptainAI-LPE-CVE-2026-143152\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Memory Corruption"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/0fad9b99568afaf017a545302abca2b4b36b319b"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-107485",
-      "title": "Reproducer for CVE-2026-107485 \u2014 Apache Camel camel-platform-http-main management server access restrictions.",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-107485",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "docker-compose.yml"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-107485"
-        ],
-        "language": "Java"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "oscerd",
-      "researcherUrl": "https://github.com/oscerd",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "3:40 AM CST",
-      "firstSeenAt": "2026-12-09T09:40:46Z",
-      "language": "Java",
-      "summary": "Reproducer for \u2014 Apache Camel camel-platform-http-main management server access restrictions ignored on a shared HTTP port (authentication bypass, HIGH)",
-      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-platform-http-main management server access restrictions ignored on a shared HTTP port (authentication bypass, HIGH)",
-      "breakdown": "Reproducer for \u2014 Apache Camel camel-platform-http-main management server access restrictions ignored on a shared HTTP port (authentication bypass, HIGH)",
-      "whatBroke": "Reproducer for \u2014 Apache Camel camel-platform-http-main management server access restrictions ignored on a shared HTTP port (authentication bypass, HIGH)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-107485.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-107485\ncd CVE-2026-107485\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "Auth Bypass"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/oscerd/CVE-2026-107485"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-107485.html"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-120397",
-      "title": "Reproducer for CVE-2026-120397: Apache Camel camel-mina synchronous producer can return a previous request's.",
+      "cve": "CVE-2026-145705",
+      "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
       "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "critical",
+      "category": "webstack",
+      "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-120397",
+      "pocUrl": "https://github.com/YOLOP0wn/iis2bleed-exploit",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 7,
         "codeFiles": [
-          "docker-compose.yml"
+          "iis2bleed.py"
         ],
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-120397"
+          "CVE-2026-145705"
         ],
-        "language": "Java"
+        "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "oscerd",
-      "researcherUrl": "https://github.com/oscerd",
+      "researcher": "Elastic Security Labs",
+      "researcherUrl": "https://www.elastic.co/security-labs",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "11:38 AM CST",
-      "firstSeenAt": "2026-12-09T17:38:00Z",
-      "language": "Java",
-      "summary": "Reproducer for Apache Camel camel-mina synchronous producer can return a previous request's reply to a later exchange when disconnectOnNoReply=false",
-      "technicalSummary": "Reproducer for Apache Camel camel-mina synchronous producer can return a previous request's reply to a later exchange when disconnectOnNoReply=false",
-      "breakdown": "Reproducer for Apache Camel camel-mina synchronous producer can return a previous request's reply to a later exchange when disconnectOnNoReply=false",
-      "whatBroke": "Reproducer for Apache Camel camel-mina synchronous producer can return a previous request's reply to a later exchange when disconnectOnNoReply=false",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-120397.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-120397\ncd CVE-2026-120397\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "7:17 PM CST",
+      "firstSeenAt": "2026-12-11T01:17:01Z",
+      "language": "Python",
+      "summary": "Exploit for aka iis2bleed",
+      "technicalSummary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
+      "breakdown": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
+      "whatBroke": "Exploit for aka iis2bleed",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at YOLOP0wn/iis2bleed-exploit.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/YOLOP0wn/iis2bleed-exploit\ncd iis2bleed-exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Exchange",
-        "Session Theft"
+        "Webstack",
+        "Exploit"
       ],
       "confidence": 98,
-      "weaponization": 73,
+      "weaponization": 81,
       "dayOffset": 1,
       "links": [
         [
           "GitHub",
-          "https://github.com/oscerd/CVE-2026-120397"
+          "https://github.com/YOLOP0wn/iis2bleed-exploit"
+        ],
+        [
+          "Technical Paper",
+          "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis"
         ],
         [
           "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-120397.html"
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
         ]
       ]
     },
@@ -839,7 +642,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -852,200 +655,84 @@
       ]
     },
     {
-      "cve": "CVE-2026-121883",
-      "title": "Reproducer for CVE-2026-121883 \u2014 Apache Camel camel-netty unmarshals DefaultExchangeHolder without the.",
-      "ecosystem": "windows",
-      "category": "exchange",
+      "cve": "CVE-2026-143532",
+      "title": "Proof of Concept of CVE-2026-143532 on C++. (Works on Android)",
+      "ecosystem": "android",
+      "category": "mobile",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-121883",
+      "pocUrl": "https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 11,
         "codeFiles": [
-          "camel-spring-boot/docker-compose.yml"
+          "poc.cpp"
         ],
-        "attackFiles": [],
+        "attackFiles": [
+          "poc.cpp"
+        ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-121883"
+          "CVE-2026-143532"
         ],
-        "language": "Java"
+        "language": "C++"
       },
       "reliability": "reliable exploit",
-      "researcher": "oscerd",
-      "researcherUrl": "https://github.com/oscerd",
+      "researcher": "ilnarildarovuch2",
+      "researcherUrl": "https://github.com/ilnarildarovuch2",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "3:55 AM CST",
-      "firstSeenAt": "2026-12-09T09:55:28Z",
-      "language": "Java",
-      "summary": "Reproducer for \u2014 Apache Camel camel-netty unmarshals DefaultExchangeHolder without the transferExchange gate when using ObjectDecoder (unsafe deserialization, HIGH)",
-      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-netty unmarshals DefaultExchangeHolder without the transferExchange gate when using ObjectDecoder (unsafe deserialization, HIGH)",
-      "breakdown": "Reproducer for \u2014 Apache Camel camel-netty unmarshals DefaultExchangeHolder without the transferExchange gate when using ObjectDecoder (unsafe deserialization, HIGH)",
-      "whatBroke": "Reproducer for \u2014 Apache Camel camel-netty unmarshals DefaultExchangeHolder without the transferExchange gate when using ObjectDecoder (unsafe deserialization, HIGH)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-121883.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-121883\ncd CVE-2026-121883\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "6:05 AM CST",
+      "firstSeenAt": "2026-12-08T12:05:55Z",
+      "language": "C++",
+      "summary": "Proof of Concept of on C++. (Works on Android)",
+      "technicalSummary": "Proof of Concept of on C++. (Works on Android)",
+      "breakdown": "Proof of Concept of on C++. (Works on Android)",
+      "whatBroke": "Proof of Concept of on C++. (Works on Android)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at ilnarildarovuch2/CVE-2026-143532-PoC.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC\ncd CVE-2026-143532-PoC\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
-        "Exchange",
+        "Android",
+        "Mobile",
         "Exploit"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
-          "https://github.com/oscerd/CVE-2026-121883"
+          "https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC"
         ],
         [
           "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-121883.html"
+          "https://git.kernel.org/stable/c/19db021238269aa5114408582544c90baa0e3b96"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-122029",
-      "title": "Reproducer for CVE-2026-122029 \u2014 Apache Camel camel-hazelcast hazelcast-seda consumer unmarshals a.",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-122029",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "camel-spring-boot/docker-compose.yml"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-122029"
-        ],
-        "language": "Java"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "oscerd",
-      "researcherUrl": "https://github.com/oscerd",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "4:00 AM CST",
-      "firstSeenAt": "2026-12-09T10:00:08Z",
-      "language": "Java",
-      "summary": "Reproducer for \u2014 Apache Camel camel-hazelcast hazelcast-seda consumer unmarshals a DefaultExchangeHolder without the transferExchange gate (unsafe deserialization, HIGH)",
-      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-hazelcast hazelcast-seda consumer unmarshals a DefaultExchangeHolder without the transferExchange gate (unsafe deserialization, HIGH)",
-      "breakdown": "Reproducer for \u2014 Apache Camel camel-hazelcast hazelcast-seda consumer unmarshals a DefaultExchangeHolder without the transferExchange gate (unsafe deserialization, HIGH)",
-      "whatBroke": "Reproducer for \u2014 Apache Camel camel-hazelcast hazelcast-seda consumer unmarshals a DefaultExchangeHolder without the transferExchange gate (unsafe deserialization, HIGH)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-122029.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-122029\ncd CVE-2026-122029\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Exchange",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/oscerd/CVE-2026-122029"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-122029.html"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-126635",
-      "title": "Reproducer for CVE-2026-126635 \u2014 Apache Camel camel-odata discloses configured backend authentication in.",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-126635",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "camel-spring-boot/docker-compose.yml"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-126635"
-        ],
-        "language": "Java"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "oscerd",
-      "researcherUrl": "https://github.com/oscerd",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "4:33 AM CST",
-      "firstSeenAt": "2026-12-09T10:33:06Z",
-      "language": "Java",
-      "summary": "Reproducer for \u2014 Apache Camel camel-odata discloses configured backend authentication in HTTP response headers (information exposure, HIGH)",
-      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-odata discloses configured backend authentication in HTTP response headers (information exposure, HIGH)",
-      "breakdown": "Reproducer for \u2014 Apache Camel camel-odata discloses configured backend authentication in HTTP response headers (information exposure, HIGH)",
-      "whatBroke": "Reproducer for \u2014 Apache Camel camel-odata discloses configured backend authentication in HTTP response headers (information exposure, HIGH)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-126635.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-126635\ncd CVE-2026-126635\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Exchange",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/oscerd/CVE-2026-126635"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-126635.html"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-109112",
-      "title": "Reproducer for CVE-2026-109112: Apache Camel camel-telegram webhook accepts unauthenticated updates on a.",
+      "cve": "CVE-2026-133005",
+      "title": "Reproducer for CVE-2026-133005 \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis.",
       "ecosystem": "web",
       "category": "webstack",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-109112",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-133005",
       "pocValidation": {
         "valid": true,
         "score": 9,
         "codeFiles": [
-          "docker-compose.yml"
+          "camel-spring-boot/docker-compose.yml"
         ],
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-109112"
+          "CVE-2026-133005"
         ],
         "language": "Java"
       },
@@ -1054,15 +741,139 @@
       "researcherUrl": "https://github.com/oscerd",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "11:42 AM CST",
-      "firstSeenAt": "2026-12-09T17:42:12Z",
+      "added": "3:23 AM CST",
+      "firstSeenAt": "2026-12-09T09:23:14Z",
       "language": "Java",
-      "summary": "Reproducer for Apache Camel camel-telegram webhook accepts unauthenticated updates on a predictable default path",
-      "technicalSummary": "Reproducer for Apache Camel camel-telegram webhook accepts unauthenticated updates on a predictable default path",
-      "breakdown": "Reproducer for Apache Camel camel-telegram webhook accepts unauthenticated updates on a predictable default path",
-      "whatBroke": "Reproducer for Apache Camel camel-telegram webhook accepts unauthenticated updates on a predictable default path",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-109112.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-109112\ncd CVE-2026-109112\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Reproducer for \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis values with Redisson's default codec (unsafe deserialization / RCE, HIGH)",
+      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis values with Redisson's default codec (unsafe deserialization / RCE, HIGH)",
+      "breakdown": "Reproducer for \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis values with Redisson's default codec (unsafe deserialization / RCE, HIGH)",
+      "whatBroke": "Reproducer for \u2014 Apache Camel camel-redis RedisAggregationRepository deserializes Redis values with Redisson's default codec (unsafe deserialization / RCE, HIGH)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-133005.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-133005\ncd CVE-2026-133005\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/oscerd/CVE-2026-133005"
+        ],
+        [
+          "Vendor Advisory",
+          "https://camel.apache.org/security/CVE-2026-133005.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-143147",
+      "title": "ROP privilege escalation exploit",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/tsalulsatou/CVE-2026-143147-PoC",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "src/exploit.c"
+        ],
+        "attackFiles": [
+          "src/exploit.c"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-143147"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "tsalulsatou",
+      "researcherUrl": "https://github.com/tsalulsatou",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "1:59 AM CST",
+      "firstSeenAt": "2026-12-08T07:59:17Z",
+      "language": "C",
+      "summary": "Linux kernel LPE (): XFRM AH-tunnel + UDP corked skb_shared_info OOB write, stack pivot to a user-page ROP stack",
+      "technicalSummary": "Linux kernel LPE (): XFRM AH-tunnel + UDP corked skb_shared_info OOB write, stack pivot to a user-page ROP stack",
+      "breakdown": "Linux kernel LPE (): XFRM AH-tunnel + UDP corked skb_shared_info OOB write, stack pivot to a user-page ROP stack",
+      "whatBroke": "Linux kernel LPE (): XFRM AH-tunnel + UDP corked skb_shared_info OOB write, stack pivot to a user-page ROP stack",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at tsalulsatou/CVE-2026-143147-PoC.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/tsalulsatou/CVE-2026-143147-PoC\ncd CVE-2026-143147-PoC\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local LPE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 3,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/tsalulsatou/CVE-2026-143147-PoC"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/0f47fce51a98d3d9f439c16861d519a7b833a176"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-107489",
+      "title": "Reproducer for CVE-2026-107489 \u2014 Apache Camel camel-a2a derives the task owner from a shared API key or a.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-107489",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "camel-spring-boot/docker-compose.yml"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-107489"
+        ],
+        "language": "Java"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "oscerd",
+      "researcherUrl": "https://github.com/oscerd",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "6:07 AM CST",
+      "firstSeenAt": "2026-12-09T12:07:00Z",
+      "language": "Java",
+      "summary": "Reproducer for \u2014 Apache Camel camel-a2a derives the task owner from a shared API key or a missing token subject, exposing tasks across callers (improper authentication, MEDIUM)",
+      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-a2a derives the task owner from a shared API key or a missing token subject, exposing tasks across callers (improper authentication, MEDIUM)",
+      "breakdown": "Reproducer for \u2014 Apache Camel camel-a2a derives the task owner from a shared API key or a missing token subject, exposing tasks across callers (improper authentication, MEDIUM)",
+      "whatBroke": "Reproducer for \u2014 Apache Camel camel-a2a derives the task owner from a shared API key or a missing token subject, exposing tasks across callers (improper authentication, MEDIUM)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-107489.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-107489\ncd CVE-2026-107489\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "internal pivot from an internet-facing control point",
@@ -1076,26 +887,26 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/oscerd/CVE-2026-109112"
+          "https://github.com/oscerd/CVE-2026-107489"
         ],
         [
           "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-109112.html"
+          "https://camel.apache.org/security/CVE-2026-107489.html"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-128984",
-      "title": "Reproducer for CVE-2026-128984: Apache Camel camel-sftp passes file names to JSch as glob patterns, so.",
+      "cve": "CVE-2026-109120",
+      "title": "Reproducer for CVE-2026-109120: Apache Camel camel-oauth stateful bearer token processor binds the request.",
       "ecosystem": "web",
       "category": "webstack",
-      "severity": "high",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-128984",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-109120",
       "pocValidation": {
         "valid": true,
         "score": 9,
@@ -1105,7 +916,7 @@
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-128984"
+          "CVE-2026-109120"
         ],
         "language": "Java"
       },
@@ -1114,15 +925,15 @@
       "researcherUrl": "https://github.com/oscerd",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "11:57 AM CST",
-      "firstSeenAt": "2026-12-09T17:57:08Z",
+      "added": "7:39 AM CST",
+      "firstSeenAt": "2026-12-09T13:39:09Z",
       "language": "Java",
-      "summary": "Reproducer for Apache Camel camel-sftp passes file names to JSch as glob patterns, so wildcards act on other files in the directory",
-      "technicalSummary": "Reproducer for Apache Camel camel-sftp passes file names to JSch as glob patterns, so wildcards act on other files in the directory",
-      "breakdown": "Reproducer for Apache Camel camel-sftp passes file names to JSch as glob patterns, so wildcards act on other files in the directory",
-      "whatBroke": "Reproducer for Apache Camel camel-sftp passes file names to JSch as glob patterns, so wildcards act on other files in the directory",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-128984.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-128984\ncd CVE-2026-128984\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Reproducer for Apache Camel camel-oauth stateful bearer token processor binds the request token to the browser session (login CSRF)",
+      "technicalSummary": "Reproducer for Apache Camel camel-oauth stateful bearer token processor binds the request token to the browser session (login CSRF)",
+      "breakdown": "Reproducer for Apache Camel camel-oauth stateful bearer token processor binds the request token to the browser session (login CSRF)",
+      "whatBroke": "Reproducer for Apache Camel camel-oauth stateful bearer token processor binds the request token to the browser session (login CSRF)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-109120.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-109120\ncd CVE-2026-109120\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "internal pivot from an internet-facing control point",
@@ -1132,19 +943,247 @@
       "tags": [
         "Web",
         "Webstack",
-        "File Read"
+        "Session Theft"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/oscerd/CVE-2026-128984"
+          "https://github.com/oscerd/CVE-2026-109120"
         ],
         [
           "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-128984.html"
+          "https://camel.apache.org/security/CVE-2026-109120.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-113632",
+      "title": "Reproducer for CVE-2026-113632 \u2014 Apache Camel google components credential confusion: one API client built.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-113632",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "camel-spring-boot/docker-compose.yml"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-113632"
+        ],
+        "language": "Java"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "oscerd",
+      "researcherUrl": "https://github.com/oscerd",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:49 AM CST",
+      "firstSeenAt": "2026-12-09T11:49:50Z",
+      "language": "Java",
+      "summary": "Reproducer for \u2014 Apache Camel google components credential confusion: one API client built from the first endpoint's credentials served to every endpoint (data to wrong session, MEDIUM)",
+      "technicalSummary": "Reproducer for \u2014 Apache Camel google components credential confusion: one API client built from the first endpoint's credentials served to every endpoint (data to wrong session, MEDIUM)",
+      "breakdown": "Reproducer for \u2014 Apache Camel google components credential confusion: one API client built from the first endpoint's credentials served to every endpoint (data to wrong session, MEDIUM)",
+      "whatBroke": "Reproducer for \u2014 Apache Camel google components credential confusion: one API client built from the first endpoint's credentials served to every endpoint (data to wrong session, MEDIUM)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-113632.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-113632\ncd CVE-2026-113632\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "Session Theft"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/oscerd/CVE-2026-113632"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-116379",
+      "title": "Reproducer for CVE-2026-116379 \u2014 Apache Camel camel-oauth logs the session identifier at INFO and does not.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-116379",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "camel-spring-boot/docker-compose.yml"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-116379"
+        ],
+        "language": "Java"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "oscerd",
+      "researcherUrl": "https://github.com/oscerd",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:55 AM CST",
+      "firstSeenAt": "2026-12-09T11:55:50Z",
+      "language": "Java",
+      "summary": "Reproducer for \u2014 Apache Camel camel-oauth logs the session identifier at INFO and does not rotate it on authentication (insertion of sensitive information into log file, MEDIUM)",
+      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-oauth logs the session identifier at INFO and does not rotate it on authentication (insertion of sensitive information into log file, MEDIUM)",
+      "breakdown": "Reproducer for \u2014 Apache Camel camel-oauth logs the session identifier at INFO and does not rotate it on authentication (insertion of sensitive information into log file, MEDIUM)",
+      "whatBroke": "Reproducer for \u2014 Apache Camel camel-oauth logs the session identifier at INFO and does not rotate it on authentication (insertion of sensitive information into log file, MEDIUM)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-116379.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-116379\ncd CVE-2026-116379\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "Session Theft"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/oscerd/CVE-2026-116379"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-116484",
+      "title": "Reproducer for CVE-2026-116484 \u2014 Apache Camel camel-shiro cross-policy authentication bypass via JVM-global.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-116484",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "camel-spring-boot/docker-compose.yml"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-116484"
+        ],
+        "language": "Java"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "oscerd",
+      "researcherUrl": "https://github.com/oscerd",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:58 AM CST",
+      "firstSeenAt": "2026-12-09T11:58:20Z",
+      "language": "Java",
+      "summary": "Reproducer for \u2014 Apache Camel camel-shiro cross-policy authentication bypass via JVM-global SecurityManager (improper authentication, MEDIUM)",
+      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-shiro cross-policy authentication bypass via JVM-global SecurityManager (improper authentication, MEDIUM)",
+      "breakdown": "Reproducer for \u2014 Apache Camel camel-shiro cross-policy authentication bypass via JVM-global SecurityManager (improper authentication, MEDIUM)",
+      "whatBroke": "Reproducer for \u2014 Apache Camel camel-shiro cross-policy authentication bypass via JVM-global SecurityManager (improper authentication, MEDIUM)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-116484.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-116484\ncd CVE-2026-116484\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "Auth Bypass"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/oscerd/CVE-2026-116484"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-129902",
+      "title": "Reproducer for CVE-2026-129902 \u2014 Apache Camel camel-ftp CRLF command injection via file and directory names.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-129902",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "camel-spring-boot/docker-compose.yml"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-129902"
+        ],
+        "language": "Java"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "oscerd",
+      "researcherUrl": "https://github.com/oscerd",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:40 AM CST",
+      "firstSeenAt": "2026-12-09T11:40:23Z",
+      "language": "Java",
+      "summary": "Reproducer for \u2014 Apache Camel camel-ftp CRLF command injection via file and directory names (CRLF injection, HIGH)",
+      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-ftp CRLF command injection via file and directory names (CRLF injection, HIGH)",
+      "breakdown": "Reproducer for \u2014 Apache Camel camel-ftp CRLF command injection via file and directory names (CRLF injection, HIGH)",
+      "whatBroke": "Reproducer for \u2014 Apache Camel camel-ftp CRLF command injection via file and directory names (CRLF injection, HIGH)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-129902.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-129902\ncd CVE-2026-129902\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/oscerd/CVE-2026-129902"
         ]
       ]
     },
@@ -1198,40 +1237,32 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
           "https://github.com/oscerd/CVE-2026-135915"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-135915.html"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-107487",
-      "title": "Reproducer for CVE-2026-107487: Apache Camel camel-thrift consumer returns undeclared route exceptions to.",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "medium",
+      "cve": "CVE-2026-135918",
+      "title": "Reproducer for CVE-2026-135918 \u2014 Apache Camel camel-aws2-kinesis endpoints reuse the first endpoint's client.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-107487",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-135918",
       "pocValidation": {
         "valid": true,
         "score": 9,
         "codeFiles": [
-          "docker-compose.yml",
-          "src/main/java/org/apache/camel/component/thrift/generated/Calculator.java",
-          "src/main/java/org/apache/camel/component/thrift/generated/InvalidOperation.java",
-          "src/main/java/org/apache/camel/component/thrift/generated/Operation.java",
-          "src/main/java/org/apache/camel/component/thrift/generated/Work.java"
+          "camel-spring-boot/docker-compose.yml"
         ],
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-107487"
+          "CVE-2026-135918"
         ],
         "language": "Java"
       },
@@ -1240,59 +1271,54 @@
       "researcherUrl": "https://github.com/oscerd",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "7:46 AM CST",
-      "firstSeenAt": "2026-12-09T13:46:10Z",
+      "added": "6:00 AM CST",
+      "firstSeenAt": "2026-12-09T12:00:50Z",
       "language": "Java",
-      "summary": "Reproducer for Apache Camel camel-thrift consumer returns undeclared route exceptions to the remote client",
-      "technicalSummary": "Reproducer for Apache Camel camel-thrift consumer returns undeclared route exceptions to the remote client",
-      "breakdown": "Reproducer for Apache Camel camel-thrift consumer returns undeclared route exceptions to the remote client",
-      "whatBroke": "Reproducer for Apache Camel camel-thrift consumer returns undeclared route exceptions to the remote client",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-107487.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-107487\ncd CVE-2026-107487\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Reproducer for \u2014 Apache Camel camel-aws2-kinesis endpoints reuse the first endpoint's client across region and credential configurations (data to wrong session, MEDIUM)",
+      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-aws2-kinesis endpoints reuse the first endpoint's client across region and credential configurations (data to wrong session, MEDIUM)",
+      "breakdown": "Reproducer for \u2014 Apache Camel camel-aws2-kinesis endpoints reuse the first endpoint's client across region and credential configurations (data to wrong session, MEDIUM)",
+      "whatBroke": "Reproducer for \u2014 Apache Camel camel-aws2-kinesis endpoints reuse the first endpoint's client across region and credential configurations (data to wrong session, MEDIUM)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-135918.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-135918\ncd CVE-2026-135918\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
-        "Exchange",
-        "Exploit"
+        "Web",
+        "Webstack",
+        "Session Theft"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/oscerd/CVE-2026-107487"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-107487.html"
+          "https://github.com/oscerd/CVE-2026-135918"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-110471",
-      "title": "Reproducer for CVE-2026-110471: Apache Camel camel-pqc shares one stateful KeyGenerator across concurrent.",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "medium",
+      "cve": "CVE-2026-135919",
+      "title": "Reproducer for CVE-2026-135919 \u2014 Apache Camel camel-xmpp endpoint cache can deliver messages to the wrong.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-110471",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-135919",
       "pocValidation": {
         "valid": true,
         "score": 9,
         "codeFiles": [
-          "docker-compose.yml",
-          "src/main/java/org/apache/camel/component/pqc/InterleavingProbe.java",
-          "src/main/java/org/apache/camel/component/pqc/ProbedKeyGenerator.java"
+          "camel-spring-boot/docker-compose.yml"
         ],
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-110471"
+          "CVE-2026-135919"
         ],
         "language": "Java"
       },
@@ -1301,47 +1327,44 @@
       "researcherUrl": "https://github.com/oscerd",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "11:30 AM CST",
-      "firstSeenAt": "2026-12-09T17:30:43Z",
+      "added": "6:03 AM CST",
+      "firstSeenAt": "2026-12-09T12:03:54Z",
       "language": "Java",
-      "summary": "Reproducer for Apache Camel camel-pqc shares one stateful KeyGenerator across concurrent KEM operations without synchronization (race condition)",
-      "technicalSummary": "Reproducer for Apache Camel camel-pqc shares one stateful KeyGenerator across concurrent KEM operations without synchronization (race condition)",
-      "breakdown": "Reproducer for Apache Camel camel-pqc shares one stateful KeyGenerator across concurrent KEM operations without synchronization (race condition)",
-      "whatBroke": "Reproducer for Apache Camel camel-pqc shares one stateful KeyGenerator across concurrent KEM operations without synchronization (race condition)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-110471.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-110471\ncd CVE-2026-110471\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Reproducer for \u2014 Apache Camel camel-xmpp endpoint cache can deliver messages to the wrong participant or send them from the wrong account (data to wrong session, MEDIUM)",
+      "technicalSummary": "Reproducer for \u2014 Apache Camel camel-xmpp endpoint cache can deliver messages to the wrong participant or send them from the wrong account (data to wrong session, MEDIUM)",
+      "breakdown": "Reproducer for \u2014 Apache Camel camel-xmpp endpoint cache can deliver messages to the wrong participant or send them from the wrong account (data to wrong session, MEDIUM)",
+      "whatBroke": "Reproducer for \u2014 Apache Camel camel-xmpp endpoint cache can deliver messages to the wrong participant or send them from the wrong account (data to wrong session, MEDIUM)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-135919.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-135919\ncd CVE-2026-135919\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
-        "Exchange",
-        "Exploit"
+        "Web",
+        "Webstack",
+        "Session Theft"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/oscerd/CVE-2026-110471"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-110471.html"
+          "https://github.com/oscerd/CVE-2026-135919"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-121149",
-      "title": "Reproducer for CVE-2026-121149: Apache Camel camel-jpa evaluates CamelJpaParameters header string values as.",
+      "cve": "CVE-2026-120397",
+      "title": "Reproducer for CVE-2026-120397: Apache Camel camel-mina synchronous producer can return a previous request's.",
       "ecosystem": "windows",
       "category": "exchange",
-      "severity": "medium",
+      "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-121149",
+      "pocUrl": "https://github.com/oscerd/CVE-2026-120397",
       "pocValidation": {
         "valid": true,
         "score": 9,
@@ -1351,7 +1374,7 @@
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-121149"
+          "CVE-2026-120397"
         ],
         "language": "Java"
       },
@@ -1360,15 +1383,15 @@
       "researcherUrl": "https://github.com/oscerd",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "7:54 AM CST",
-      "firstSeenAt": "2026-12-09T13:54:33Z",
+      "added": "11:38 AM CST",
+      "firstSeenAt": "2026-12-09T17:38:00Z",
       "language": "Java",
-      "summary": "Reproducer for Apache Camel camel-jpa evaluates CamelJpaParameters header string values as Simple expressions (expression language injection)",
-      "technicalSummary": "Reproducer for Apache Camel camel-jpa evaluates CamelJpaParameters header string values as Simple expressions (expression language injection)",
-      "breakdown": "Reproducer for Apache Camel camel-jpa evaluates CamelJpaParameters header string values as Simple expressions (expression language injection)",
-      "whatBroke": "Reproducer for Apache Camel camel-jpa evaluates CamelJpaParameters header string values as Simple expressions (expression language injection)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-121149.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-121149\ncd CVE-2026-121149\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Reproducer for Apache Camel camel-mina synchronous producer can return a previous request's reply to a later exchange when disconnectOnNoReply=false",
+      "technicalSummary": "Reproducer for Apache Camel camel-mina synchronous producer can return a previous request's reply to a later exchange when disconnectOnNoReply=false",
+      "breakdown": "Reproducer for Apache Camel camel-mina synchronous producer can return a previous request's reply to a later exchange when disconnectOnNoReply=false",
+      "whatBroke": "Reproducer for Apache Camel camel-mina synchronous producer can return a previous request's reply to a later exchange when disconnectOnNoReply=false",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-120397.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-120397\ncd CVE-2026-120397\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "lateral movement if secrets or management access are recovered"
@@ -1381,74 +1404,11 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/oscerd/CVE-2026-121149"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-121149.html"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-135917",
-      "title": "Reproducer for CVE-2026-135917: Apache Camel camel-a2a nested agent route shares control headers between.",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "medium",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/oscerd/CVE-2026-135917",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "docker-compose.yml"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-135917"
-        ],
-        "language": "Java"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "oscerd",
-      "researcherUrl": "https://github.com/oscerd",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "12:02 PM CST",
-      "firstSeenAt": "2026-12-09T18:02:02Z",
-      "language": "Java",
-      "summary": "Reproducer for Apache Camel camel-a2a nested agent route shares control headers between consumer and producer (confused deputy)",
-      "technicalSummary": "Reproducer for Apache Camel camel-a2a nested agent route shares control headers between consumer and producer (confused deputy)",
-      "breakdown": "Reproducer for Apache Camel camel-a2a nested agent route shares control headers between consumer and producer (confused deputy)",
-      "whatBroke": "Reproducer for Apache Camel camel-a2a nested agent route shares control headers between consumer and producer (confused deputy)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at oscerd/CVE-2026-135917.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/oscerd/CVE-2026-135917\ncd CVE-2026-135917\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Exchange",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/oscerd/CVE-2026-135917"
-        ],
-        [
-          "Vendor Advisory",
-          "https://camel.apache.org/security/CVE-2026-135917.html"
+          "https://github.com/oscerd/CVE-2026-120397"
         ]
       ]
     }
