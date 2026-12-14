@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:09:13Z",
+  "updatedAt": "2026-12-14T04:19:22Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -93,7 +93,7 @@
       "url": "https://portswigger.net/research/pwned-as-intended",
       "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
       "publishedAt": "2026-12-12T17:00:00Z",
-      "dayOffset": 0,
+      "dayOffset": 1,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -103,13 +103,32 @@
       ]
     },
     {
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "source": "Huntress",
+      "sourceUrl": "https://www.huntress.com/blog",
+      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "summary": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "publishedAt": "2026-12-12T16:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "web",
+      "category": "webstack",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "Web",
+        "Webstack"
+      ]
+    },
+    {
       "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
       "source": "Unit 42",
       "sourceUrl": "https://unit42.paloaltonetworks.com/",
       "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
       "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited.",
       "publishedAt": "2026-12-11T18:38:29Z",
-      "dayOffset": 1,
+      "dayOffset": 2,
       "ecosystem": "windows",
       "category": "webstack",
       "topic": "research",
@@ -130,7 +149,7 @@
       "url": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
       "summary": "Elastic Defend now runs Linux ransomware protection on your servers, so an Executable and Linkable Format (ELF) encryptor that nobody has seen before gets blocked on what it does, rather than on what it matches. Threat actors ship a Linux build alongside the.",
       "publishedAt": "2026-12-11T16:45:00Z",
-      "dayOffset": 1,
+      "dayOffset": 2,
       "ecosystem": "windows",
       "category": "exchange",
       "topic": "research",
@@ -147,7 +166,7 @@
       "url": "https://www.sonarsource.com/blog/prioritize-your-dependency-fixes-with-sonarqube/",
       "summary": "AI now generates or significantly assists 65% of the code respondents commit, according to Sonar's latest State of Code Developer Survey . That code ships on top of open source dependencies, and attackers are going after known flaws in software. Verizon's.",
       "publishedAt": "2026-12-11T14:00:00Z",
-      "dayOffset": 1,
+      "dayOffset": 2,
       "ecosystem": "web",
       "category": "webstack",
       "topic": "research",
@@ -164,7 +183,7 @@
       "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned.",
       "publishedAt": "2026-12-11T06:00:00Z",
-      "dayOffset": 1,
+      "dayOffset": 2,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -182,7 +201,7 @@
       "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
       "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519 , affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches.",
       "publishedAt": "2026-12-11T01:30:30Z",
-      "dayOffset": 2,
+      "dayOffset": 3,
       "ecosystem": "windows",
       "category": "webstack",
       "topic": "research",
@@ -203,7 +222,7 @@
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
       "summary": "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from.",
       "publishedAt": "2026-12-10T22:01:44Z",
-      "dayOffset": 2,
+      "dayOffset": 3,
       "ecosystem": "web",
       "category": "webstack",
       "topic": "research",
@@ -215,32 +234,13 @@
       ]
     },
     {
-      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-      "source": "Huntress",
-      "sourceUrl": "https://www.huntress.com/blog",
-      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-      "summary": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-      "publishedAt": "2026-12-10T21:27:00Z",
-      "dayOffset": 2,
-      "ecosystem": "web",
-      "category": "webstack",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "tags": [
-        "Web",
-        "Webstack"
-      ]
-    },
-    {
       "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
       "source": "Elastic Security Labs",
       "sourceUrl": "https://www.elastic.co/security-labs",
       "url": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
       "summary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
       "publishedAt": "2026-12-10T20:00:00Z",
-      "dayOffset": 2,
+      "dayOffset": 3,
       "ecosystem": "windows",
       "category": "ntlm",
       "topic": "research",
@@ -261,7 +261,7 @@
       "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
       "summary": "It that time of the year for many of us where we are planning, shopping, and thinking of seasonal dishes, celebrations, and distractions. I know my family and I are already planning what to do weeks from now when there are vacations from school and Cisco's.",
       "publishedAt": "2026-12-10T19:00:00Z",
-      "dayOffset": 2,
+      "dayOffset": 3,
       "ecosystem": "windows",
       "category": "exchange",
       "topic": "research",
@@ -283,7 +283,7 @@
       "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
       "summary": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
       "publishedAt": "2026-12-10T14:00:31Z",
-      "dayOffset": 2,
+      "dayOffset": 3,
       "ecosystem": "windows",
       "category": "webstack",
       "topic": "research",
@@ -303,7 +303,7 @@
       "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
       "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using.",
       "publishedAt": "2026-12-10T08:00:00Z",
-      "dayOffset": 2,
+      "dayOffset": 3,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -316,17 +316,19 @@
       "cve": "CVE-2026-142748",
       "title": "Microsoft .NET Framework Code Injection Vulnerability",
       "ecosystem": "windows",
-      "category": "webstack",
-      "severity": "critical",
+      "category": "framework",
+      "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748",
+      "pocUrl": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
+          "NemesIIS-CVE-2026-142748-EN.py",
           "NemesIIS-CVE-2026-142748.py"
         ],
         "attackFiles": [
+          "NemesIIS-CVE-2026-142748-EN.py",
           "NemesIIS-CVE-2026-142748.py"
         ],
         "hasUsage": false,
@@ -340,36 +342,36 @@
       "researcherUrl": "https://www.elastic.co/security-labs",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "8:23 AM CST",
-      "firstSeenAt": "2026-12-12T14:23:45Z",
+      "added": "5:10 AM CST",
+      "firstSeenAt": "2026-12-09T11:10:53Z",
       "language": "Python",
-      "summary": "Exploit for (NemesIIS) \u2014 unauthenticated remote code execution in Microsoft IIS + ASP.NET Framework",
+      "summary": "NemesIIS-Exploit",
       "technicalSummary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
       "breakdown": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
-      "whatBroke": "Exploit for (NemesIIS) \u2014 unauthenticated remote code execution in Microsoft IIS + ASP.NET Framework",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at l3tchupkt/NemesIIS-CVE-2026-142748.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748\ncd NemesIIS-CVE-2026-142748\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "whatBroke": "NemesIIS-Exploit",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at AabyssZG/NemesIIS-CVE-2026-142748.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/AabyssZG/NemesIIS-CVE-2026-142748\ncd NemesIIS-CVE-2026-142748\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed .NET Framework",
         "credential access from service context",
         "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
+        "local privilege escalation after a foothold",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Webstack",
+        "Framework",
         "RCE",
         "KEV"
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 0,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
-          "https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748"
+          "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748"
         ],
         [
           "Technical Paper",
@@ -433,7 +435,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -450,116 +452,46 @@
       ]
     },
     {
-      "cve": "CVE-2026-86950",
-      "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "ecosystem": "ios",
-      "category": "mobile",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/glizzy5oblin/rev0ke",
-      "pocValidation": {
-        "valid": true,
-        "score": 7,
-        "codeFiles": [
-          "poc/CVE-2026-43689/poc_cve_2026_43689.c",
-          "poc/CVE-2026-65330/poc/poc_pac_bypass.c",
-          "poc/csrXamfi-65330/necp_trie_uaf_poc_platform.pl"
-        ],
-        "attackFiles": [
-          "poc/CVE-2026-43689/poc_cve_2026_43689.c",
-          "poc/CVE-2026-65330/poc/poc_pac_bypass.c",
-          "poc/csrXamfi-65330/necp_trie_uaf_poc_platform.pl"
-        ],
-        "hasUsage": true,
-        "cveRefs": [
-          "CVE-2026-43689",
-          "CVE-2026-64788",
-          "CVE-2026-65330",
-          "CVE-2026-65343",
-          "CVE-2026-86950"
-        ],
-        "language": "Objective-C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "glizzy5oblin",
-      "researcherUrl": "https://github.com/glizzy5oblin",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "1:15 AM CST",
-      "firstSeenAt": "2026-12-12T07:15:53Z",
-      "language": "Objective-C",
-      "summary": "rev0ke \u2014 the revoke() jailbreak: CVE-2026-43689 root exploit chain for iPhone 11 (A13/t8030) on iOS 26.5.2, fully decompiled, binary-diffed, and Evidence-backed",
-      "technicalSummary": "rev0ke \u2014 the revoke() jailbreak: CVE-2026-43689 root exploit chain for iPhone 11 (A13/t8030) on iOS 26.5.2, fully decompiled, binary-diffed, and Evidence-backed",
-      "breakdown": "rev0ke \u2014 the revoke() jailbreak: CVE-2026-43689 root exploit chain for iPhone 11 (A13/t8030) on iOS 26.5.2, fully decompiled, binary-diffed, and Evidence-backed",
-      "whatBroke": "rev0ke \u2014 the revoke() jailbreak: CVE-2026-43689 root exploit chain for iPhone 11 (A13/t8030) on iOS 26.5.2, fully decompiled, binary-diffed, and Evidence-backed",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at glizzy5oblin/rev0ke.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/glizzy5oblin/rev0ke\ncd rev0ke\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed Multiple Products",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "iOS",
-        "Mobile",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 94,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/glizzy5oblin/rev0ke"
-        ],
-        [
-          "Vendor Advisory",
-          "https://support.apple.com/en-us/149226"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-9198",
-      "title": "IBM Langflow Code Injection Vulnerability",
+      "cve": "CVE-2026-147577",
+      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
       "ecosystem": "cloud",
-      "category": "webstack",
+      "category": "vpn-edge",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/RiadhBenlamine/CVE-2026-9198-exploit",
+      "pocUrl": "https://github.com/dexteon/CVE-2026-147577-poc",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "exploit.py"
+          "poc_client.py",
+          "run.sh",
+          "target_server.py"
         ],
         "attackFiles": [
-          "exploit.py"
+          "poc_client.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-9198"
+          "CVE-2026-147577"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "RiadhBenlamine",
-      "researcherUrl": "https://github.com/RiadhBenlamine",
+      "researcher": "dexteon",
+      "researcherUrl": "https://github.com/dexteon",
       "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "7:57 AM CST",
-      "firstSeenAt": "2026-12-12T13:57:01Z",
+      "difficulty": "moderate",
+      "added": "4:02 AM CST",
+      "firstSeenAt": "2026-12-12T10:02:44Z",
       "language": "Python",
-      "summary": "This just quick enhancement for POC writen by Richard Howe <rhowe425>",
-      "technicalSummary": "This just quick enhancement for POC writen by Richard Howe <rhowe425>",
-      "breakdown": "This just quick enhancement for POC writen by Richard Howe <rhowe425>",
-      "whatBroke": "This just quick enhancement for POC writen by Richard Howe <rhowe425>",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at RiadhBenlamine/CVE-2026-9198-exploit.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/RiadhBenlamine/CVE-2026-9198-exploit\ncd CVE-2026-9198-exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "technicalSummary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "breakdown": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "whatBroke": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dexteon/CVE-2026-147577-poc.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dexteon/CVE-2026-147577-poc\ncd CVE-2026-147577-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
-        "initial access through exposed Langflow",
+        "initial access through exposed FortiAnalyzer and FortiManager",
         "credential access from service context",
         "webshell or command execution follow-up",
         "internal pivot from an internet-facing control point",
@@ -568,21 +500,21 @@
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Cloud",
-        "Webstack",
+        "VPN Edge",
         "RCE",
         "KEV"
       ],
       "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 0,
+      "weaponization": 76,
+      "dayOffset": 1,
       "links": [
         [
           "GitHub",
-          "https://github.com/RiadhBenlamine/CVE-2026-9198-exploit"
+          "https://github.com/dexteon/CVE-2026-147577-poc"
         ],
         [
           "Vendor Advisory",
-          "https://www.ibm.com/support/pages/node/7278927"
+          "https://www.fortiguard.com/psirt/FG-IR-26-290"
         ]
       ]
     },
@@ -593,34 +525,36 @@
       "category": "webstack",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/seifallahhomrani1/CVE-2026-145705",
+      "pocUrl": "https://github.com/Salehswt/Hunt-NemesIISBleedPass",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 4,
         "codeFiles": [
-          "iis2bleed.py"
+          "Hunt-NemesIISBleedPass.ps1"
         ],
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
+          "CVE-2026-105519",
+          "CVE-2026-142748",
           "CVE-2026-145705"
         ],
-        "language": "Python"
+        "language": "PowerShell"
       },
       "reliability": "reliable exploit",
       "researcher": "Elastic Security Labs",
       "researcherUrl": "https://www.elastic.co/security-labs",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "1:14 PM CST",
-      "firstSeenAt": "2026-12-12T19:14:14Z",
-      "language": "Python",
-      "summary": "HTTP/2 range over-read in http.sys leaks ASP.NET machineKey from IIS heap, chained with ViewState deserialization RCE",
+      "added": "10:38 AM CST",
+      "firstSeenAt": "2026-12-11T16:38:32Z",
+      "language": "PowerShell",
+      "summary": "PowerShell log hunter for NemesIIS (CVE-2026-142748), iis2bleed () and the IIS Forms-auth bypass (CVE-2026-105519). Point it at any IIS, WAF, proxy or firewall logs to find exploit attempts.",
       "technicalSummary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
       "breakdown": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
-      "whatBroke": "HTTP/2 range over-read in http.sys leaks ASP.NET machineKey from IIS heap, chained with ViewState deserialization RCE",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at seifallahhomrani1/CVE-2026-145705.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/seifallahhomrani1/CVE-2026-145705\ncd CVE-2026-145705\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "whatBroke": "PowerShell log hunter for NemesIIS (CVE-2026-142748), iis2bleed () and the IIS Forms-auth bypass (CVE-2026-105519). Point it at any IIS, WAF, proxy or firewall logs to find exploit attempts.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Salehswt/Hunt-NemesIISBleedPass.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Salehswt/Hunt-NemesIISBleedPass\ncd Hunt-NemesIISBleedPass\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "credential access from service context",
@@ -632,15 +566,15 @@
       "tags": [
         "Windows",
         "Webstack",
-        "RCE"
+        "Auth Bypass"
       ],
       "confidence": 98,
-      "weaponization": 83,
-      "dayOffset": 0,
+      "weaponization": 99,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/seifallahhomrani1/CVE-2026-145705"
+          "https://github.com/Salehswt/Hunt-NemesIISBleedPass"
         ],
         [
           "Technical Paper",
@@ -649,6 +583,71 @@
         [
           "Vendor Advisory",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-141275",
+      "title": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker.",
+      "ecosystem": "web",
+      "category": "vpn-edge",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/ex-cal1bur/CVE-2026-141275",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "lab.sh",
+          "poc.sh"
+        ],
+        "attackFiles": [
+          "poc.sh"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-141275"
+        ],
+        "language": "Shell"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "ex-cal1bur",
+      "researcherUrl": "https://github.com/ex-cal1bur",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "7:58 PM CST",
+      "firstSeenAt": "2026-12-13T01:58:50Z",
+      "language": "Shell",
+      "summary": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker lab, PoC and Nuclei templates.",
+      "technicalSummary": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker lab, PoC and Nuclei templates.",
+      "breakdown": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker lab, PoC and Nuclei templates.",
+      "whatBroke": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker lab, PoC and Nuclei templates.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at ex-cal1bur/CVE-2026-141275.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/ex-cal1bur/CVE-2026-141275\ncd CVE-2026-141275\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "VPN Edge",
+        "Auth Bypass"
+      ],
+      "confidence": 98,
+      "weaponization": 76,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/ex-cal1bur/CVE-2026-141275"
+        ],
+        [
+          "Vendor Advisory",
+          "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Virtual-Traffic-Manager-CVE-2026-141275-CVE-2026-142393"
         ]
       ]
     },
@@ -714,7 +713,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 5,
+      "dayOffset": 6,
       "links": [
         [
           "GitHub",
@@ -723,138 +722,6 @@
         [
           "Vendor Advisory",
           "https://git.kernel.org/stable/c/11a03ce3c4a62d84c10ccdfe47f8075006498568"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-143532",
-      "title": "Proof of Concept of CVE-2026-143532 on C++. (Works on Android)",
-      "ecosystem": "android",
-      "category": "mobile",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "poc.cpp"
-        ],
-        "attackFiles": [
-          "poc.cpp"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-143532"
-        ],
-        "language": "C++"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "ilnarildarovuch2",
-      "researcherUrl": "https://github.com/ilnarildarovuch2",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "6:05 AM CST",
-      "firstSeenAt": "2026-12-08T12:05:55Z",
-      "language": "C++",
-      "summary": "Proof of Concept of on C++. (Works on Android)",
-      "technicalSummary": "Proof of Concept of on C++. (Works on Android)",
-      "breakdown": "Proof of Concept of on C++. (Works on Android)",
-      "whatBroke": "Proof of Concept of on C++. (Works on Android)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at ilnarildarovuch2/CVE-2026-143532-PoC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC\ncd CVE-2026-143532-PoC\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Android",
-        "Mobile",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 4,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/19db021238269aa5114408582544c90baa0e3b96"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-84612",
-      "title": "Reverse engineering of iOS DeviceCheck: token format, BAA device identity, Secure Enclave path, Apple server.",
-      "ecosystem": "ios",
-      "category": "mobile",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Leeksov/ios-devicecheck-research",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "poc/DCProbe/build.sh",
-          "poc/DCProbe/project.yml",
-          "tools/frida/agent_app.js",
-          "tools/frida/agent_daemon.js",
-          "tools/frida/agent_iokit.js",
-          "tools/frida/agent_issue.js",
-          "tools/frida/agent_mad.js",
-          "tools/frida/build.sh"
-        ],
-        "attackFiles": [
-          "poc/DCProbe/build.sh",
-          "poc/DCProbe/project.yml",
-          "tools/frida/trigger.py",
-          "tools/python/verify_baa.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-84612"
-        ],
-        "language": "Objective-C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Leeksov",
-      "researcherUrl": "https://github.com/Leeksov",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "2:46 AM CST",
-      "firstSeenAt": "2026-12-11T08:46:26Z",
-      "language": "Objective-C",
-      "summary": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS.",
-      "technicalSummary": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS.",
-      "breakdown": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS.",
-      "whatBroke": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Leeksov/ios-devicecheck-research.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Leeksov/ios-devicecheck-research\ncd ios-devicecheck-research\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "iOS",
-        "Mobile",
-        "Session Theft"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Leeksov/ios-devicecheck-research"
-        ],
-        [
-          "Vendor Advisory",
-          "https://support.apple.com/en-us/149034"
         ]
       ]
     }
