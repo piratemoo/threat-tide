@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:26:41Z",
+  "updatedAt": "2026-12-16T21:38:22Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -87,6 +87,70 @@
   ],
   "research": [
     {
+      "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
+      "source": "Elastic Security Labs",
+      "sourceUrl": "https://www.elastic.co/security-labs",
+      "url": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
+      "summary": "More than two million containers run in Elastic Cloud in a single day, and the Elastic InfoSec team collects security telemetry from all of them, using Auditbeat , with just one binary and config file, along with a certificate. These logs have caught.",
+      "publishedAt": "2026-12-16T15:30:00Z",
+      "dayOffset": 0,
+      "ecosystem": "linux",
+      "category": "adcs",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "tags": [
+        "Linux",
+        "ADCS",
+        "RCE"
+      ]
+    },
+    {
+      "title": "Oracle Critical Security Patch Update, December 2026 Review",
+      "source": "Qualys Research",
+      "sourceUrl": "https://blog.qualys.com/",
+      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/16/oracle-critical-security-patch-update-december-2026-review",
+      "summary": "Oracle released its December edition of the Critical Security Patch Update. The update received patches for 305 security vulnerabilities. Some of the vulnerabilities addressed in this update impact more than one product. These patches address vulnerabilities.",
+      "publishedAt": "2026-12-16T14:36:17Z",
+      "dayOffset": 0,
+      "ecosystem": "research",
+      "category": "framework",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-127566",
+        "CVE-2026-47890",
+        "CVE-2026-65905"
+      ],
+      "tags": [
+        "Framework"
+      ]
+    },
+    {
+      "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
+      "source": "Qualys Research",
+      "sourceUrl": "https://blog.qualys.com/",
+      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations",
+      "summary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a second IIS flaw. CISA marks NemesIIS as used in ransomware campaigns. Eight of the ten combinations start with NemesIIS . The damage depends.",
+      "publishedAt": "2026-12-16T06:25:58Z",
+      "dayOffset": 0,
+      "ecosystem": "windows",
+      "category": "adcs",
+      "topic": "research",
+      "cves": [
+        "CVE-2025-24983",
+        "CVE-2026-105519",
+        "CVE-2026-118158",
+        "CVE-2026-122851",
+        "CVE-2026-125570"
+      ],
+      "tags": [
+        "Windows",
+        "ADCS",
+        "RCE"
+      ]
+    },
+    {
       "title": "Why Qualys Scored Highest in All Categories in the 2026 GigaOm Radar for Patch Management",
       "source": "Qualys Research",
       "sourceUrl": "https://blog.qualys.com/",
@@ -101,6 +165,25 @@
       "tags": [
         "Windows",
         "VPN Edge"
+      ]
+    },
+    {
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "source": "Huntress",
+      "sourceUrl": "https://www.huntress.com/blog",
+      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "summary": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "publishedAt": "2026-12-15T22:00:00Z",
+      "dayOffset": 1,
+      "ecosystem": "web",
+      "category": "webstack",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "Web",
+        "Webstack"
       ]
     },
     {
@@ -226,142 +309,136 @@
         "Webstack",
         "RCE"
       ]
-    },
-    {
-      "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress",
-      "source": "Huntress",
-      "sourceUrl": "https://www.huntress.com/blog",
-      "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
-      "summary": "Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress",
-      "publishedAt": "2026-12-14T14:00:00Z",
-      "dayOffset": 2,
-      "ecosystem": "phishing",
-      "category": "phishing",
-      "topic": "phishing",
-      "cves": [],
-      "tags": [
-        "Phishing"
-      ]
-    },
-    {
-      "title": "Pwned as intended: weaponizing documentation at scale",
-      "source": "PortSwigger Research",
-      "sourceUrl": "https://portswigger.net/research",
-      "url": "https://portswigger.net/research/pwned-as-intended",
-      "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
-      "publishedAt": "2026-12-12T17:00:00Z",
-      "dayOffset": 4,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [],
-      "tags": [
-        "Auth Bypass"
-      ]
-    },
-    {
-      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-      "source": "Huntress",
-      "sourceUrl": "https://www.huntress.com/blog",
-      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-      "summary": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-      "publishedAt": "2026-12-12T16:00:00Z",
-      "dayOffset": 4,
-      "ecosystem": "web",
-      "category": "webstack",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "tags": [
-        "Web",
-        "Webstack"
-      ]
-    },
-    {
-      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
-      "source": "Unit 42",
-      "sourceUrl": "https://unit42.paloaltonetworks.com/",
-      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-      "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited.",
-      "publishedAt": "2026-12-11T18:38:29Z",
-      "dayOffset": 5,
-      "ecosystem": "windows",
-      "category": "webstack",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748",
-        "CVE-2026-145705"
-      ],
-      "tags": [
-        "Windows",
-        "Webstack"
-      ]
     }
   ],
   "vulns": [
     {
+      "cve": "CVE-2026-105519",
+      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "ecosystem": "windows",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/VeeamCoder/iis-dec2026-cve-hunting",
+      "pocValidation": {
+        "valid": true,
+        "score": 7,
+        "codeFiles": [
+          "Find-IISDec2026Exploits.ps1",
+          "Test-Dec2026IISPatches.ps1"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-105519",
+          "CVE-2026-142748"
+        ],
+        "language": "PowerShell"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Qualys Research",
+      "researcherUrl": "https://blog.qualys.com/",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "7:26 AM CST",
+      "firstSeenAt": "2026-12-16T13:26:48Z",
+      "language": "PowerShell",
+      "summary": "Read-only PowerShell tools to hunt IIS logs for NemesIIS (CVE-2026-142748) and IIS auth bypass () exploit requests, and to check that the December 2026 fixes are installed and active. Works on live servers and Veeam restore.",
+      "technicalSummary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
+      "breakdown": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
+      "whatBroke": "Read-only PowerShell tools to hunt IIS logs for NemesIIS (CVE-2026-142748) and IIS auth bypass () exploit requests, and to check that the December 2026 fixes are installed and active. Works on live servers and Veeam restore.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at VeeamCoder/iis-dec2026-cve-hunting.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/VeeamCoder/iis-dec2026-cve-hunting\ncd iis-dec2026-cve-hunting\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed Windows",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Windows",
+        "Webstack",
+        "Auth Bypass",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/VeeamCoder/iis-dec2026-cve-hunting"
+        ],
+        [
+          "Technical Paper",
+          "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
+        ],
+        [
+          "Vendor Advisory",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+        ]
+      ]
+    },
+    {
       "cve": "CVE-2026-142748",
       "title": "Microsoft .NET Framework Code Injection Vulnerability",
       "ecosystem": "windows",
-      "category": "framework",
-      "severity": "high",
+      "category": "webstack",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/Cubiaa/nemesiis-cve-2026-142748",
+      "pocUrl": "https://github.com/VeeamCoder/iis-dec2026-cve-hunting",
       "pocValidation": {
         "valid": true,
-        "score": 12,
+        "score": 7,
         "codeFiles": [
-          "cmd/nemesiis_rce/main.go",
-          "cmd/verify_only/main.go",
-          "internal/nemesiis/nemesiis.go"
+          "Find-IISDec2026Exploits.ps1",
+          "Test-Dec2026IISPatches.ps1"
         ],
-        "attackFiles": [
-          "cmd/nemesiis_rce/main.go",
-          "cmd/verify_only/main.go"
-        ],
-        "hasUsage": true,
+        "attackFiles": [],
+        "hasUsage": false,
         "cveRefs": [
+          "CVE-2026-105519",
           "CVE-2026-142748"
         ],
-        "language": "Go"
+        "language": "PowerShell"
       },
       "reliability": "reliable exploit",
       "researcher": "Elastic Security Labs",
       "researcherUrl": "https://www.elastic.co/security-labs",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "1:22 AM CST",
-      "firstSeenAt": "2026-12-15T07:22:25Z",
-      "language": "Go",
-      "summary": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
+      "added": "7:26 AM CST",
+      "firstSeenAt": "2026-12-16T13:26:48Z",
+      "language": "PowerShell",
+      "summary": "Read-only PowerShell tools to hunt IIS logs for NemesIIS () and IIS auth bypass (CVE-2026-105519) exploit requests, and to check that the December 2026 fixes are installed and active. Works on live servers and Veeam restore.",
       "technicalSummary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
       "breakdown": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
-      "whatBroke": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Cubiaa/nemesiis-cve-2026-142748.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Cubiaa/nemesiis-cve-2026-142748\ncd nemesiis-cve-2026-142748\ngo run . --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "whatBroke": "Read-only PowerShell tools to hunt IIS logs for NemesIIS () and IIS auth bypass (CVE-2026-105519) exploit requests, and to check that the December 2026 fixes are installed and active. Works on live servers and Veeam restore.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at VeeamCoder/iis-dec2026-cve-hunting.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/VeeamCoder/iis-dec2026-cve-hunting\ncd iis-dec2026-cve-hunting\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed .NET Framework",
         "credential access from service context",
         "webshell or command execution follow-up",
-        "local privilege escalation after a foothold",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Framework",
-        "RCE",
+        "Webstack",
+        "Auth Bypass",
         "KEV"
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 1,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
-          "https://github.com/Cubiaa/nemesiis-cve-2026-142748"
+          "https://github.com/VeeamCoder/iis-dec2026-cve-hunting"
         ],
         [
           "Technical Paper",
@@ -374,268 +451,40 @@
       ]
     },
     {
-      "cve": "CVE-2026-105519",
-      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "ecosystem": "windows",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
-      "pocValidation": {
-        "valid": true,
-        "score": 6,
-        "codeFiles": [
-          "NemesIIS-CVE-2026-142748-PoC.py",
-          "iis2bleed.py",
-          "iisbypass.py",
-          "iischeck.py",
-          "nemesiis-check.py",
-          "pack.py",
-          "postex.py",
-          "shell.py"
-        ],
-        "attackFiles": [
-          "NemesIIS-CVE-2026-142748-PoC.py",
-          "nemesiis-check.py",
-          "shell.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-105519",
-          "CVE-2026-142748",
-          "CVE-2026-145705"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Qualys Research",
-      "researcherUrl": "https://blog.qualys.com/",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "4:31 AM CST",
-      "firstSeenAt": "2026-12-11T10:31:28Z",
-      "language": "Python",
-      "summary": "Multi-CVE IIS/ASP.NET exploit toolkit \u2014 CVE-2026-142748 (NemesIIS), (IIS Bypass), CVE-2026-145705 (IIS2Bleed)",
-      "technicalSummary": "Update, December 11, 2026: This post now covers two more flaws that affect the same IIS servers: CVE-2026-105519, which Microsoft patched out of band on December 10, and iis2bleed (CVE-2026-145705). If you.",
-      "breakdown": "Update, December 11, 2026: This post now covers two more flaws that affect the same IIS servers: CVE-2026-105519, which Microsoft patched out of band on December 10, and iis2bleed (CVE-2026-145705). If you.",
-      "whatBroke": "Multi-CVE IIS/ASP.NET exploit toolkit \u2014 CVE-2026-142748 (NemesIIS), (IIS Bypass), CVE-2026-145705 (IIS2Bleed)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at hazartaspinar/IIS-Exploit-Pack.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/hazartaspinar/IIS-Exploit-Pack\ncd IIS-Exploit-Pack\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed Windows",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 5,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/hazartaspinar/IIS-Exploit-Pack"
-        ],
-        [
-          "Technical Paper",
-          "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-109618",
-      "title": "PHP Memory Corruption Vulnerability",
-      "ecosystem": "web",
-      "category": "kubernetes",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/fleajion/PHP2shell-Labs",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "Docker/docker-compose.yml",
-          "Docker/www/index.php",
-          "exploit.py",
-          "install.sh",
-          "lab/phpmyadmin/config.inc.php",
-          "lab/phpmyadmin/docker-compose.yml",
-          "lab/wordpresss/docker-compose.yml",
-          "lab/wordpresss/wp-config.php"
-        ],
-        "attackFiles": [
-          "exploit.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-109618",
-          "CVE-2026-109619"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "fleajion",
-      "researcherUrl": "https://github.com/fleajion",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "11:28 AM CST",
-      "firstSeenAt": "2026-12-13T17:28:05Z",
-      "language": "Python",
-      "summary": "Proof of Concept (PoC) for the PHP2shell vulnerabilities (and CVE-2026-109619) download and run it safely within your Docker environment.",
-      "technicalSummary": "Proof of Concept (PoC) for the PHP2shell vulnerabilities (and CVE-2026-109619) download and run it safely within your Docker environment.",
-      "breakdown": "Proof of Concept (PoC) for the PHP2shell vulnerabilities (and CVE-2026-109619) download and run it safely within your Docker environment.",
-      "whatBroke": "Proof of Concept (PoC) for the PHP2shell vulnerabilities (and CVE-2026-109619) download and run it safely within your Docker environment.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at fleajion/PHP2shell-Labs.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/fleajion/PHP2shell-Labs\ncd PHP2shell-Labs\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed PHP",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Kubernetes",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/fleajion/PHP2shell-Labs"
-        ],
-        [
-          "Vendor Advisory",
-          "https://www.php.net/"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-109619",
-      "title": "PHP Stale Internal Request-State Vulnerability",
-      "ecosystem": "web",
-      "category": "kubernetes",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/fleajion/PHP2shell-Labs",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "Docker/docker-compose.yml",
-          "Docker/www/index.php",
-          "exploit.py",
-          "install.sh",
-          "lab/phpmyadmin/config.inc.php",
-          "lab/phpmyadmin/docker-compose.yml",
-          "lab/wordpresss/docker-compose.yml",
-          "lab/wordpresss/wp-config.php"
-        ],
-        "attackFiles": [
-          "exploit.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-109618",
-          "CVE-2026-109619"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "fleajion",
-      "researcherUrl": "https://github.com/fleajion",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "11:28 AM CST",
-      "firstSeenAt": "2026-12-13T17:28:05Z",
-      "language": "Python",
-      "summary": "Proof of Concept (PoC) for the PHP2shell vulnerabilities (CVE-2026-109618 and ) download and run it safely within your Docker environment.",
-      "technicalSummary": "Proof of Concept (PoC) for the PHP2shell vulnerabilities (CVE-2026-109618 and ) download and run it safely within your Docker environment.",
-      "breakdown": "Proof of Concept (PoC) for the PHP2shell vulnerabilities (CVE-2026-109618 and ) download and run it safely within your Docker environment.",
-      "whatBroke": "Proof of Concept (PoC) for the PHP2shell vulnerabilities (CVE-2026-109618 and ) download and run it safely within your Docker environment.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at fleajion/PHP2shell-Labs.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/fleajion/PHP2shell-Labs\ncd PHP2shell-Labs\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed PHP",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Kubernetes",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/fleajion/PHP2shell-Labs"
-        ],
-        [
-          "Vendor Advisory",
-          "https://www.php.net/"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-140097",
       "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
       "ecosystem": "cloud",
       "category": "webstack",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/lazywack/vite-CVE-2026-140097-POC",
+      "pocUrl": "https://github.com/elmatador27/cve-2026-140097-vite-check",
       "pocValidation": {
         "valid": true,
-        "score": 12,
+        "score": 9,
         "codeFiles": [
-          "poc.py",
-          "src/main.js",
-          "vite.config.js"
+          "mcp_server.py"
         ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": true,
+        "attackFiles": [],
+        "hasUsage": false,
         "cveRefs": [
           "CVE-2026-140097"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "lazywack",
-      "researcherUrl": "https://github.com/lazywack",
+      "researcher": "elmatador27",
+      "researcherUrl": "https://github.com/elmatador27",
       "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "3:11 AM CST",
-      "firstSeenAt": "2026-12-15T09:11:40Z",
+      "difficulty": "easy",
+      "added": "12:00 PM CST",
+      "firstSeenAt": "2026-12-15T18:00:58Z",
       "language": "Python",
-      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code.",
-      "technicalSummary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code.",
-      "breakdown": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code.",
-      "whatBroke": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at lazywack/vite-CVE-2026-140097-POC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/lazywack/vite-CVE-2026-140097-POC\ncd vite-CVE-2026-140097-POC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "(Vite dev server RCE) vulnerability checker \u2014 MCP server + key check",
+      "technicalSummary": "(Vite dev server RCE) vulnerability checker \u2014 MCP server + key check",
+      "breakdown": "(Vite dev server RCE) vulnerability checker \u2014 MCP server + key check",
+      "whatBroke": "(Vite dev server RCE) vulnerability checker \u2014 MCP server + key check",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at elmatador27/cve-2026-140097-vite-check.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/elmatador27/cve-2026-140097-vite-check\ncd cve-2026-140097-vite-check\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed Vite",
         "credential access from service context",
@@ -651,157 +500,16 @@
         "KEV"
       ],
       "confidence": 98,
-      "weaponization": 76,
+      "weaponization": 99,
       "dayOffset": 1,
       "links": [
         [
           "GitHub",
-          "https://github.com/lazywack/vite-CVE-2026-140097-POC"
+          "https://github.com/elmatador27/cve-2026-140097-vite-check"
         ],
         [
           "Vendor Advisory",
           "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-145705",
-      "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
-      "ecosystem": "windows",
-      "category": "webstack",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
-      "pocValidation": {
-        "valid": true,
-        "score": 6,
-        "codeFiles": [
-          "NemesIIS-CVE-2026-142748-PoC.py",
-          "iis2bleed.py",
-          "iisbypass.py",
-          "iischeck.py",
-          "nemesiis-check.py",
-          "pack.py",
-          "postex.py",
-          "shell.py"
-        ],
-        "attackFiles": [
-          "NemesIIS-CVE-2026-142748-PoC.py",
-          "nemesiis-check.py",
-          "shell.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-105519",
-          "CVE-2026-142748",
-          "CVE-2026-145705"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Elastic Security Labs",
-      "researcherUrl": "https://www.elastic.co/security-labs",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "4:31 AM CST",
-      "firstSeenAt": "2026-12-11T10:31:28Z",
-      "language": "Python",
-      "summary": "Multi-CVE IIS/ASP.NET exploit toolkit \u2014 CVE-2026-142748 (NemesIIS), CVE-2026-105519 (IIS Bypass), (IIS2Bleed)",
-      "technicalSummary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
-      "breakdown": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
-      "whatBroke": "Multi-CVE IIS/ASP.NET exploit toolkit \u2014 CVE-2026-142748 (NemesIIS), CVE-2026-105519 (IIS Bypass), (IIS2Bleed)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at hazartaspinar/IIS-Exploit-Pack.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/hazartaspinar/IIS-Exploit-Pack\ncd IIS-Exploit-Pack\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Webstack",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 5,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/hazartaspinar/IIS-Exploit-Pack"
-        ],
-        [
-          "Technical Paper",
-          "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-142383",
-      "title": "PoC for CVE-2026-142383 (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb management GUI.",
-      "ecosystem": "web",
-      "category": "vpn-edge",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/pouyadarabi/CVE-2026-142383",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "cve-2026-142383.py"
-        ],
-        "attackFiles": [
-          "cve-2026-142383.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-142383"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "pouyadarabi",
-      "researcherUrl": "https://github.com/pouyadarabi",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:07 AM CST",
-      "firstSeenAt": "2026-12-13T11:07:37Z",
-      "language": "Python",
-      "summary": "PoC for (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb management GUI via path confusion (CVSS 9.8).",
-      "technicalSummary": "PoC for (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb management GUI via path confusion (CVSS 9.8).",
-      "breakdown": "PoC for (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb management GUI via path confusion (CVSS 9.8).",
-      "whatBroke": "PoC for (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb management GUI via path confusion (CVSS 9.8).",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at pouyadarabi/CVE-2026-142383.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/pouyadarabi/CVE-2026-142383\ncd CVE-2026-142383\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "VPN Edge",
-        "Auth Bypass"
-      ],
-      "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/pouyadarabi/CVE-2026-142383"
-        ],
-        [
-          "Vendor Advisory",
-          "https://fortiguard.fortinet.com/psirt/#7607"
         ]
       ]
     },
@@ -873,267 +581,6 @@
         [
           "Vendor Advisory",
           "https://support.apple.com/en-us/149034"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-141275",
-      "title": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker.",
-      "ecosystem": "web",
-      "category": "vpn-edge",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/ex-cal1bur/CVE-2026-141275",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "lab.sh",
-          "poc.sh"
-        ],
-        "attackFiles": [
-          "poc.sh"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-141275"
-        ],
-        "language": "Shell"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "ex-cal1bur",
-      "researcherUrl": "https://github.com/ex-cal1bur",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "7:58 PM CST",
-      "firstSeenAt": "2026-12-13T01:58:50Z",
-      "language": "Shell",
-      "summary": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker lab, PoC and Nuclei templates.",
-      "technicalSummary": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker lab, PoC and Nuclei templates.",
-      "breakdown": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker lab, PoC and Nuclei templates.",
-      "whatBroke": "Ivanti Virtual Traffic Manager (vTM) pre-auth admin authentication bypass via unsigned SAML response. Docker lab, PoC and Nuclei templates.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at ex-cal1bur/CVE-2026-141275.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/ex-cal1bur/CVE-2026-141275\ncd CVE-2026-141275\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "VPN Edge",
-        "Auth Bypass"
-      ],
-      "confidence": 98,
-      "weaponization": 76,
-      "dayOffset": 4,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/ex-cal1bur/CVE-2026-141275"
-        ],
-        [
-          "Vendor Advisory",
-          "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Virtual-Traffic-Manager-CVE-2026-141275-CVE-2026-142393"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-103397",
-      "title": "Proof-of-concept (PoC) for CVE-2026-103397 \u2014 OpenSave before 2.4.0-beta.1 Authentication Bypass via Spoofed.",
-      "ecosystem": "cloud",
-      "category": "ntlm",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/mansurmavlankulov/CVE-2026-103397",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "poc/lab/main.go",
-          "poc/run-poc.sh"
-        ],
-        "attackFiles": [
-          "poc/lab/main.go",
-          "poc/run-poc.sh"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-103397"
-        ],
-        "language": "Go"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "mansurmavlankulov",
-      "researcherUrl": "https://github.com/mansurmavlankulov",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "11:54 PM CST",
-      "firstSeenAt": "2026-12-14T05:54:41Z",
-      "language": "Go",
-      "summary": "Proof-of-concept (PoC) for \u2014 OpenSave before 2.4.0-beta.1 Authentication Bypass via Spoofed Relay Sender.",
-      "technicalSummary": "Proof-of-concept (PoC) for \u2014 OpenSave before 2.4.0-beta.1 Authentication Bypass via Spoofed Relay Sender.",
-      "breakdown": "Proof-of-concept (PoC) for \u2014 OpenSave before 2.4.0-beta.1 Authentication Bypass via Spoofed Relay Sender.",
-      "whatBroke": "Proof-of-concept (PoC) for \u2014 OpenSave before 2.4.0-beta.1 Authentication Bypass via Spoofed Relay Sender.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at mansurmavlankulov/CVE-2026-103397.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/mansurmavlankulov/CVE-2026-103397\ncd CVE-2026-103397\ngo run . --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "identity escalation or relay path",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "Ntlm",
-        "Auth Bypass"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/mansurmavlankulov/CVE-2026-103397"
-        ],
-        [
-          "Vendor Advisory",
-          "https://gist.github.com/mansurmavlankulov/2ca66f95965fb9d4aab353bcf2434cdb"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-143204",
-      "title": "/ CVE-2026-143466: Linux kernel socket use-after-free (Use-After-Rebirth)",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "build.sh",
-          "poc.c",
-          "target.c"
-        ],
-        "attackFiles": [
-          "poc.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-143204"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "dexteon",
-      "researcherUrl": "https://github.com/dexteon",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "7:05 PM CST",
-      "firstSeenAt": "2026-12-14T01:05:12Z",
-      "language": "C",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in,.",
-      "technicalSummary": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in,.",
-      "breakdown": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in,.",
-      "whatBroke": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in,.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dexteon/cve-2026-143204-linux-socket-uaf-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc\ncd cve-2026-143204-linux-socket-uaf-poc\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Session Theft"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/0b29f696c06a21f8bce84345d57ffbe82a11e11b"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-98260",
-      "title": "English translation of 173808933/TimerRoot (conf-driven): Android front end for CVE-2026-98260 with a root.",
-      "ecosystem": "android",
-      "category": "mobile",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Sehan64/TimerRoot-EN",
-      "pocValidation": {
-        "valid": true,
-        "score": 7,
-        "codeFiles": [
-          ".github/workflows/build.yml",
-          "app/src/main/java/com/kpgc/timerroot/LogShareProvider.java",
-          "app/src/main/java/com/kpgc/timerroot/MainActivity.java",
-          "app/src/main/java/com/kpgc/timerroot/UserService.java",
-          "app/src/main/java/com/kpgc/timerroot/adb/AdbFlow.java",
-          "app/src/main/java/com/kpgc/timerroot/adb/AdbKeyStore.java",
-          "app/src/main/java/com/kpgc/timerroot/adb/AdbLink.java",
-          "app/src/main/java/com/kpgc/timerroot/adb/PairingNotification.java"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-98260"
-        ],
-        "language": "Java"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Sehan64",
-      "researcherUrl": "https://github.com/Sehan64",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "11:13 PM CST",
-      "firstSeenAt": "2026-12-13T05:13:26Z",
-      "language": "Java",
-      "summary": "English translation of 173808933/TimerRoot (conf-driven): Android front end for with a root shell + KernelSU late-load",
-      "technicalSummary": "English translation of 173808933/TimerRoot (conf-driven): Android front end for with a root shell + KernelSU late-load",
-      "breakdown": "English translation of 173808933/TimerRoot (conf-driven): Android front end for with a root shell + KernelSU late-load",
-      "whatBroke": "English translation of 173808933/TimerRoot (conf-driven): Android front end for with a root shell + KernelSU late-load",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Sehan64/TimerRoot-EN.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Sehan64/TimerRoot-EN\ncd TimerRoot-EN\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Android",
-        "Mobile",
-        "Memory Corruption"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 4,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Sehan64/TimerRoot-EN"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/6f1977cea3e85cd8ab55fb337d3e1725fe61d1ce"
         ]
       ]
     }
