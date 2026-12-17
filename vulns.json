@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:18:18Z",
+  "updatedAt": "2026-12-17T22:43:29Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -87,6 +87,29 @@
   ],
   "research": [
     {
+      "title": "Pour one out for our incident response friends",
+      "source": "Cisco Talos",
+      "sourceUrl": "https://blog.talosintelligence.com/",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "summary": "Whooooweeeee! What a heck of a past 60 days. NemesIIS , am I right? Or was it PHP2Shell ? Terminal2Shell ? IIS2Bleed ? I can\u2019t keep them straight anymore, even the joke websites, and odds are most you can\u2019t either. This is our new normal. The Known Exploited.",
+      "publishedAt": "2026-12-17T19:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "windows",
+      "category": "ssh",
+      "topic": "research",
+      "cves": [
+        "CVE-2023-20867",
+        "CVE-2026-105519",
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "tags": [
+        "Windows",
+        "SSH",
+        "Auth Bypass"
+      ]
+    },
+    {
       "title": "OpenAI GPT-6.3 Astra: An evaluation",
       "source": "SonarSource",
       "sourceUrl": "https://x.com/SonarSource",
@@ -122,178 +145,167 @@
       ]
     },
     {
-      "title": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
+      "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
       "source": "ZDI",
       "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
-      "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI.",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "cloud",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-149561"
+      ],
+      "tags": [
+        "Cloud",
+        "Local Lpe"
+      ]
+    },
+    {
+      "title": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The.",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "cloud",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-149560"
+      ],
+      "tags": [
+        "Cloud",
+        "Local Lpe"
+      ]
+    },
+    {
+      "title": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The.",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "cloud",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-149559"
+      ],
+      "tags": [
+        "Cloud",
+        "Local Lpe"
+      ]
+    },
+    {
+      "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+      "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are.",
       "publishedAt": "2026-12-17T06:00:00Z",
       "dayOffset": 0,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
-      "cves": [],
+      "cves": [
+        "CVE-2026-121878"
+      ],
+      "tags": [
+        "Auth Bypass"
+      ]
+    },
+    {
+      "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-132553"
+      ],
+      "tags": [
+        "RCE"
+      ]
+    },
+    {
+      "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-132552"
+      ],
+      "tags": [
+        "RCE"
+      ]
+    },
+    {
+      "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-132551"
+      ],
+      "tags": [
+        "RCE"
+      ]
+    },
+    {
+      "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-76430"
+      ],
+      "tags": [
+        "RCE"
+      ]
+    },
+    {
+      "title": "ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability",
+      "source": "ZDI",
+      "sourceUrl": "https://x.com/thezdi",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI.",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "research",
+      "category": "research",
+      "topic": "research",
+      "cves": [
+        "CVE-2026-126960"
+      ],
       "tags": []
-    },
-    {
-      "title": "ZDI-26-1274: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-135195"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1273: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-135196"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1272: Dassault Syst\u00e8mes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-135197"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1271: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-135198"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
-      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [],
-      "tags": []
-    },
-    {
-      "title": "ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-121879"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "AI Phishing in 2027: Four Predictions for Security Leaders",
-      "source": "Cofense",
-      "sourceUrl": "https://cofense.com/",
-      "url": "https://cofense.com/blog/ai-phishing-in-2027-four-predictions-for-security-leaders",
-      "summary": "By Max Gannon , Intelligence Analysis Manager, Cofense Intelligence, and Chance Caldwell, Senior Director, Phishing Defense Center AI phishing is entering a new phase. In 2027, we expect AI phishing to become more personalized, adaptive, and difficult to.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 0,
-      "ecosystem": "phishing",
-      "category": "phishing",
-      "topic": "phishing",
-      "cves": [],
-      "tags": [
-        "Phishing"
-      ]
-    },
-    {
-      "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
-      "source": "Elastic Security Labs",
-      "sourceUrl": "https://www.elastic.co/security-labs",
-      "url": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
-      "summary": "More than two million containers run in Elastic Cloud in a single day, and the Elastic InfoSec team collects security telemetry from all of them, using Auditbeat , with just one binary and config file, along with a certificate. These logs have caught.",
-      "publishedAt": "2026-12-16T15:30:00Z",
-      "dayOffset": 1,
-      "ecosystem": "linux",
-      "category": "adcs",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-114938"
-      ],
-      "tags": [
-        "Linux",
-        "ADCS",
-        "RCE"
-      ]
-    },
-    {
-      "title": "Oracle Critical Security Patch Update, December 2026 Review",
-      "source": "Qualys Research",
-      "sourceUrl": "https://blog.qualys.com/",
-      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/16/oracle-critical-security-patch-update-december-2026-review",
-      "summary": "Oracle released its December edition of the Critical Security Patch Update. The update received patches for 305 security vulnerabilities. Some of the vulnerabilities addressed in this update impact more than one product. These patches address vulnerabilities.",
-      "publishedAt": "2026-12-16T14:36:17Z",
-      "dayOffset": 1,
-      "ecosystem": "research",
-      "category": "framework",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-127566",
-        "CVE-2026-47890",
-        "CVE-2026-65905"
-      ],
-      "tags": [
-        "Framework"
-      ]
     }
   ],
   "vulns": [
@@ -390,16 +402,16 @@
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "Elastic Security Labs",
-      "researcherUrl": "https://www.elastic.co/security-labs",
+      "researcher": "Qualys Research",
+      "researcherUrl": "https://blog.qualys.com/",
       "pocWorks": "Yes",
       "difficulty": "easy",
       "added": "3:47 PM CST",
       "firstSeenAt": "2026-12-16T21:47:11Z",
       "language": "Python",
       "summary": "A PoC exploit for Pre-Authentication remote code execution vulnerability affecting Microsoft IIS and ASP.NET Framework AKA (NemesIIS)",
-      "technicalSummary": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
-      "breakdown": "We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread. About 280 showed exploitation or post-exploitation activity, mostly automated execution checks, along with machine-key.",
+      "technicalSummary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
+      "breakdown": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
       "whatBroke": "A PoC exploit for Pre-Authentication remote code execution vulnerability affecting Microsoft IIS and ASP.NET Framework AKA (NemesIIS)",
       "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at K3ysTr0K3R/CVE-2026-142748.",
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/K3ysTr0K3R/CVE-2026-142748\ncd CVE-2026-142748\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
@@ -427,7 +439,7 @@
         ],
         [
           "Technical Paper",
-          "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis"
+          "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
         ],
         [
           "Vendor Advisory",
@@ -785,69 +797,6 @@
         [
           "Vendor Advisory",
           "https://www.php.net/"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-140097",
-      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "ecosystem": "cloud",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/elmatador27/cve-2026-140097-vite-check",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "mcp_server.py"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-140097"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "elmatador27",
-      "researcherUrl": "https://github.com/elmatador27",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "12:00 PM CST",
-      "firstSeenAt": "2026-12-15T18:00:58Z",
-      "language": "Python",
-      "summary": "(Vite dev server RCE) vulnerability checker \u2014 MCP server + key check",
-      "technicalSummary": "(Vite dev server RCE) vulnerability checker \u2014 MCP server + key check",
-      "breakdown": "(Vite dev server RCE) vulnerability checker \u2014 MCP server + key check",
-      "whatBroke": "(Vite dev server RCE) vulnerability checker \u2014 MCP server + key check",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at elmatador27/cve-2026-140097-vite-check.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/elmatador27/cve-2026-140097-vite-check\ncd cve-2026-140097-vite-check\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed Vite",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 2,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/elmatador27/cve-2026-140097-vite-check"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
         ]
       ]
     },
@@ -1241,6 +1190,68 @@
         [
           "Vendor Advisory",
           "https://lists.apache.org/thread.html/b53dmjwf81667pw1r27zxx8s6hw71bdn"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-127227",
+      "title": "PoC for CVE-2026-127227: Keycloak identity-brokering account takeover via reusable post-broker login.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/dinosn/CVE-2026-127227",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "poc.py"
+        ],
+        "attackFiles": [
+          "poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-127227"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "dinosn",
+      "researcherUrl": "https://github.com/dinosn",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "6:21 AM CST",
+      "firstSeenAt": "2026-12-16T12:21:54Z",
+      "language": "Python",
+      "summary": "PoC for Keycloak identity-brokering account takeover via reusable post-broker login completion state (fixed in 26.8.3). For authorised testing only.",
+      "technicalSummary": "PoC for Keycloak identity-brokering account takeover via reusable post-broker login completion state (fixed in 26.8.3). For authorised testing only.",
+      "breakdown": "PoC for Keycloak identity-brokering account takeover via reusable post-broker login completion state (fixed in 26.8.3). For authorised testing only.",
+      "whatBroke": "PoC for Keycloak identity-brokering account takeover via reusable post-broker login completion state (fixed in 26.8.3). For authorised testing only.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dinosn/CVE-2026-127227.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dinosn/CVE-2026-127227\ncd CVE-2026-127227\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "Session Theft"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/dinosn/CVE-2026-127227"
+        ],
+        [
+          "Vendor Advisory",
+          "https://access.redhat.com/errata/RHSA-2026:115616"
         ]
       ]
     },
