@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:00:11Z",
+  "updatedAt": "2026-12-18T18:02:25Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -86,6 +86,65 @@
     "Huntress"
   ],
   "research": [
+    {
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "source": "GitHub Security Lab",
+      "sourceUrl": "https://github.com/github/securitylab",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "summary": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub\u2019s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your.",
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "web",
+      "category": "webstack",
+      "topic": "research",
+      "cves": [],
+      "tags": [
+        "Web",
+        "Webstack",
+        "Xss"
+      ]
+    },
+    {
+      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+      "source": "Qualys Research",
+      "sourceUrl": "https://blog.qualys.com/",
+      "url": "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection",
+      "summary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new versions are 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1, and each one fixes the same 15 CVEs. PHP rated five of them Critical. Two are use-after-free bugs.",
+      "publishedAt": "2026-12-18T08:25:22Z",
+      "dayOffset": 0,
+      "ecosystem": "windows",
+      "category": "kernel",
+      "topic": "research",
+      "cves": [
+        "CVE-2024-8928",
+        "CVE-2026-128988",
+        "CVE-2026-150185",
+        "CVE-2026-150387",
+        "CVE-2026-150630"
+      ],
+      "tags": [
+        "Windows",
+        "Kernel",
+        "RCE"
+      ]
+    },
+    {
+      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+      "source": "Elastic Security Labs",
+      "sourceUrl": "https://www.elastic.co/security-labs",
+      "url": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+      "summary": "Elastic Security Labs Threat Command is tracking SUOMIRAT, a new Rust-based backdoor distributed through ClickFix social engineering lures delivered via KongTuke , a Traffic Distribution System (TDS). Unit 42 published indicators for an earlier version of.",
+      "publishedAt": "2026-12-17T23:42:23Z",
+      "dayOffset": 1,
+      "ecosystem": "phishing",
+      "category": "phishing",
+      "topic": "phishing",
+      "cves": [],
+      "tags": [
+        "Phishing",
+        "Session Theft"
+      ]
+    },
     {
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "source": "GitHub Security Lab",
@@ -254,60 +313,6 @@
       "tags": [
         "RCE"
       ]
-    },
-    {
-      "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 1,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-132552"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 1,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-132551"
-      ],
-      "tags": [
-        "RCE"
-      ]
-    },
-    {
-      "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 1,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-76430"
-      ],
-      "tags": [
-        "RCE"
-      ]
     }
   ],
   "vulns": [
@@ -318,36 +323,34 @@
       "category": "webstack",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/VeeamCoder/iis-dec2026-cve-hunting",
+      "pocUrl": "https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS",
       "pocValidation": {
         "valid": true,
-        "score": 7,
+        "score": 9,
         "codeFiles": [
-          "Find-IISDec2026Exploits.ps1",
-          "Test-Dec2026IISPatches.ps1"
+          "janus_iis.py"
         ],
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-105519",
-          "CVE-2026-142748"
+          "CVE-2026-105519"
         ],
-        "language": "PowerShell"
+        "language": "Python"
       },
       "reliability": "reliable exploit",
       "researcher": "Qualys Research",
       "researcherUrl": "https://blog.qualys.com/",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "7:26 AM CST",
-      "firstSeenAt": "2026-12-16T13:26:48Z",
-      "language": "PowerShell",
-      "summary": "Read-only PowerShell tools to hunt IIS logs for NemesIIS (CVE-2026-142748) and IIS auth bypass () exploit requests, and to check that the December 2026 fixes are installed and active. Works on live servers and Veeam restore.",
+      "added": "6:06 AM CST",
+      "firstSeenAt": "2026-12-14T12:06:56Z",
+      "language": "Python",
+      "summary": "JANUS-IIS research and proof-of-concept",
       "technicalSummary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
       "breakdown": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
-      "whatBroke": "Read-only PowerShell tools to hunt IIS logs for NemesIIS (CVE-2026-142748) and IIS auth bypass () exploit requests, and to check that the December 2026 fixes are installed and active. Works on live servers and Veeam restore.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at VeeamCoder/iis-dec2026-cve-hunting.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/VeeamCoder/iis-dec2026-cve-hunting\ncd iis-dec2026-cve-hunting\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "whatBroke": "JANUS-IIS research and proof-of-concept",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at araizcorp/CVE-2026-105519-JANUS-IIS.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS\ncd CVE-2026-105519-JANUS-IIS\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed Windows",
         "credential access from service context",
@@ -359,16 +362,16 @@
       "tags": [
         "Windows",
         "Webstack",
-        "Auth Bypass",
+        "RCE",
         "KEV"
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 2,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
-          "https://github.com/VeeamCoder/iis-dec2026-cve-hunting"
+          "https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS"
         ],
         [
           "Technical Paper",
@@ -384,20 +387,18 @@
       "cve": "CVE-2026-142748",
       "title": "Microsoft .NET Framework Code Injection Vulnerability",
       "ecosystem": "windows",
-      "category": "webstack",
-      "severity": "critical",
+      "category": "framework",
+      "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/sweetpotatohack/CVE-2026-142748",
+      "pocUrl": "https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "poc/iis2shell.py",
-          "poc/lab/Install-LabSite.ps1"
+          "NemesIIS-CVE-2026-142748-safeline.py"
         ],
         "attackFiles": [
-          "poc/iis2shell.py",
-          "poc/lab/Install-LabSite.ps1"
+          "NemesIIS-CVE-2026-142748-safeline.py"
         ],
         "hasUsage": false,
         "cveRefs": [
@@ -410,36 +411,36 @@
       "researcherUrl": "https://blog.qualys.com/",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "8:57 AM CST",
-      "firstSeenAt": "2026-12-17T14:57:58Z",
+      "added": "9:57 AM CST",
+      "firstSeenAt": "2026-12-18T15:57:10Z",
       "language": "Python",
-      "summary": "\u2014 IIS2Shell (Microsoft IIS + ASP.NET Framework 4.x): what, root cause, exploitation, PoC/lab. Authorized testing only.",
+      "summary": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
       "technicalSummary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
       "breakdown": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
-      "whatBroke": "\u2014 IIS2Shell (Microsoft IIS + ASP.NET Framework 4.x): what, root cause, exploitation, PoC/lab. Authorized testing only.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at sweetpotatohack/CVE-2026-142748.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/sweetpotatohack/CVE-2026-142748\ncd CVE-2026-142748\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "whatBroke": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC\ncd NemesIIS-CVE-2026-142748-safeline-POC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed .NET Framework",
         "credential access from service context",
         "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
+        "local privilege escalation after a foothold",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Webstack",
+        "Framework",
         "RCE",
         "KEV"
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 1,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
-          "https://github.com/sweetpotatohack/CVE-2026-142748"
+          "https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC"
         ],
         [
           "Technical Paper",
@@ -972,7 +973,7 @@
       "pocUrl": "https://github.com/matesz44/CVE-2026-53362",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 11,
         "codeFiles": [
           "poc/cve-2026-53362.c",
           "root_shell.sh",
@@ -983,11 +984,9 @@
           "poc/cve-2026-53362.c",
           "root_shell.sh"
         ],
-        "hasUsage": true,
+        "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-143204",
-          "CVE-2026-53362",
-          "CVE-2026-98260"
+          "CVE-2026-53362"
         ],
         "language": "C"
       },
@@ -1160,73 +1159,289 @@
       ]
     },
     {
-      "cve": "CVE-2026-84612",
-      "title": "Reverse engineering of iOS DeviceCheck: token format, BAA device identity, Secure Enclave path, Apple server.",
-      "ecosystem": "ios",
-      "category": "mobile",
+      "cve": "CVE-2026-83529",
+      "title": "Front End Users <=3.2.35 unauth WP account takeover / admin creation PoC",
+      "ecosystem": "web",
+      "category": "webstack",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/Leeksov/ios-devicecheck-research",
+      "pocUrl": "https://github.com/im0xfay/CVE-2026-83529-FEU",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 11,
         "codeFiles": [
-          "poc/DCProbe/build.sh",
-          "poc/DCProbe/project.yml",
-          "tools/frida/agent_app.js",
-          "tools/frida/agent_daemon.js",
-          "tools/frida/agent_iokit.js",
-          "tools/frida/agent_issue.js",
-          "tools/frida/agent_mad.js",
-          "tools/frida/build.sh"
+          "lab/docker-compose.patched.yml",
+          "lab/docker-compose.vuln.yml",
+          "poc.py",
+          "work/deep_sweep.py",
+          "work/diag_sp.py",
+          "work/diag_sp2.py",
+          "work/mint_admins.py",
+          "work/mk_admin.py"
         ],
         "attackFiles": [
-          "poc/DCProbe/build.sh",
-          "poc/DCProbe/project.yml",
-          "tools/frida/trigger.py",
-          "tools/python/verify_baa.py"
+          "poc.py",
+          "work/src-3.2.35/front-end-only-users/PHPSpreadsheet/vendor/markbaker/complex/classes/src/functions/exp.php"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-84612"
+          "CVE-2026-83529"
         ],
-        "language": "Objective-C"
+        "language": "PHP"
       },
       "reliability": "reliable exploit",
-      "researcher": "Leeksov",
-      "researcherUrl": "https://github.com/Leeksov",
+      "researcher": "im0xfay",
+      "researcherUrl": "https://github.com/im0xfay",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "2:00 AM CST",
-      "firstSeenAt": "2026-12-18T08:00:11Z",
-      "language": "Objective-C",
-      "summary": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS.",
-      "technicalSummary": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS.",
-      "breakdown": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS.",
-      "whatBroke": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Leeksov/ios-devicecheck-research.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Leeksov/ios-devicecheck-research\ncd ios-devicecheck-research\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "12:15 AM CST",
+      "firstSeenAt": "2026-12-15T06:15:00Z",
+      "language": "PHP",
+      "summary": "Front End Users <=3.2.35 unauth WP account takeover / admin creation PoC",
+      "technicalSummary": "Front End Users <=3.2.35 unauth WP account takeover / admin creation PoC",
+      "breakdown": "Front End Users <=3.2.35 unauth WP account takeover / admin creation PoC",
+      "whatBroke": "Front End Users <=3.2.35 unauth WP account takeover / admin creation PoC",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at im0xfay/CVE-2026-83529-FEU.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/im0xfay/CVE-2026-83529-FEU\ncd CVE-2026-83529-FEU\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "iOS",
-        "Mobile",
-        "Session Theft"
+        "Web",
+        "Webstack",
+        "Local LPE"
       ],
       "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
+      "weaponization": 75,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
-          "https://github.com/Leeksov/ios-devicecheck-research"
+          "https://github.com/im0xfay/CVE-2026-83529-FEU"
         ],
         [
           "Vendor Advisory",
-          "https://support.apple.com/en-us/149034"
+          "https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L160"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-127507",
+      "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution.",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/ProbiusOfficial/CVE-2026-127507",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "docker-compose.yml",
+          "poc.py",
+          "scripts/compare_offsets.py",
+          "scripts/wait-ready.sh"
+        ],
+        "attackFiles": [
+          "poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-127507"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "ZDI",
+      "researcherUrl": "https://x.com/thezdi",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "2:40 AM CST",
+      "firstSeenAt": "2026-12-16T08:40:12Z",
+      "language": "Python",
+      "summary": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with.",
+      "technicalSummary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned:.",
+      "breakdown": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned:.",
+      "whatBroke": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at ProbiusOfficial/CVE-2026-127507.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/ProbiusOfficial/CVE-2026-127507\ncd CVE-2026-127507\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 78,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/ProbiusOfficial/CVE-2026-127507"
+        ],
+        [
+          "Technical Paper",
+          "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.oracle.com/security-alerts/cspudec2026.html"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-128988",
+      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+      "ecosystem": "windows",
+      "category": "kubernetes",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/CyberTuz/CVE-2026-128988",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "lab/docker-compose.yml",
+          "lab/sendmail.sh",
+          "lab/www/index.php",
+          "poc.py"
+        ],
+        "attackFiles": [
+          "poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-128988"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Qualys Research",
+      "researcherUrl": "https://blog.qualys.com/",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:07 AM CST",
+      "firstSeenAt": "2026-12-17T16:07:23Z",
+      "language": "Python",
+      "summary": "PoC, analysis and Docker lab for (PHP shell-escaping bypass with legacy charsets -> command injection). Demonstrative/educational use.",
+      "technicalSummary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
+      "breakdown": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
+      "whatBroke": "PoC, analysis and Docker lab for (PHP shell-escaping bypass with legacy charsets -> command injection). Demonstrative/educational use.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at CyberTuz/CVE-2026-128988.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/CyberTuz/CVE-2026-128988\ncd CVE-2026-128988\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Windows",
+        "Kubernetes",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/CyberTuz/CVE-2026-128988"
+        ],
+        [
+          "Technical Paper",
+          "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
+        ],
+        [
+          "Vendor Advisory",
+          "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-151113",
+      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+      "ecosystem": "web",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/CyberTuz/CVE-2026-151113",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "lab-cms/cms_trigger.py",
+          "lab-cms/docker-compose.yml",
+          "lab-cms/error.php",
+          "lab-cms/install.sh",
+          "lab-cms/sync-generated.sh",
+          "lab-cms/wp-config.php",
+          "lab/docker-compose.yml",
+          "lab/www/error.php"
+        ],
+        "attackFiles": [
+          "lab-cms/cms_trigger.py",
+          "poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-151113"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Qualys Research",
+      "researcherUrl": "https://blog.qualys.com/",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:50 AM CST",
+      "firstSeenAt": "2026-12-17T16:50:35Z",
+      "language": "Python",
+      "summary": "Analysis, stdlib-only PoC and reproducible Docker lab for (GHSA-6mvj-rw88-vq2q): PHP apache2handler use-after-free during internal redirects \u2014 pre-fix crash, post-fix verified",
+      "technicalSummary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
+      "breakdown": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
+      "whatBroke": "Analysis, stdlib-only PoC and reproducible Docker lab for (GHSA-6mvj-rw88-vq2q): PHP apache2handler use-after-free during internal redirects \u2014 pre-fix crash, post-fix verified",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at CyberTuz/CVE-2026-151113.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/CyberTuz/CVE-2026-151113\ncd CVE-2026-151113\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Kernel",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/CyberTuz/CVE-2026-151113"
+        ],
+        [
+          "Technical Paper",
+          "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
+        ],
+        [
+          "Vendor Advisory",
+          "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
         ]
       ]
     },
@@ -1243,13 +1458,13 @@
         "score": 11,
         "codeFiles": [
           "app/build.sh",
+          "app/java/com/wmdhs/juzi/DebugReport.java",
+          "app/java/com/wmdhs/juzi/DiagProvider.java",
           "app/java/com/wmdhs/juzi/EngineClient.java",
           "app/java/com/wmdhs/juzi/MainActivity.java",
           "app/java/com/wmdhs/juzi/ManagerRepo.java",
           "app/java/com/wmdhs/juzi/MgrDef.java",
-          "app/java/com/wmdhs/juzi/ProfileStore.java",
-          "app/java/com/wmdhs/juzi/RunController.java",
-          "app/java/com/wmdhs/juzi/Runner.java"
+          "app/java/com/wmdhs/juzi/ProfileStore.java"
         ],
         "attackFiles": [
           "src/exploit.c",
@@ -1300,256 +1515,73 @@
       ]
     },
     {
-      "cve": "CVE-2026-43284",
-      "title": "xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly.",
-      "ecosystem": "linux",
-      "category": "kernel",
+      "cve": "CVE-2026-58221",
+      "title": "A flaw was found in Samba Active Directory Domain Controller (AD DC).",
+      "ecosystem": "windows",
+      "category": "webstack",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/B1a0k/pcx",
+      "pocUrl": "https://github.com/sweetpotatohack/poc-index",
       "pocValidation": {
         "valid": true,
         "score": 4,
         "codeFiles": [
-          "build.sh",
-          "dirtyfrag_write4.c",
-          "pcx.c"
+          "scripts/render_readme.py"
         ],
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
+          "CVE-2025-10230",
+          "CVE-2026-102498",
+          "CVE-2026-108122",
+          "CVE-2026-115422",
+          "CVE-2026-115423",
           "CVE-2026-145930",
-          "CVE-2026-31431",
-          "CVE-2026-43284"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "B1a0k",
-      "researcherUrl": "https://github.com/B1a0k",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "9:40 PM CST",
-      "firstSeenAt": "2026-12-17T03:40:48Z",
-      "language": "C",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with.",
-      "technicalSummary": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with.",
-      "breakdown": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with.",
-      "whatBroke": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at B1a0k/pcx.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/B1a0k/pcx\ncd pcx\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 2,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/B1a0k/pcx"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/50ed1e7873100f77abad20fd31c51029bc49cd03"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-133325",
-      "title": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Fland0ru/CVE-2026-133325-Exploit",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "cve_2026_133325_tomcat_tlspsk.py"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-133325"
+          "CVE-2026-18147",
+          "CVE-2026-1933",
+          "CVE-2026-2340",
+          "CVE-2026-3012",
+          "CVE-2026-4408",
+          "CVE-2026-4480"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "Fland0ru",
-      "researcherUrl": "https://github.com/Fland0ru",
+      "researcher": "sweetpotatohack",
+      "researcherUrl": "https://github.com/sweetpotatohack",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "11:49 PM CST",
-      "firstSeenAt": "2026-12-17T05:49:45Z",
+      "added": "8:13 AM CST",
+      "firstSeenAt": "2026-12-18T14:13:07Z",
       "language": "Python",
-      "summary": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
-      "technicalSummary": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
-      "breakdown": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
-      "whatBroke": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Fland0ru/CVE-2026-133325-Exploit.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Fland0ru/CVE-2026-133325-Exploit\ncd CVE-2026-133325-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB.",
+      "technicalSummary": "A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB.",
+      "breakdown": "A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB.",
+      "whatBroke": "A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at sweetpotatohack/poc-index.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/sweetpotatohack/poc-index\ncd poc-index\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Exchange",
-        "Auth Bypass"
+        "Webstack",
+        "Exploit"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 2,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
-          "https://github.com/Fland0ru/CVE-2026-133325-Exploit"
+          "https://github.com/sweetpotatohack/poc-index"
         ],
         [
           "Vendor Advisory",
-          "https://lists.apache.org/thread.html/b53dmjwf81667pw1r27zxx8s6hw71bdn"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-143204",
-      "title": "(TCP request-child/OOO UAF) exploit port for Linux 4.19 / OnePlus 9R LE2100",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/muling0721/CVE-2026-143204-kernel4.19",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          ".github/workflows/build.yml",
-          "src/uar419.c"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-143204"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "muling0721",
-      "researcherUrl": "https://github.com/muling0721",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "10:56 AM CST",
-      "firstSeenAt": "2026-12-17T16:56:41Z",
-      "language": "C",
-      "summary": "(TCP request-child/OOO UAF) exploit port for Linux 4.19 / OnePlus 9R LE2100",
-      "technicalSummary": "(TCP request-child/OOO UAF) exploit port for Linux 4.19 / OnePlus 9R LE2100",
-      "breakdown": "(TCP request-child/OOO UAF) exploit port for Linux 4.19 / OnePlus 9R LE2100",
-      "whatBroke": "(TCP request-child/OOO UAF) exploit port for Linux 4.19 / OnePlus 9R LE2100",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at muling0721/CVE-2026-143204-kernel4.19.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/muling0721/CVE-2026-143204-kernel4.19\ncd CVE-2026-143204-kernel4.19\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Memory Corruption"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/muling0721/CVE-2026-143204-kernel4.19"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/0b29f696c06a21f8bce84345d57ffbe82a11e11b"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-98260",
-      "title": "PoC \u2014 in-memory KernelSU root for vivo X300 Pro (V2514)",
-      "ecosystem": "windows",
-      "category": "exchange",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "android/assets/run-device.sh",
-          "android/build.sh",
-          "android/src/com/ksuloader/MainActivity.java",
-          "exp.c",
-          "ko_patch.c",
-          "magicroot/cve98260.c",
-          "magicroot/launcher.c",
-          "run.sh"
-        ],
-        "attackFiles": [
-          "exp.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-98260"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "arpangl",
-      "researcherUrl": "https://github.com/arpangl",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "11:37 PM CST",
-      "firstSeenAt": "2026-12-15T05:37:52Z",
-      "language": "C",
-      "summary": "PoC \u2014 in-memory KernelSU root for vivo X300 Pro (V2514)",
-      "technicalSummary": "PoC \u2014 in-memory KernelSU root for vivo X300 Pro (V2514)",
-      "breakdown": "PoC \u2014 in-memory KernelSU root for vivo X300 Pro (V2514)",
-      "whatBroke": "PoC \u2014 in-memory KernelSU root for vivo X300 Pro (V2514)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at arpangl/CVE-2026-98260-poc-vivo-x300-pro.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro\ncd CVE-2026-98260-poc-vivo-x300-pro\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Exchange",
-        "Memory Corruption"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 4,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/6f1977cea3e85cd8ab55fb337d3e1725fe61d1ce"
+          "https://access.redhat.com/security/cve/CVE-2026-58221"
         ]
       ]
     }
