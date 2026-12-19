@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:44:04Z",
+  "updatedAt": "2026-12-19T17:31:11Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -326,34 +326,36 @@
       "category": "webstack",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS",
+      "pocUrl": "https://github.com/VeeamCoder/iis-dec2026-cve-hunting",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 7,
         "codeFiles": [
-          "janus_iis.py"
+          "Find-IISDec2026Exploits.ps1",
+          "Test-Dec2026IISPatches.ps1"
         ],
         "attackFiles": [],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-105519"
+          "CVE-2026-105519",
+          "CVE-2026-142748"
         ],
-        "language": "Python"
+        "language": "PowerShell"
       },
       "reliability": "reliable exploit",
       "researcher": "Qualys Research",
       "researcherUrl": "https://blog.qualys.com/",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "6:06 AM CST",
-      "firstSeenAt": "2026-12-14T12:06:56Z",
-      "language": "Python",
-      "summary": "JANUS-IIS research and proof-of-concept",
+      "added": "7:26 AM CST",
+      "firstSeenAt": "2026-12-16T13:26:48Z",
+      "language": "PowerShell",
+      "summary": "Read-only PowerShell tools to hunt IIS logs for NemesIIS (CVE-2026-142748) and IIS auth bypass () exploit requests, and to check that the December 2026 fixes are installed and active. Works on live servers and Veeam restore.",
       "technicalSummary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
       "breakdown": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
-      "whatBroke": "JANUS-IIS research and proof-of-concept",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at araizcorp/CVE-2026-105519-JANUS-IIS.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS\ncd CVE-2026-105519-JANUS-IIS\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "whatBroke": "Read-only PowerShell tools to hunt IIS logs for NemesIIS (CVE-2026-142748) and IIS auth bypass () exploit requests, and to check that the December 2026 fixes are installed and active. Works on live servers and Veeam restore.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at VeeamCoder/iis-dec2026-cve-hunting.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/VeeamCoder/iis-dec2026-cve-hunting\ncd iis-dec2026-cve-hunting\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed Windows",
         "credential access from service context",
@@ -365,16 +367,16 @@
       "tags": [
         "Windows",
         "Webstack",
-        "RCE",
+        "Auth Bypass",
         "KEV"
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 5,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
-          "https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS"
+          "https://github.com/VeeamCoder/iis-dec2026-cve-hunting"
         ],
         [
           "Technical Paper",
@@ -390,18 +392,19 @@
       "cve": "CVE-2026-142748",
       "title": "Microsoft .NET Framework Code Injection Vulnerability",
       "ecosystem": "windows",
-      "category": "framework",
-      "severity": "high",
+      "category": "webstack",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC",
+      "pocUrl": "https://github.com/SAIM28826/NemesIIS-CVE-2026-142748",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "NemesIIS-CVE-2026-142748-safeline.py"
+          "exploit.py",
+          "tkinter.py"
         ],
         "attackFiles": [
-          "NemesIIS-CVE-2026-142748-safeline.py"
+          "exploit.py"
         ],
         "hasUsage": false,
         "cveRefs": [
@@ -414,26 +417,26 @@
       "researcherUrl": "https://blog.qualys.com/",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "9:57 AM CST",
-      "firstSeenAt": "2026-12-18T15:57:10Z",
+      "added": "3:41 AM CST",
+      "firstSeenAt": "2026-12-18T09:41:38Z",
       "language": "Python",
-      "summary": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
+      "summary": "PoC script for NemesIIS - Microsoft IIS / ASP.NET RCE vulnerability",
       "technicalSummary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
       "breakdown": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
-      "whatBroke": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC\ncd NemesIIS-CVE-2026-142748-safeline-POC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "whatBroke": "PoC script for NemesIIS - Microsoft IIS / ASP.NET RCE vulnerability",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at SAIM28826/NemesIIS-CVE-2026-142748.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/SAIM28826/NemesIIS-CVE-2026-142748\ncd NemesIIS-CVE-2026-142748\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed .NET Framework",
         "credential access from service context",
         "webshell or command execution follow-up",
-        "local privilege escalation after a foothold",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Framework",
+        "Webstack",
         "RCE",
         "KEV"
       ],
@@ -443,7 +446,7 @@
       "links": [
         [
           "GitHub",
-          "https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC"
+          "https://github.com/SAIM28826/NemesIIS-CVE-2026-142748"
         ],
         [
           "Technical Paper",
@@ -518,6 +521,71 @@
         [
           "Vendor Advisory",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-63077",
+      "title": "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
+      "ecosystem": "web",
+      "category": "devops",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/araizcorp/CVE-2026-63077-HADES-TC",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "decrypt_tc.py",
+          "hades_tc.py",
+          "hades_tc_v2.py"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-63077"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "araizcorp",
+      "researcherUrl": "https://github.com/araizcorp",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "8:14 AM CST",
+      "firstSeenAt": "2026-12-18T14:14:18Z",
+      "language": "Python",
+      "summary": "HADES-TC: TeamCity unauthenticated RCE exploitation harness via agent polling protocol",
+      "technicalSummary": "HADES-TC: TeamCity unauthenticated RCE exploitation harness via agent polling protocol",
+      "breakdown": "HADES-TC: TeamCity unauthenticated RCE exploitation harness via agent polling protocol",
+      "whatBroke": "HADES-TC: TeamCity unauthenticated RCE exploitation harness via agent polling protocol",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at araizcorp/CVE-2026-63077-HADES-TC.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/araizcorp/CVE-2026-63077-HADES-TC\ncd CVE-2026-63077-HADES-TC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed TeamCity",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "DevOps",
+        "RCE",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/araizcorp/CVE-2026-63077-HADES-TC"
+        ],
+        [
+          "Vendor Advisory",
+          "https://blog.jetbrains.com/teamcity/2026/07/cve-2026-63077/;"
         ]
       ]
     },
@@ -1163,6 +1231,71 @@
       ]
     },
     {
+      "cve": "CVE-2026-147577",
+      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "ecosystem": "cloud",
+      "category": "vpn-edge",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Fland0ru/CVE-2026-147577-Exploit",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "cve_2026_147577_exp.py"
+        ],
+        "attackFiles": [
+          "cve_2026_147577_exp.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-147577"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Fland0ru",
+      "researcherUrl": "https://github.com/Fland0ru",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "6:21 AM CST",
+      "firstSeenAt": "2026-12-17T12:21:22Z",
+      "language": "Python",
+      "summary": "FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
+      "technicalSummary": "FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
+      "breakdown": "FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
+      "whatBroke": "FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Fland0ru/CVE-2026-147577-Exploit.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Fland0ru/CVE-2026-147577-Exploit\ncd CVE-2026-147577-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed FortiAnalyzer and FortiManager",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "VPN Edge",
+        "RCE",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 81,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Fland0ru/CVE-2026-147577-Exploit"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.fortiguard.com/psirt/FG-IR-26-290"
+        ]
+      ]
+    },
+    {
       "cve": "CVE-2026-9198",
       "title": "IBM Langflow Code Injection Vulnerability",
       "ecosystem": "cloud",
@@ -1229,8 +1362,8 @@
       "cve": "CVE-2026-135352",
       "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
       "ecosystem": "windows",
-      "category": "kernel",
-      "severity": "high",
+      "category": "exchange",
+      "severity": "critical",
       "proof": "working public poc",
       "pocUrl": "https://github.com/Fland0ru/CVE-2026-135352-Exploit",
       "pocValidation": {
@@ -1262,13 +1395,12 @@
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Fland0ru/CVE-2026-135352-Exploit\ncd CVE-2026-135352-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Kernel",
+        "Exchange",
         "Memory Corruption"
       ],
       "confidence": 98,
@@ -1282,75 +1414,6 @@
         [
           "Technical Paper",
           "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135352"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-147577",
-      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "ecosystem": "cloud",
-      "category": "vpn-edge",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Fland0ru/CVE-2026-147577-Exploit",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "cve_2026_147577_exp.py"
-        ],
-        "attackFiles": [
-          "cve_2026_147577_exp.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-147577"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Fland0ru",
-      "researcherUrl": "https://github.com/Fland0ru",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "6:21 AM CST",
-      "firstSeenAt": "2026-12-17T12:21:22Z",
-      "language": "Python",
-      "summary": "FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
-      "technicalSummary": "FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
-      "breakdown": "FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
-      "whatBroke": "FortiManager / FortiAnalyzer unauthenticated admin auth-bypass candidate exploit (CVSS 9.6, CWE-287)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Fland0ru/CVE-2026-147577-Exploit.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Fland0ru/CVE-2026-147577-Exploit\ncd CVE-2026-147577-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed FortiAnalyzer and FortiManager",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "VPN Edge",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 76,
-      "dayOffset": 2,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Fland0ru/CVE-2026-147577-Exploit"
-        ],
-        [
-          "Vendor Advisory",
-          "https://www.fortiguard.com/psirt/FG-IR-26-290"
         ]
       ]
     },
@@ -1491,76 +1554,6 @@
         [
           "Vendor Advisory",
           "https://support.apple.com/en-us/150141"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-128988",
-      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
-      "ecosystem": "windows",
-      "category": "kubernetes",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/CyberTuz/CVE-2026-128988",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "lab/docker-compose.yml",
-          "lab/sendmail.sh",
-          "lab/www/index.php",
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-128988"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Qualys Research",
-      "researcherUrl": "https://blog.qualys.com/",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "10:07 AM CST",
-      "firstSeenAt": "2026-12-17T16:07:23Z",
-      "language": "Python",
-      "summary": "PoC, analysis and Docker lab for (PHP shell-escaping bypass with legacy charsets -> command injection). Demonstrative/educational use.",
-      "technicalSummary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
-      "breakdown": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
-      "whatBroke": "PoC, analysis and Docker lab for (PHP shell-escaping bypass with legacy charsets -> command injection). Demonstrative/educational use.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at CyberTuz/CVE-2026-128988.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/CyberTuz/CVE-2026-128988\ncd CVE-2026-128988\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Kubernetes",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 2,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/CyberTuz/CVE-2026-128988"
-        ],
-        [
-          "Technical Paper",
-          "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
         ]
       ]
     }
