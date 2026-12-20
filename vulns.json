@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:40:03Z",
+  "updatedAt": "2026-12-20T22:14:31Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -591,70 +591,6 @@
         [
           "Vendor Advisory",
           "https://blog.jetbrains.com/teamcity/2026/07/cve-2026-63077/;"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-123158",
-      "title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-      "ecosystem": "linux",
-      "category": "ssh",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Fland0ru/CVE-2026-123158-Exploit",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "cve_2026_123158_exp.py"
-        ],
-        "attackFiles": [
-          "cve_2026_123158_exp.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-123158"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Fland0ru",
-      "researcherUrl": "https://github.com/Fland0ru",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "6:19 AM CST",
-      "firstSeenAt": "2026-12-17T12:19:18Z",
-      "language": "Python",
-      "summary": "OpenSSH \"sshole\" musl password-hash authentication bypass exploit (CVSS 8.1, CWE-394)",
-      "technicalSummary": "OpenSSH \"sshole\" musl password-hash authentication bypass exploit (CVSS 8.1, CWE-394)",
-      "breakdown": "OpenSSH \"sshole\" musl password-hash authentication bypass exploit (CVSS 8.1, CWE-394)",
-      "whatBroke": "OpenSSH \"sshole\" musl password-hash authentication bypass exploit (CVSS 8.1, CWE-394)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Fland0ru/CVE-2026-123158-Exploit.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Fland0ru/CVE-2026-123158-Exploit\ncd CVE-2026-123158-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed OpenSSH",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "SSH",
-        "Auth Bypass",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Fland0ru/CVE-2026-123158-Exploit"
-        ],
-        [
-          "Vendor Advisory",
-          "https://www.openssh.org/releasenotes.html"
         ]
       ]
     },
@@ -1489,6 +1425,69 @@
         [
           "Technical Paper",
           "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-24061",
+      "title": "GNU InetUtils Argument Injection Vulnerability",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "rootline.py"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-24061"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "araizcorp",
+      "researcherUrl": "https://github.com/araizcorp",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "1:55 PM CST",
+      "firstSeenAt": "2026-12-19T19:55:44Z",
+      "language": "Python",
+      "summary": "ROOTLINE \u2014 PoC & validation harness for",
+      "technicalSummary": "ROOTLINE \u2014 PoC & validation harness for",
+      "breakdown": "ROOTLINE \u2014 PoC & validation harness for",
+      "whatBroke": "ROOTLINE \u2014 PoC & validation harness for",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at araizcorp/CVE-2026-24061-ROOTLINE.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/araizcorp/CVE-2026-24061-ROOTLINE\ncd CVE-2026-24061-ROOTLINE\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed InetUtils",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "Auth Bypass",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE"
+        ],
+        [
+          "Vendor Advisory",
+          "https://cgit.git.savannah.gnu.org/cgit/inetutils.git"
         ]
       ]
     },
