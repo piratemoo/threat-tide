@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:43:52Z",
+  "updatedAt": "2026-12-21T21:37:28Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -530,71 +530,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-63077",
-      "title": "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
-      "ecosystem": "web",
-      "category": "devops",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/araizcorp/CVE-2026-63077-HADES-TC",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "decrypt_tc.py",
-          "hades_tc.py",
-          "hades_tc_v2.py"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-63077"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "araizcorp",
-      "researcherUrl": "https://github.com/araizcorp",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "8:14 AM CST",
-      "firstSeenAt": "2026-12-18T14:14:18Z",
-      "language": "Python",
-      "summary": "HADES-TC: TeamCity unauthenticated RCE exploitation harness via agent polling protocol",
-      "technicalSummary": "HADES-TC: TeamCity unauthenticated RCE exploitation harness via agent polling protocol",
-      "breakdown": "HADES-TC: TeamCity unauthenticated RCE exploitation harness via agent polling protocol",
-      "whatBroke": "HADES-TC: TeamCity unauthenticated RCE exploitation harness via agent polling protocol",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at araizcorp/CVE-2026-63077-HADES-TC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/araizcorp/CVE-2026-63077-HADES-TC\ncd CVE-2026-63077-HADES-TC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed TeamCity",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "DevOps",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/araizcorp/CVE-2026-63077-HADES-TC"
-        ],
-        [
-          "Vendor Advisory",
-          "https://blog.jetbrains.com/teamcity/2026/07/cve-2026-63077/;"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-142383",
       "title": "Fortinet FortiWeb Path Traversal Vulnerability",
       "ecosystem": "web",
@@ -1016,69 +951,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-42271",
-      "title": "BerriAI LiteLLM Command Injection Vulnerability",
-      "ecosystem": "cloud",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/araizcorp/CVE-2026-42271-MCPFORGE",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "mcpforge.py"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-42271"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "araizcorp",
-      "researcherUrl": "https://github.com/araizcorp",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "5:54 PM CST",
-      "firstSeenAt": "2026-12-18T23:54:05Z",
-      "language": "Python",
-      "summary": "MCPFORGE \u2014 PoC & validation harness for",
-      "technicalSummary": "MCPFORGE \u2014 PoC & validation harness for",
-      "breakdown": "MCPFORGE \u2014 PoC & validation harness for",
-      "whatBroke": "MCPFORGE \u2014 PoC & validation harness for",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at araizcorp/CVE-2026-42271-MCPFORGE.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/araizcorp/CVE-2026-42271-MCPFORGE\ncd CVE-2026-42271-MCPFORGE\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed LiteLLM",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/araizcorp/CVE-2026-42271-MCPFORGE"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/BerriAI/litellm/security/advisories/GHSA-v4p8-mg3p-g94g"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-132409",
       "title": "appleTvRoot - tvOS 27.3 beta 24K5286g (Apple TV 4K 3gen) root PoC / jailbreak research",
       "ecosystem": "ios",
@@ -1216,74 +1088,11 @@
       ]
     },
     {
-      "cve": "CVE-2026-24061",
-      "title": "GNU InetUtils Argument Injection Vulnerability",
-      "ecosystem": "cloud",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "rootline.py"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-24061"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "araizcorp",
-      "researcherUrl": "https://github.com/araizcorp",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "1:55 PM CST",
-      "firstSeenAt": "2026-12-19T19:55:44Z",
-      "language": "Python",
-      "summary": "ROOTLINE \u2014 PoC & validation harness for",
-      "technicalSummary": "ROOTLINE \u2014 PoC & validation harness for",
-      "breakdown": "ROOTLINE \u2014 PoC & validation harness for",
-      "whatBroke": "ROOTLINE \u2014 PoC & validation harness for",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at araizcorp/CVE-2026-24061-ROOTLINE.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/araizcorp/CVE-2026-24061-ROOTLINE\ncd CVE-2026-24061-ROOTLINE\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed InetUtils",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "Webstack",
-        "Auth Bypass",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 2,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE"
-        ],
-        [
-          "Vendor Advisory",
-          "https://cgit.git.savannah.gnu.org/cgit/inetutils.git"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-135352",
       "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
       "ecosystem": "windows",
-      "category": "kernel",
-      "severity": "high",
+      "category": "exchange",
+      "severity": "critical",
       "proof": "working public poc",
       "pocUrl": "https://github.com/Fland0ru/CVE-2026-135352-Exploit",
       "pocValidation": {
@@ -1315,13 +1124,12 @@
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Fland0ru/CVE-2026-135352-Exploit\ncd CVE-2026-135352-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Kernel",
+        "Exchange",
         "Memory Corruption"
       ],
       "confidence": 98,
@@ -1335,10 +1143,6 @@
         [
           "Technical Paper",
           "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135352"
         ]
       ]
     },
@@ -1413,6 +1217,133 @@
         [
           "Vendor Advisory",
           "https://support.apple.com/en-us/150141"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/dinosn/CVE-2026-146888",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "poc.py"
+        ],
+        "attackFiles": [
+          "poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-146888"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "dinosn",
+      "researcherUrl": "https://github.com/dinosn",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:04 AM CST",
+      "firstSeenAt": "2026-12-20T11:04:51Z",
+      "language": "Python",
+      "summary": "\u2014 Mitel MiCollab AWV unauthenticated OS command injection (time-based sleep PoC). Requires a valid active conference call identifier (call_callid). For authorised testing only.",
+      "technicalSummary": "\u2014 Mitel MiCollab AWV unauthenticated OS command injection (time-based sleep PoC). Requires a valid active conference call identifier (call_callid). For authorised testing only.",
+      "breakdown": "\u2014 Mitel MiCollab AWV unauthenticated OS command injection (time-based sleep PoC). Requires a valid active conference call identifier (call_callid). For authorised testing only.",
+      "whatBroke": "\u2014 Mitel MiCollab AWV unauthenticated OS command injection (time-based sleep PoC). Requires a valid active conference call identifier (call_callid). For authorised testing only.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dinosn/CVE-2026-146888.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dinosn/CVE-2026-146888\ncd CVE-2026-146888\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed MiCollab",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "RCE",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 76,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/dinosn/CVE-2026-146888"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-145930",
+      "title": "Proof of concept for a Linux LPE I disclosed",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/gracecondition/CVE-2026-145930-POC",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "poc.c"
+        ],
+        "attackFiles": [
+          "poc.c"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-145930"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "gracecondition",
+      "researcherUrl": "https://github.com/gracecondition",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:02 AM CST",
+      "firstSeenAt": "2026-12-18T11:02:26Z",
+      "language": "C",
+      "summary": "Proof of concept for a Linux LPE I disclosed",
+      "technicalSummary": "Proof of concept for a Linux LPE I disclosed",
+      "breakdown": "Proof of concept for a Linux LPE I disclosed",
+      "whatBroke": "Proof of concept for a Linux LPE I disclosed",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at gracecondition/CVE-2026-145930-POC.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/gracecondition/CVE-2026-145930-POC\ncd CVE-2026-145930-POC\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local LPE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 3,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/gracecondition/CVE-2026-145930-POC"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
         ]
       ]
     },
@@ -1545,6 +1476,70 @@
         [
           "Vendor Advisory",
           "https://plugins.trac.wordpress.org/browser/wp-user-frontend/tags/4.3.14/includes/Ajax/Frontend_Form_Ajax.php#L135"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-23744",
+      "title": "RCE in MCPJam inspector <= v1.4.2 due to exposed HTTP endpoint",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/dua2z3rr/CVE-2026-23744-PoC",
+      "pocValidation": {
+        "valid": true,
+        "score": 12,
+        "codeFiles": [
+          "CVE-2026-23744.py"
+        ],
+        "attackFiles": [
+          "CVE-2026-23744.py"
+        ],
+        "hasUsage": true,
+        "cveRefs": [
+          "CVE-2026-23744"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "dua2z3rr",
+      "researcherUrl": "https://github.com/dua2z3rr",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "10:14 AM CST",
+      "firstSeenAt": "2026-12-20T16:14:50Z",
+      "language": "Python",
+      "summary": "RCE in MCPJam inspector <= v1.4.2 due to exposed HTTP endpoint",
+      "technicalSummary": "RCE in MCPJam inspector <= v1.4.2 due to exposed HTTP endpoint",
+      "breakdown": "RCE in MCPJam inspector <= v1.4.2 due to exposed HTTP endpoint",
+      "whatBroke": "RCE in MCPJam inspector <= v1.4.2 due to exposed HTTP endpoint",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dua2z3rr/CVE-2026-23744-PoC.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dua2z3rr/CVE-2026-23744-PoC\ncd CVE-2026-23744-PoC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/dua2z3rr/CVE-2026-23744-PoC"
+        ],
+        [
+          "Vendor Advisory",
+          "https://github.com/MCPJam/inspector/commit/e6b9cf9d9e6c9cbec31493b1bdca3a1255fe3e7a"
         ]
       ]
     }
