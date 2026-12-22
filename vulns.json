@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:43:22Z",
+  "updatedAt": "2026-12-22T19:52:41Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -86,6 +86,43 @@
     "Huntress"
   ],
   "research": [
+    {
+      "title": "Australia\u2019s Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+      "source": "Qualys Research",
+      "sourceUrl": "https://blog.qualys.com/",
+      "url": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis",
+      "summary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian industries, including retail, hospitality, healthcare, financial services, logistics, technology, and government, highlighting the.",
+      "publishedAt": "2026-12-22T10:22:53Z",
+      "dayOffset": 0,
+      "ecosystem": "phishing",
+      "category": "phishing",
+      "topic": "phishing",
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "tags": [
+        "Phishing",
+        "RCE"
+      ]
+    },
+    {
+      "title": "5 Questions That Catch an AI-Written Phishing Email",
+      "source": "Cofense",
+      "sourceUrl": "https://cofense.com/",
+      "url": "https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email",
+      "summary": "By: Max Gannon, Intelligence Team The warning signs that once exposed a phishing email (poor grammar, awkward formatting, and mismatched branding) have been erased by artificial intelligence and machine learning (ML). Threat actors now write malicious emails.",
+      "publishedAt": "2026-12-22T06:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "phishing",
+      "category": "phishing",
+      "topic": "phishing",
+      "cves": [],
+      "tags": [
+        "Phishing"
+      ]
+    },
     {
       "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
       "source": "Elastic Security Labs",
@@ -278,44 +315,6 @@
         "Cloud",
         "Local Lpe"
       ]
-    },
-    {
-      "title": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 5,
-      "ecosystem": "cloud",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-149560"
-      ],
-      "tags": [
-        "Cloud",
-        "Local Lpe"
-      ]
-    },
-    {
-      "title": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
-      "source": "ZDI",
-      "sourceUrl": "https://x.com/thezdi",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The.",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "dayOffset": 5,
-      "ecosystem": "cloud",
-      "category": "research",
-      "topic": "research",
-      "cves": [
-        "CVE-2026-149559"
-      ],
-      "tags": [
-        "Cloud",
-        "Local Lpe"
-      ]
     }
   ],
   "vulns": [
@@ -351,8 +350,8 @@
       "firstSeenAt": "2026-12-19T00:20:45Z",
       "language": "Python",
       "summary": "This repository contains technical documentation and security research related to also known as NemesIIS, a Remote Code Execution (RCE) vulnerability affecting Microsoft IIS environments running vulnerable ASP.NET.NET Framework.",
-      "technicalSummary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
-      "breakdown": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
+      "technicalSummary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
+      "breakdown": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
       "whatBroke": "This repository contains technical documentation and security research related to also known as NemesIIS, a Remote Code Execution (RCE) vulnerability affecting Microsoft IIS environments running vulnerable ASP.NET.NET Framework.",
       "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at JustDanz/CVE-2026-142748.",
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/JustDanz/CVE-2026-142748\ncd CVE-2026-142748\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
@@ -380,7 +379,7 @@
         ],
         [
           "Technical Paper",
-          "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
+          "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
         ],
         [
           "Vendor Advisory",
@@ -418,8 +417,8 @@
       "firstSeenAt": "2026-12-19T19:43:58Z",
       "language": "Python",
       "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "technicalSummary": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
-      "breakdown": "Key Takeaways Four December CVEs are in CISA KEV . Azure API Management, Exchange Outlook on the web, NemesIIS and a.",
+      "technicalSummary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
+      "breakdown": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
       "whatBroke": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
       "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit.",
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit\ncd IIS2Bleed-CVE-2026-145705-PoC-Toolkit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
@@ -445,7 +444,7 @@
         ],
         [
           "Technical Paper",
-          "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
+          "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
         ],
         [
           "Vendor Advisory",
@@ -516,6 +515,70 @@
         [
           "Vendor Advisory",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-123158",
+      "title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+      "ecosystem": "linux",
+      "category": "ssh",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC",
+      "pocValidation": {
+        "valid": true,
+        "score": 12,
+        "codeFiles": [
+          "CVE-2026-123158.py"
+        ],
+        "attackFiles": [
+          "CVE-2026-123158.py"
+        ],
+        "hasUsage": true,
+        "cveRefs": [
+          "CVE-2026-123158"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Nexalyx",
+      "researcherUrl": "https://github.com/Nexalyx",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "7:01 AM CST",
+      "firstSeenAt": "2026-12-22T13:01:35Z",
+      "language": "Python",
+      "summary": "SSHole PoC",
+      "technicalSummary": "SSHole PoC",
+      "breakdown": "SSHole PoC",
+      "whatBroke": "SSHole PoC",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Nexalyx/CVE-2026-123158_SSHole_PoC.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC\ncd CVE-2026-123158_SSHole_PoC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed OpenSSH",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "SSH",
+        "Auth Bypass",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.openssh.org/releasenotes.html"
         ]
       ]
     },
@@ -812,6 +875,76 @@
       ]
     },
     {
+      "cve": "CVE-2026-128988",
+      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+      "ecosystem": "windows",
+      "category": "kubernetes",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/CyberTuz/CVE-2026-128988",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "lab/docker-compose.yml",
+          "lab/sendmail.sh",
+          "lab/www/index.php",
+          "poc.py"
+        ],
+        "attackFiles": [
+          "poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-128988"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Qualys Research",
+      "researcherUrl": "https://blog.qualys.com/",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:07 AM CST",
+      "firstSeenAt": "2026-12-17T16:07:23Z",
+      "language": "Python",
+      "summary": "PoC, analysis and Docker lab for (PHP shell-escaping bypass with legacy charsets -> command injection). Demonstrative/educational use.",
+      "technicalSummary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
+      "breakdown": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
+      "whatBroke": "PoC, analysis and Docker lab for (PHP shell-escaping bypass with legacy charsets -> command injection). Demonstrative/educational use.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at CyberTuz/CVE-2026-128988.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/CyberTuz/CVE-2026-128988\ncd CVE-2026-128988\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Windows",
+        "Kubernetes",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 75,
+      "dayOffset": 5,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/CyberTuz/CVE-2026-128988"
+        ],
+        [
+          "Technical Paper",
+          "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
+        ],
+        [
+          "Vendor Advisory",
+          "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+        ]
+      ]
+    },
+    {
       "cve": "CVE-2026-53362",
       "title": "Linux Kernel Unspecified Vulnerability",
       "ecosystem": "android",
@@ -878,65 +1011,78 @@
       ]
     },
     {
-      "cve": "CVE-2026-9198",
-      "title": "IBM Langflow Code Injection Vulnerability",
-      "ecosystem": "cloud",
-      "category": "webstack",
-      "severity": "critical",
+      "cve": "CVE-2026-151113",
+      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+      "ecosystem": "web",
+      "category": "kernel",
+      "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER",
+      "pocUrl": "https://github.com/CyberTuz/CVE-2026-151113",
       "pocValidation": {
         "valid": true,
-        "score": 10,
+        "score": 11,
         "codeFiles": [
-          "flowweaver.py"
+          "lab-cms/cms_trigger.py",
+          "lab-cms/docker-compose.yml",
+          "lab-cms/error.php",
+          "lab-cms/install.sh",
+          "lab-cms/sync-generated.sh",
+          "lab-cms/wp-config.php",
+          "lab/docker-compose.yml",
+          "lab/www/error.php"
         ],
-        "attackFiles": [],
-        "hasUsage": true,
+        "attackFiles": [
+          "lab-cms/cms_trigger.py",
+          "poc.py"
+        ],
+        "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-9198"
+          "CVE-2026-151113"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "araizcorp",
-      "researcherUrl": "https://github.com/araizcorp",
+      "researcher": "Qualys Research",
+      "researcherUrl": "https://blog.qualys.com/",
       "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "5:54 PM CST",
-      "firstSeenAt": "2026-12-18T23:54:19Z",
+      "difficulty": "moderate",
+      "added": "10:50 AM CST",
+      "firstSeenAt": "2026-12-17T16:50:35Z",
       "language": "Python",
-      "summary": "FLOWWEAVER \u2014 PoC & validation harness for",
-      "technicalSummary": "FLOWWEAVER \u2014 PoC & validation harness for",
-      "breakdown": "FLOWWEAVER \u2014 PoC & validation harness for",
-      "whatBroke": "FLOWWEAVER \u2014 PoC & validation harness for",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at araizcorp/CVE-2026-9198-FLOWWEAVER.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER\ncd CVE-2026-9198-FLOWWEAVER\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Analysis, stdlib-only PoC and reproducible Docker lab for (GHSA-6mvj-rw88-vq2q): PHP apache2handler use-after-free during internal redirects \u2014 pre-fix crash, post-fix verified",
+      "technicalSummary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
+      "breakdown": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
+      "whatBroke": "Analysis, stdlib-only PoC and reproducible Docker lab for (GHSA-6mvj-rw88-vq2q): PHP apache2handler use-after-free during internal redirects \u2014 pre-fix crash, post-fix verified",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at CyberTuz/CVE-2026-151113.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/CyberTuz/CVE-2026-151113\ncd CVE-2026-151113\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
-        "initial access through exposed Langflow",
+        "initial access through exposed the affected product",
         "credential access from service context",
         "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
+        "local privilege escalation after a foothold",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Cloud",
-        "Webstack",
-        "RCE",
-        "KEV"
+        "Web",
+        "Kernel",
+        "RCE"
       ],
       "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 4,
+      "weaponization": 76,
+      "dayOffset": 5,
       "links": [
         [
           "GitHub",
-          "https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER"
+          "https://github.com/CyberTuz/CVE-2026-151113"
+        ],
+        [
+          "Technical Paper",
+          "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
         ],
         [
           "Vendor Advisory",
-          "https://www.ibm.com/support/pages/node/7278927"
+          "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
         ]
       ]
     },
@@ -1005,64 +1151,62 @@
       ]
     },
     {
-      "cve": "CVE-2026-135648",
-      "title": "User Frontend <= 4.3.15 - Unauthenticated Privilege Escalation via Account Takeover to Nested Shortcode in.",
-      "ecosystem": "web",
-      "category": "webstack",
+      "cve": "CVE-2026-145930",
+      "title": "(Dirty Wrap) - C PoC for Linux kTLS page-cache LPE to root via /bin/su. x86_64.",
+      "ecosystem": "linux",
+      "category": "kernel",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/Nxploited/CVE-2026-135648",
+      "pocUrl": "https://github.com/ChrishSec/DirtyWrap",
       "pocValidation": {
         "valid": true,
-        "score": 11,
+        "score": 8,
         "codeFiles": [
-          "CVE-2026-135648.py"
+          "dirtywrap.c"
         ],
-        "attackFiles": [
-          "CVE-2026-135648.py"
-        ],
-        "hasUsage": false,
+        "attackFiles": [],
+        "hasUsage": true,
         "cveRefs": [
-          "CVE-2026-135648"
+          "CVE-2026-145930"
         ],
-        "language": "Python"
+        "language": "C"
       },
       "reliability": "reliable exploit",
-      "researcher": "Nxploited",
-      "researcherUrl": "https://github.com/Nxploited",
+      "researcher": "ChrishSec",
+      "researcherUrl": "https://github.com/ChrishSec",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "2:43 AM CST",
-      "firstSeenAt": "2026-12-22T08:43:22Z",
-      "language": "Python",
-      "summary": "User Frontend <= 4.3.15 - Unauthenticated Privilege Escalation via Account Takeover to Nested Shortcode in 'post_content' Parameter",
-      "technicalSummary": "User Frontend <= 4.3.15 - Unauthenticated Privilege Escalation via Account Takeover to Nested Shortcode in 'post_content' Parameter",
-      "breakdown": "User Frontend <= 4.3.15 - Unauthenticated Privilege Escalation via Account Takeover to Nested Shortcode in 'post_content' Parameter",
-      "whatBroke": "User Frontend <= 4.3.15 - Unauthenticated Privilege Escalation via Account Takeover to Nested Shortcode in 'post_content' Parameter",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Nxploited/CVE-2026-135648.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Nxploited/CVE-2026-135648\ncd CVE-2026-135648\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "10:46 AM CST",
+      "firstSeenAt": "2026-12-22T16:46:56Z",
+      "language": "C",
+      "summary": "(Dirty Wrap) - C PoC for Linux kTLS page-cache LPE to root via /bin/su. x86_64.",
+      "technicalSummary": "(Dirty Wrap) - C PoC for Linux kTLS page-cache LPE to root via /bin/su. x86_64.",
+      "breakdown": "(Dirty Wrap) - C PoC for Linux kTLS page-cache LPE to root via /bin/su. x86_64.",
+      "whatBroke": "(Dirty Wrap) - C PoC for Linux kTLS page-cache LPE to root via /bin/su. x86_64.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at ChrishSec/DirtyWrap.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/ChrishSec/DirtyWrap\ncd DirtyWrap\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
+        "local privilege escalation after a foothold",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Web",
-        "Webstack",
+        "Linux",
+        "Kernel",
         "Local LPE"
       ],
       "confidence": 98,
-      "weaponization": 74,
+      "weaponization": 73,
       "dayOffset": 0,
       "links": [
         [
           "GitHub",
-          "https://github.com/Nxploited/CVE-2026-135648"
+          "https://github.com/ChrishSec/DirtyWrap"
         ],
         [
           "Vendor Advisory",
-          "https://plugins.trac.wordpress.org/browser/wp-user-frontend/tags/4.3.14/includes/Ajax/Frontend_Form_Ajax.php#L135"
+          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
         ]
       ]
     },
@@ -1123,10 +1267,6 @@
         [
           "GitHub",
           "https://github.com/dua2z3rr/CVE-2026-23744-PoC"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/MCPJam/inspector/commit/e6b9cf9d9e6c9cbec31493b1bdca3a1255fe3e7a"
         ]
       ]
     },
@@ -1185,10 +1325,6 @@
         [
           "GitHub",
           "https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/0f47fce51a98d3d9f439c16861d519a7b833a176"
         ]
       ]
     },
@@ -1251,202 +1387,67 @@
       ]
     },
     {
-      "cve": "CVE-2026-145930",
-      "title": "DirtyWrap POC",
-      "ecosystem": "linux",
-      "category": "kernel",
+      "cve": "CVE-2026-99235",
+      "title": "tracefs hist field-var UAF port to vivo V2338A / 5.15.197 (Android 17, arm64): shell \u2192 KernelSU, with a.",
+      "ecosystem": "android",
+      "category": "mobile",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/gagaltotal/CVE-2026-145930-poc",
+      "pocUrl": "https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "CVE-2026-145930-check.py",
-          "CVE-2026-145930.py"
+          "app/build.sh",
+          "app/java/com/wmdhs/juzi/AboutPage.java",
+          "app/java/com/wmdhs/juzi/ChoiceDialog.java",
+          "app/java/com/wmdhs/juzi/DebugReport.java",
+          "app/java/com/wmdhs/juzi/DiagProvider.java",
+          "app/java/com/wmdhs/juzi/EngineClient.java",
+          "app/java/com/wmdhs/juzi/FeaturePage.java",
+          "app/java/com/wmdhs/juzi/MainActivity.java"
         ],
         "attackFiles": [
-          "CVE-2026-145930-check.py",
-          "CVE-2026-145930.py"
+          "src/exploit.c",
+          "src/kernel-src/trace_events_trigger.c"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-145930"
+          "CVE-2026-99235"
         ],
-        "language": "Python"
+        "language": "C"
       },
       "reliability": "reliable exploit",
-      "researcher": "gagaltotal",
-      "researcherUrl": "https://github.com/gagaltotal",
+      "researcher": "wmdhs12138",
+      "researcherUrl": "https://github.com/wmdhs12138",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "2:29 AM CST",
-      "firstSeenAt": "2026-12-19T08:29:58Z",
-      "language": "Python",
-      "summary": "DirtyWrap POC",
-      "technicalSummary": "DirtyWrap POC",
-      "breakdown": "DirtyWrap POC",
-      "whatBroke": "DirtyWrap POC",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at gagaltotal/CVE-2026-145930-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/gagaltotal/CVE-2026-145930-poc\ncd CVE-2026-145930-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "1:52 PM CST",
+      "firstSeenAt": "2026-12-22T19:52:41Z",
+      "language": "C",
+      "summary": "tracefs hist field-var UAF port to vivo V2338A / 5.15.197 (Android 17, arm64): shell \u2192 KernelSU, with a per-CPU hold-and-capture kmalloc-2048 reclaim",
+      "technicalSummary": "tracefs hist field-var UAF port to vivo V2338A / 5.15.197 (Android 17, arm64): shell \u2192 KernelSU, with a per-CPU hold-and-capture kmalloc-2048 reclaim",
+      "breakdown": "tracefs hist field-var UAF port to vivo V2338A / 5.15.197 (Android 17, arm64): shell \u2192 KernelSU, with a per-CPU hold-and-capture kmalloc-2048 reclaim",
+      "whatBroke": "tracefs hist field-var UAF port to vivo V2338A / 5.15.197 (Android 17, arm64): shell \u2192 KernelSU, with a per-CPU hold-and-capture kmalloc-2048 reclaim",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at wmdhs12138/CVE-2026-99235-vivo-5.15.197.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197\ncd CVE-2026-99235-vivo-5.15.197\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Linux",
-        "Kernel",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/gagaltotal/CVE-2026-145930-poc"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-128988",
-      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
-      "ecosystem": "web",
-      "category": "kubernetes",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/CyberTuz/CVE-2026-128988",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "lab/docker-compose.yml",
-          "lab/sendmail.sh",
-          "lab/www/index.php",
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-128988"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Qualys Research",
-      "researcherUrl": "https://blog.qualys.com/",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "10:07 AM CST",
-      "firstSeenAt": "2026-12-17T16:07:23Z",
-      "language": "Python",
-      "summary": "PoC, analysis and Docker lab for (PHP shell-escaping bypass with legacy charsets -> command injection). Demonstrative/educational use.",
-      "technicalSummary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
-      "breakdown": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
-      "whatBroke": "PoC, analysis and Docker lab for (PHP shell-escaping bypass with legacy charsets -> command injection). Demonstrative/educational use.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at CyberTuz/CVE-2026-128988.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/CyberTuz/CVE-2026-128988\ncd CVE-2026-128988\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Kubernetes",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 75,
-      "dayOffset": 5,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/CyberTuz/CVE-2026-128988"
-        ],
-        [
-          "Technical Paper",
-          "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-151113",
-      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
-      "ecosystem": "web",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/CyberTuz/CVE-2026-151113",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "lab-cms/cms_trigger.py",
-          "lab-cms/docker-compose.yml",
-          "lab-cms/error.php",
-          "lab-cms/install.sh",
-          "lab-cms/sync-generated.sh",
-          "lab-cms/wp-config.php",
-          "lab/docker-compose.yml",
-          "lab/www/error.php"
-        ],
-        "attackFiles": [
-          "lab-cms/cms_trigger.py",
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-151113"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Qualys Research",
-      "researcherUrl": "https://blog.qualys.com/",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "10:50 AM CST",
-      "firstSeenAt": "2026-12-17T16:50:35Z",
-      "language": "Python",
-      "summary": "Analysis, stdlib-only PoC and reproducible Docker lab for (GHSA-6mvj-rw88-vq2q): PHP apache2handler use-after-free during internal redirects \u2014 pre-fix crash, post-fix verified",
-      "technicalSummary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
-      "breakdown": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new.",
-      "whatBroke": "Analysis, stdlib-only PoC and reproducible Docker lab for (GHSA-6mvj-rw88-vq2q): PHP apache2handler use-after-free during internal redirects \u2014 pre-fix crash, post-fix verified",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at CyberTuz/CVE-2026-151113.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/CyberTuz/CVE-2026-151113\ncd CVE-2026-151113\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Kernel",
+        "Android",
+        "Mobile",
         "Memory Corruption"
       ],
       "confidence": 98,
-      "weaponization": 75,
-      "dayOffset": 5,
+      "weaponization": 73,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
-          "https://github.com/CyberTuz/CVE-2026-151113"
-        ],
-        [
-          "Technical Paper",
-          "https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection"
+          "https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197"
         ]
       ]
     },
