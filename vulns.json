@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:39:46Z",
+  "updatedAt": "2026-12-23T19:31:08Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -384,118 +384,63 @@
       ]
     },
     {
-      "cve": "CVE-2026-145705",
-      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "ecosystem": "windows",
+      "cve": "CVE-2026-40217",
+      "title": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+      "ecosystem": "cloud",
       "category": "webstack",
-      "severity": "high",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit",
+      "pocUrl": "https://github.com/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 11,
         "codeFiles": [
-          "iis2bleed.py"
+          "lab/capture_patched.sh",
+          "lab/capture_patched2.sh",
+          "lab/capture_transcript.sh",
+          "lab/capture_transcript2.sh",
+          "lab/fix_modes.sh",
+          "lab/lowpriv_debug.sh",
+          "lab/lowpriv_test.sh",
+          "lab/lowpriv_test2.sh"
         ],
-        "attackFiles": [],
+        "attackFiles": [
+          "lab/run_check_fix.sh",
+          "msf/litellm_custom_code_guardrail_rce.rb",
+          "poc/CVE-2026-40217.py"
+        ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-145705"
+          "CVE-2026-40217"
         ],
-        "language": "Python"
+        "language": "Shell"
       },
       "reliability": "reliable exploit",
-      "researcher": "Qualys Research",
-      "researcherUrl": "https://blog.qualys.com/",
+      "researcher": "hikmat-m",
+      "researcherUrl": "https://github.com/hikmat-m",
       "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "1:43 PM CST",
-      "firstSeenAt": "2026-12-19T19:43:58Z",
-      "language": "Python",
-      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "technicalSummary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
-      "breakdown": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
-      "whatBroke": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit\ncd IIS2Bleed-CVE-2026-145705-PoC-Toolkit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "difficulty": "easy",
+      "added": "12:07 PM CST",
+      "firstSeenAt": "2026-12-22T18:07:22Z",
+      "language": "Shell",
+      "summary": "Independent research, PoC and Metasploit module for LiteLLM proxy custom code guardrail sandbox escape (authenticated RCE)",
+      "technicalSummary": "Independent research, PoC and Metasploit module for LiteLLM proxy custom code guardrail sandbox escape (authenticated RCE)",
+      "breakdown": "Independent research, PoC and Metasploit module for LiteLLM proxy custom code guardrail sandbox escape (authenticated RCE)",
+      "whatBroke": "Independent research, PoC and Metasploit module for LiteLLM proxy custom code guardrail sandbox escape (authenticated RCE)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape\ncd CVE-2026-40217-litellm-guardrail-sandbox-escape\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
-        "initial access through exposed Windows",
+        "initial access through exposed LiteLLM",
+        "credential access from service context",
+        "webshell or command execution follow-up",
         "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
+        "Cloud",
         "Webstack",
-        "Exploit",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 4,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit"
-        ],
-        [
-          "Technical Paper",
-          "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-123158",
-      "title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-      "ecosystem": "linux",
-      "category": "ssh",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC",
-      "pocValidation": {
-        "valid": true,
-        "score": 12,
-        "codeFiles": [
-          "CVE-2026-123158.py"
-        ],
-        "attackFiles": [
-          "CVE-2026-123158.py"
-        ],
-        "hasUsage": true,
-        "cveRefs": [
-          "CVE-2026-123158"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Nexalyx",
-      "researcherUrl": "https://github.com/Nexalyx",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "7:01 AM CST",
-      "firstSeenAt": "2026-12-22T13:01:35Z",
-      "language": "Python",
-      "summary": "SSHole PoC",
-      "technicalSummary": "SSHole PoC",
-      "breakdown": "SSHole PoC",
-      "whatBroke": "SSHole PoC",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Nexalyx/CVE-2026-123158_SSHole_PoC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC\ncd CVE-2026-123158_SSHole_PoC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed OpenSSH",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "SSH",
-        "Auth Bypass",
+        "RCE",
         "KEV"
       ],
       "confidence": 98,
@@ -504,11 +449,76 @@
       "links": [
         [
           "GitHub",
-          "https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC"
+          "https://github.com/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape"
         ],
         [
           "Vendor Advisory",
-          "https://www.openssh.org/releasenotes.html"
+          "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "ecosystem": "cloud",
+      "category": "devops",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Fl0sec/CVE-2026-136858",
+      "pocValidation": {
+        "valid": true,
+        "score": 12,
+        "codeFiles": [
+          "poc.py"
+        ],
+        "attackFiles": [
+          "poc.py"
+        ],
+        "hasUsage": true,
+        "cveRefs": [
+          "CVE-2026-136858"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Fl0sec",
+      "researcherUrl": "https://github.com/Fl0sec",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "12:09 PM CST",
+      "firstSeenAt": "2026-12-23T18:09:56Z",
+      "language": "Python",
+      "summary": "TeamCity agent takeover POC",
+      "technicalSummary": "TeamCity agent takeover POC",
+      "breakdown": "TeamCity agent takeover POC",
+      "whatBroke": "TeamCity agent takeover POC",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Fl0sec/CVE-2026-136858.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Fl0sec/CVE-2026-136858\ncd CVE-2026-136858\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed TeamCity",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "DevOps",
+        "Auth Bypass",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Fl0sec/CVE-2026-136858"
+        ],
+        [
+          "Vendor Advisory",
+          "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858"
         ]
       ]
     },
@@ -1079,70 +1089,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-145930",
-      "title": "DirtyWrap POC",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/gagaltotal/CVE-2026-145930-poc",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "CVE-2026-145930-check.py",
-          "CVE-2026-145930.py"
-        ],
-        "attackFiles": [
-          "CVE-2026-145930-check.py",
-          "CVE-2026-145930.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-145930"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "gagaltotal",
-      "researcherUrl": "https://github.com/gagaltotal",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "2:29 AM CST",
-      "firstSeenAt": "2026-12-19T08:29:58Z",
-      "language": "Python",
-      "summary": "DirtyWrap POC",
-      "technicalSummary": "DirtyWrap POC",
-      "breakdown": "DirtyWrap POC",
-      "whatBroke": "DirtyWrap POC",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at gagaltotal/CVE-2026-145930-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/gagaltotal/CVE-2026-145930-poc\ncd CVE-2026-145930-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 4,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/gagaltotal/CVE-2026-145930-poc"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-23744",
       "title": "RCE in MCPJam inspector <= v1.4.2 due to exposed HTTP endpoint",
       "ecosystem": "cloud",
@@ -1519,6 +1465,67 @@
         [
           "Vendor Advisory",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135352"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-133325",
+      "title": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
+      "ecosystem": "windows",
+      "category": "exchange",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Fland0ru/CVE-2026-133325-Exploit",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "cve_2026_133325_tomcat_tlspsk.py"
+        ],
+        "attackFiles": [],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-133325"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Fland0ru",
+      "researcherUrl": "https://github.com/Fland0ru",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "1:31 PM CST",
+      "firstSeenAt": "2026-12-23T19:31:08Z",
+      "language": "Python",
+      "summary": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
+      "technicalSummary": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
+      "breakdown": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
+      "whatBroke": "Apache Tomcat cluster TLS-PSK authentication bypass exploit (CVSS 9.8, CWE-322)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Fland0ru/CVE-2026-133325-Exploit.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Fland0ru/CVE-2026-133325-Exploit\ncd CVE-2026-133325-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Windows",
+        "Exchange",
+        "Auth Bypass"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Fland0ru/CVE-2026-133325-Exploit"
+        ],
+        [
+          "Vendor Advisory",
+          "https://lists.apache.org/thread.html/b53dmjwf81667pw1r27zxx8s6hw71bdn"
         ]
       ]
     }
