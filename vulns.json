@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:29:59Z",
+  "updatedAt": "2026-12-26T17:58:55Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -154,73 +154,6 @@
   ],
   "vulns": [
     {
-      "cve": "CVE-2026-142748",
-      "title": "Microsoft .NET Framework Code Injection Vulnerability",
-      "ecosystem": "windows",
-      "category": "framework",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "nemesiis.py"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-142748"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Qualys Research",
-      "researcherUrl": "https://blog.qualys.com/",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "2:29 AM CST",
-      "firstSeenAt": "2026-12-26T08:29:59Z",
-      "language": "Python",
-      "summary": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
-      "technicalSummary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
-      "breakdown": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
-      "whatBroke": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at cybernerddd/NemesIIS-CVE-2026-142748-Exploit.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit\ncd NemesIIS-CVE-2026-142748-Exploit\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed .NET Framework",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Framework",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit"
-        ],
-        [
-          "Technical Paper",
-          "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-145705",
       "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
       "ecosystem": "windows",
@@ -282,76 +215,6 @@
         [
           "Vendor Advisory",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-145459",
-      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "ecosystem": "ios",
-      "category": "mobile",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/acheong08/CVE-2026-145459",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "artifacts/ba2_trigger.py",
-          "artifacts/build_acol2721.py",
-          "artifacts/gen_payload.py",
-          "artifacts/probe.c",
-          "artifacts/run_acol2721.py",
-          "media/demo.sh"
-        ],
-        "attackFiles": [
-          "artifacts/ba2_trigger.py",
-          "artifacts/gen_payload.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-145459"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "acheong08",
-      "researcherUrl": "https://github.com/acheong08",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "9:38 AM CST",
-      "firstSeenAt": "2026-12-23T15:38:42Z",
-      "language": "Python",
-      "summary": "Research dump on trying to reproduce",
-      "technicalSummary": "Research dump on trying to reproduce",
-      "breakdown": "Research dump on trying to reproduce",
-      "whatBroke": "Research dump on trying to reproduce",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at acheong08/CVE-2026-145459.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/acheong08/CVE-2026-145459\ncd CVE-2026-145459\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed iOS and iPadOS",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "iOS",
-        "Mobile",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/acheong08/CVE-2026-145459"
-        ],
-        [
-          "Vendor Advisory",
-          "https://support.apple.com/en-us/150281"
         ]
       ]
     },
@@ -426,6 +289,76 @@
         [
           "Vendor Advisory",
           "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "ecosystem": "ios",
+      "category": "mobile",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/acheong08/CVE-2026-145459",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "artifacts/ba2_trigger.py",
+          "artifacts/build_acol2721.py",
+          "artifacts/gen_payload.py",
+          "artifacts/probe.c",
+          "artifacts/run_acol2721.py",
+          "media/demo.sh"
+        ],
+        "attackFiles": [
+          "artifacts/ba2_trigger.py",
+          "artifacts/gen_payload.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-145459"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "acheong08",
+      "researcherUrl": "https://github.com/acheong08",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "9:38 AM CST",
+      "firstSeenAt": "2026-12-23T15:38:42Z",
+      "language": "Python",
+      "summary": "Research dump on trying to reproduce",
+      "technicalSummary": "Research dump on trying to reproduce",
+      "breakdown": "Research dump on trying to reproduce",
+      "whatBroke": "Research dump on trying to reproduce",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at acheong08/CVE-2026-145459.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/acheong08/CVE-2026-145459\ncd CVE-2026-145459\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed iOS and iPadOS",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "iOS",
+        "Mobile",
+        "RCE",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 3,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/acheong08/CVE-2026-145459"
+        ],
+        [
+          "Vendor Advisory",
+          "https://support.apple.com/en-us/150281"
         ]
       ]
     },
@@ -740,7 +673,7 @@
         "Exploit"
       ],
       "confidence": 98,
-      "weaponization": 73,
+      "weaponization": 74,
       "dayOffset": 3,
       "links": [
         [
@@ -1093,75 +1026,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-145930",
-      "title": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write.",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/leon1006965/PuraRoot",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "app/build.sh",
-          "app/src/com/puraroot/CrashActivity.java",
-          "app/src/com/puraroot/LogHub.java",
-          "app/src/com/puraroot/MainActivity.java",
-          "app/src/com/puraroot/PatchReceiver.java",
-          "app/src/com/puraroot/RootBridge.java",
-          "app/src/com/puraroot/TerminalActivity.java",
-          "payload/payload.c"
-        ],
-        "attackFiles": [
-          "payload/payload.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-145930"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "leon1006965",
-      "researcherUrl": "https://github.com/leon1006965",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "2:29 AM CST",
-      "firstSeenAt": "2026-12-26T08:29:59Z",
-      "language": "C",
-      "summary": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write () -> zygote restart -> uid 0. Page-cache only, bootloader untouched, reboot = stock.",
-      "technicalSummary": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write () -> zygote restart -> uid 0. Page-cache only, bootloader untouched, reboot = stock.",
-      "breakdown": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write () -> zygote restart -> uid 0. Page-cache only, bootloader untouched, reboot = stock.",
-      "whatBroke": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write () -> zygote restart -> uid 0. Page-cache only, bootloader untouched, reboot = stock.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at leon1006965/PuraRoot.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/leon1006965/PuraRoot\ncd PuraRoot\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/leon1006965/PuraRoot"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-88235",
       "title": "TrustFall (CVE-2026-88235) proof of concept for CBS privileged file operations from an interactive Windows.",
       "ecosystem": "windows",
@@ -1219,10 +1083,6 @@
         [
           "GitHub",
           "https://github.com/godylockz/CVE-2026-88235"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88235"
         ]
       ]
     },
@@ -1344,6 +1204,144 @@
         [
           "GitHub",
           "https://github.com/AwesomeHyper/CVE-2026-97935"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/3568dabef3fb56517777ab981584f72ab1e90186"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-99235",
+      "title": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable.",
+      "ecosystem": "android",
+      "category": "mobile",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197",
+      "pocValidation": {
+        "valid": true,
+        "score": 7,
+        "codeFiles": [
+          "build.sh",
+          "src/engine/binding.c",
+          "src/engine/builtin_bindings.c",
+          "src/engine/core.c",
+          "src/engine/exploit.c",
+          "src/engine/kwtool.c",
+          "src/engine/main.c",
+          "src/helpers/bootsym.c"
+        ],
+        "attackFiles": [
+          "src/engine/exploit.c",
+          "src/reference/linux-5.15.197/kernel/trace/trace_events_trigger.c"
+        ],
+        "hasUsage": true,
+        "cveRefs": [
+          "CVE-2026-97935",
+          "CVE-2026-99235",
+          "CVE-2026-99491"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "wmdhs12138",
+      "researcherUrl": "https://github.com/wmdhs12138",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "2:45 AM CST",
+      "firstSeenAt": "2026-12-25T08:45:16Z",
+      "language": "C",
+      "summary": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable atomic64 add primitive; APK and app maintained in vivo-5.15.197",
+      "technicalSummary": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable atomic64 add primitive; APK and app maintained in vivo-5.15.197",
+      "breakdown": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable atomic64 add primitive; APK and app maintained in vivo-5.15.197",
+      "whatBroke": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable atomic64 add primitive; APK and app maintained in vivo-5.15.197",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at wmdhs12138/CVE-2026-97935-vivo-5.15.197.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197\ncd CVE-2026-97935-vivo-5.15.197\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Android",
+        "Mobile",
+        "Memory Corruption"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-99491",
+      "title": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable.",
+      "ecosystem": "android",
+      "category": "mobile",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197",
+      "pocValidation": {
+        "valid": true,
+        "score": 7,
+        "codeFiles": [
+          "build.sh",
+          "src/engine/binding.c",
+          "src/engine/builtin_bindings.c",
+          "src/engine/core.c",
+          "src/engine/exploit.c",
+          "src/engine/kwtool.c",
+          "src/engine/main.c",
+          "src/helpers/bootsym.c"
+        ],
+        "attackFiles": [
+          "src/engine/exploit.c",
+          "src/reference/linux-5.15.197/kernel/trace/trace_events_trigger.c"
+        ],
+        "hasUsage": true,
+        "cveRefs": [
+          "CVE-2026-97935",
+          "CVE-2026-99235",
+          "CVE-2026-99491"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "wmdhs12138",
+      "researcherUrl": "https://github.com/wmdhs12138",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "2:45 AM CST",
+      "firstSeenAt": "2026-12-25T08:45:16Z",
+      "language": "C",
+      "summary": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable atomic64 add primitive; APK and app maintained in CVE-2026-99235-vivo-5.15.197",
+      "technicalSummary": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable atomic64 add primitive; APK and app maintained in CVE-2026-99235-vivo-5.15.197",
+      "breakdown": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable atomic64 add primitive; APK and app maintained in CVE-2026-99235-vivo-5.15.197",
+      "whatBroke": "tracefs named hist-trigger UAF port to Android arm64 5.15.197 (vivo V2338A / OPPO / OnePlus): repeatable atomic64 add primitive; APK and app maintained in CVE-2026-99235-vivo-5.15.197",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at wmdhs12138/CVE-2026-97935-vivo-5.15.197.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197\ncd CVE-2026-97935-vivo-5.15.197\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Android",
+        "Mobile",
+        "Memory Corruption"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197"
         ]
       ]
     }
