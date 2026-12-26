@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:15:39Z",
+  "updatedAt": "2026-12-26T08:29:59Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -93,7 +93,7 @@
       "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
       "summary": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
       "publishedAt": "2026-12-24T08:00:08Z",
-      "dayOffset": 1,
+      "dayOffset": 2,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -107,7 +107,7 @@
       "url": "https://www.sonarsource.com/blog/claude-opus-5-6-and-sonnet-5-6-evaluation/",
       "summary": "Opus 5.6 and Sonnet 5.6 pass more tests than the versions they replace, and the code they write has fewer issues per line. Yet SonarQube still found about as many vulnerabilities in their output as before. We ran both models through the Java benchmark we use.",
       "publishedAt": "2026-12-22T14:00:00Z",
-      "dayOffset": 3,
+      "dayOffset": 4,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -121,7 +121,7 @@
       "url": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis",
       "summary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian industries, including retail, hospitality, healthcare, financial services, logistics, technology, and government, highlighting the.",
       "publishedAt": "2026-12-22T10:22:53Z",
-      "dayOffset": 3,
+      "dayOffset": 4,
       "ecosystem": "phishing",
       "category": "phishing",
       "topic": "phishing",
@@ -142,30 +142,13 @@
       "url": "https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email",
       "summary": "By: Max Gannon, Intelligence Team The warning signs that once exposed a phishing email (poor grammar, awkward formatting, and mismatched branding) have been erased by artificial intelligence and machine learning (ML). Threat actors now write malicious emails.",
       "publishedAt": "2026-12-22T06:00:00Z",
-      "dayOffset": 3,
+      "dayOffset": 4,
       "ecosystem": "phishing",
       "category": "phishing",
       "topic": "phishing",
       "cves": [],
       "tags": [
         "Phishing"
-      ]
-    },
-    {
-      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
-      "source": "Elastic Security Labs",
-      "sourceUrl": "https://www.elastic.co/security-labs",
-      "url": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
-      "summary": "Elastic Security Labs Threat Command is tracking SUOMIRAT, a new Rust-based backdoor distributed through ClickFix social engineering lures delivered via KongTuke , a Traffic Distribution System (TDS). Unit 42 published indicators for an earlier version of.",
-      "publishedAt": "2026-12-18T23:42:23Z",
-      "dayOffset": 7,
-      "ecosystem": "phishing",
-      "category": "phishing",
-      "topic": "phishing",
-      "cves": [],
-      "tags": [
-        "Phishing",
-        "Session Theft"
       ]
     }
   ],
@@ -196,8 +179,8 @@
       "researcherUrl": "https://blog.qualys.com/",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "8:17 AM CST",
-      "firstSeenAt": "2026-12-19T14:17:36Z",
+      "added": "2:29 AM CST",
+      "firstSeenAt": "2026-12-26T08:29:59Z",
       "language": "Python",
       "summary": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by.",
       "technicalSummary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
@@ -221,7 +204,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 6,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
@@ -286,7 +269,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -360,7 +343,7 @@
       ],
       "confidence": 98,
       "weaponization": 74,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -434,7 +417,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -499,7 +482,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 0,
+      "dayOffset": 1,
       "links": [
         [
           "GitHub",
@@ -564,7 +547,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -629,7 +612,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -692,7 +675,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -705,116 +688,47 @@
       ]
     },
     {
-      "cve": "CVE-2026-43284",
-      "title": "Ephemeral root for the Snapdragon Galaxy S21 Ultra (SM-G998U1 / p3q, Android 15, kernel 5.4.274 HZB1) via.",
-      "ecosystem": "android",
-      "category": "mobile",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "app/src/main/assets/deploy.sh",
-          "app/src/main/assets/ksudshim.sh",
-          "app/src/main/assets/mrun.sh",
-          "app/src/main/assets/pinlock.sh",
-          "app/src/main/assets/run.sh",
-          "app/src/main/java/df/root/BootReceiver.java",
-          "app/src/main/java/df/root/ExploitRunner.java",
-          "app/src/main/java/df/root/IReporter.java"
-        ],
-        "attackFiles": [
-          "app/src/main/jni/exp.c",
-          "kernel-ksu/tools/check_symbol.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-43284"
-        ],
-        "language": "Kotlin"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "HarshalR8",
-      "researcherUrl": "https://github.com/HarshalR8",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "3:24 AM CST",
-      "firstSeenAt": "2026-12-24T09:24:10Z",
-      "language": "Kotlin",
-      "summary": "Ephemeral root for the Snapdragon Galaxy S21 Ultra (SM-G998U1 / p3q, Android 15, kernel 5.4.274 HZB1) via DirtyFrag () + a patched KernelSU LKM. p3q port of the S21 o1s/Exynos work. Stable adb/shell root; manager WIP.",
-      "technicalSummary": "Ephemeral root for the Snapdragon Galaxy S21 Ultra (SM-G998U1 / p3q, Android 15, kernel 5.4.274 HZB1) via DirtyFrag () + a patched KernelSU LKM. p3q port of the S21 o1s/Exynos work. Stable adb/shell root; manager WIP.",
-      "breakdown": "Ephemeral root for the Snapdragon Galaxy S21 Ultra (SM-G998U1 / p3q, Android 15, kernel 5.4.274 HZB1) via DirtyFrag () + a patched KernelSU LKM. p3q port of the S21 o1s/Exynos work. Stable adb/shell root; manager WIP.",
-      "whatBroke": "Ephemeral root for the Snapdragon Galaxy S21 Ultra (SM-G998U1 / p3q, Android 15, kernel 5.4.274 HZB1) via DirtyFrag () + a patched KernelSU LKM. p3q port of the S21 o1s/Exynos work. Stable adb/shell root; manager WIP.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at HarshalR8/dfroot-s21-ultra-snapdragon.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon\ncd dfroot-s21-ultra-snapdragon\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Android",
-        "Mobile",
-        "Exploit"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/50ed1e7873100f77abad20fd31c51029bc49cd03"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-114015",
-      "title": "proof of concept for OpenWrt (mitmcap). For education and research only.",
+      "title": "OpenWrt MITM capture proxy PoC for CVE-2026-114015 (Apple libboringssl malformed-leaf fail-open), inspired.",
       "ecosystem": "ios",
       "category": "mobile",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap",
+      "pocUrl": "https://github.com/Mr-xn/mitmcap-CVE-2026-114015",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 10,
         "codeFiles": [
-          "build.sh",
-          "deploy.sh",
-          "luci-app-mitmcap/root/usr/libexec/mitmcap/addon.py",
-          "luci-app-mitmcap/root/usr/libexec/mitmcap/launcher.py",
-          "luci-app-mitmcap/root/www/luci-static/resources/mitmcap/messages.js",
-          "luci-app-mitmcap/root/www/luci-static/resources/view/mitmcap/capture.js",
-          "luci-app-mitmcap/root/www/luci-static/resources/view/mitmcap/settings.js",
-          "packaging/po2lmo.py"
+          ".github/workflows/build-release.yml",
+          "api.go",
+          "certs.go",
+          "connmeta_test.go",
+          "filters.go",
+          "flows.go",
+          "inject.go",
+          "inject_test.go"
         ],
         "attackFiles": [],
-        "hasUsage": false,
+        "hasUsage": true,
         "cveRefs": [
           "CVE-2026-114015"
         ],
-        "language": "Shell"
+        "language": "Go"
       },
       "reliability": "reliable exploit",
-      "researcher": "hackersden09",
-      "researcherUrl": "https://github.com/hackersden09",
+      "researcher": "Mr-xn",
+      "researcherUrl": "https://github.com/Mr-xn",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "12:37 AM CST",
-      "firstSeenAt": "2026-12-25T06:37:54Z",
-      "language": "Shell",
-      "summary": "proof of concept for OpenWrt (mitmcap). For education and research only.",
-      "technicalSummary": "proof of concept for OpenWrt (mitmcap). For education and research only.",
-      "breakdown": "proof of concept for OpenWrt (mitmcap). For education and research only.",
-      "whatBroke": "proof of concept for OpenWrt (mitmcap). For education and research only.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at hackersden09/CVE-2026-114015-openwrt-mitmcap.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap\ncd CVE-2026-114015-openwrt-mitmcap\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "7:48 AM CST",
+      "firstSeenAt": "2026-12-23T13:48:07Z",
+      "language": "Go",
+      "summary": "OpenWrt MITM capture proxy PoC for (Apple libboringssl malformed-leaf fail-open), inspired by mitmproxy PR #8731",
+      "technicalSummary": "OpenWrt MITM capture proxy PoC for (Apple libboringssl malformed-leaf fail-open), inspired by mitmproxy PR #8731",
+      "breakdown": "OpenWrt MITM capture proxy PoC for (Apple libboringssl malformed-leaf fail-open), inspired by mitmproxy PR #8731",
+      "whatBroke": "OpenWrt MITM capture proxy PoC for (Apple libboringssl malformed-leaf fail-open), inspired by mitmproxy PR #8731",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Mr-xn/mitmcap-CVE-2026-114015.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Mr-xn/mitmcap-CVE-2026-114015\ncd mitmcap-CVE-2026-114015\ngo run . --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "lateral movement if secrets or management access are recovered"
@@ -827,11 +741,11 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 0,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
-          "https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap"
+          "https://github.com/Mr-xn/mitmcap-CVE-2026-114015"
         ],
         [
           "Vendor Advisory",
@@ -892,7 +806,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -966,7 +880,7 @@
       ],
       "confidence": 98,
       "weaponization": 75,
-      "dayOffset": 5,
+      "dayOffset": 6,
       "links": [
         [
           "GitHub",
@@ -1038,7 +952,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 5,
+      "dayOffset": 6,
       "links": [
         [
           "GitHub",
@@ -1051,10 +965,77 @@
       ]
     },
     {
+      "cve": "CVE-2026-146294",
+      "title": "Linux kernel LPE (CVE-2026-146294): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts.",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF",
+      "pocValidation": {
+        "valid": true,
+        "score": 12,
+        "codeFiles": [
+          "scripts/build-kernel.sh",
+          "scripts/run-poc.sh",
+          "src/perf_init_mod.c",
+          "src/perf_lpe.c",
+          "src/rootshell.c"
+        ],
+        "attackFiles": [
+          "scripts/run-poc.sh",
+          "src/perf_lpe.c"
+        ],
+        "hasUsage": true,
+        "cveRefs": [
+          "CVE-2026-146294"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "tsalulsatou",
+      "researcherUrl": "https://github.com/tsalulsatou",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "12:20 AM CST",
+      "firstSeenAt": "2026-12-26T06:20:36Z",
+      "language": "C",
+      "summary": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
+      "technicalSummary": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
+      "breakdown": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
+      "whatBroke": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF\ncd CVE-2026-146294-PoC-perf-remove-on-exec-UAF\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local LPE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/11c77d21cc5b1822ab70b40f0a88535364141541"
+        ]
+      ]
+    },
+    {
       "cve": "CVE-2026-126983",
       "title": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a.",
       "ecosystem": "windows",
-      "category": "webstack",
+      "category": "exchange",
       "severity": "critical",
       "proof": "working public poc",
       "pocUrl": "https://github.com/dinosn/CVE-2026-126983",
@@ -1089,62 +1070,72 @@
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dinosn/CVE-2026-126983\ncd CVE-2026-126983\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Windows",
-        "Webstack",
+        "Exchange",
         "Session Theft"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
           "https://github.com/dinosn/CVE-2026-126983"
+        ],
+        [
+          "Vendor Advisory",
+          "https://access.redhat.com/errata/RHSA-2026:119884"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-143204",
-      "title": "arm64 Linux kernel local privilege escalation",
+      "cve": "CVE-2026-145930",
+      "title": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write.",
       "ecosystem": "linux",
       "category": "kernel",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/FuckYourAndroid/CVE-2026-143204",
+      "pocUrl": "https://github.com/leon1006965/PuraRoot",
       "pocValidation": {
         "valid": true,
-        "score": 11,
+        "score": 9,
         "codeFiles": [
-          "uar_143204_lpe.c"
+          "app/build.sh",
+          "app/src/com/puraroot/CrashActivity.java",
+          "app/src/com/puraroot/LogHub.java",
+          "app/src/com/puraroot/MainActivity.java",
+          "app/src/com/puraroot/PatchReceiver.java",
+          "app/src/com/puraroot/RootBridge.java",
+          "app/src/com/puraroot/TerminalActivity.java",
+          "payload/payload.c"
         ],
         "attackFiles": [
-          "uar_143204_lpe.c"
+          "payload/payload.c"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-143204"
+          "CVE-2026-145930"
         ],
         "language": "C"
       },
       "reliability": "reliable exploit",
-      "researcher": "FuckYourAndroid",
-      "researcherUrl": "https://github.com/FuckYourAndroid",
+      "researcher": "leon1006965",
+      "researcherUrl": "https://github.com/leon1006965",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "6:48 AM CST",
-      "firstSeenAt": "2026-12-20T12:48:51Z",
+      "added": "2:29 AM CST",
+      "firstSeenAt": "2026-12-26T08:29:59Z",
       "language": "C",
-      "summary": "arm64 Linux kernel local privilege escalation",
-      "technicalSummary": "arm64 Linux kernel local privilege escalation",
-      "breakdown": "arm64 Linux kernel local privilege escalation",
-      "whatBroke": "arm64 Linux kernel local privilege escalation",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at FuckYourAndroid/CVE-2026-143204.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/FuckYourAndroid/CVE-2026-143204\ncd CVE-2026-143204\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write () -> zygote restart -> uid 0. Page-cache only, bootloader untouched, reboot = stock.",
+      "technicalSummary": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write () -> zygote restart -> uid 0. Page-cache only, bootloader untouched, reboot = stock.",
+      "breakdown": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write () -> zygote restart -> uid 0. Page-cache only, bootloader untouched, reboot = stock.",
+      "whatBroke": "Rooting a Huawei Pura 80 Pro (EMUI 15, kernel 5.10.43) from adb shell: kTLS page-cache write () -> zygote restart -> uid 0. Page-cache only, bootloader untouched, reboot = stock.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at leon1006965/PuraRoot.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/leon1006965/PuraRoot\ncd PuraRoot\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "local privilege escalation after a foothold",
@@ -1154,75 +1145,19 @@
       "tags": [
         "Linux",
         "Kernel",
-        "Local LPE"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 5,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/FuckYourAndroid/CVE-2026-143204"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-145930",
-      "title": "DirtyWrap POC",
-      "ecosystem": "cloud",
-      "category": "webstack",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/gagaltotal/CVE-2026-145930-poc",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "CVE-2026-145930-check.py",
-          "CVE-2026-145930.py"
-        ],
-        "attackFiles": [
-          "CVE-2026-145930-check.py",
-          "CVE-2026-145930.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-145930"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "gagaltotal",
-      "researcherUrl": "https://github.com/gagaltotal",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "2:29 AM CST",
-      "firstSeenAt": "2026-12-19T08:29:58Z",
-      "language": "Python",
-      "summary": "DirtyWrap POC",
-      "technicalSummary": "DirtyWrap POC",
-      "breakdown": "DirtyWrap POC",
-      "whatBroke": "DirtyWrap POC",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at gagaltotal/CVE-2026-145930-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/gagaltotal/CVE-2026-145930-poc\ncd CVE-2026-145930-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "Webstack",
         "Exploit"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 6,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
-          "https://github.com/gagaltotal/CVE-2026-145930-poc"
+          "https://github.com/leon1006965/PuraRoot"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
         ]
       ]
     },
@@ -1279,11 +1214,15 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
           "https://github.com/godylockz/CVE-2026-88235"
+        ],
+        [
+          "Vendor Advisory",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88235"
         ]
       ]
     },
@@ -1336,11 +1275,75 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
           "https://github.com/FuckYourAndroid/CVE-2026-89791"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-97935",
+      "title": "Named histogram trigger UAF \u2192 arbitrary kernel write harness for Android",
+      "ecosystem": "android",
+      "category": "mobile",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/AwesomeHyper/CVE-2026-97935",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "src/cve97935.c",
+          "src/profile.c",
+          "tools/build.sh",
+          "tools/check_profile.py",
+          "tools/fetch_ndk_static_crt.py",
+          "tools/recon/hist_probe.c",
+          "tools/recon/kmem_trace_probe.c",
+          "tools/recon/kread_root.c"
+        ],
+        "attackFiles": [
+          "tools/check_profile.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-97935"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "AwesomeHyper",
+      "researcherUrl": "https://github.com/AwesomeHyper",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:11 PM CST",
+      "firstSeenAt": "2026-12-22T04:11:31Z",
+      "language": "C",
+      "summary": "Named histogram trigger UAF \u2192 arbitrary kernel write harness for Android",
+      "technicalSummary": "Named histogram trigger UAF \u2192 arbitrary kernel write harness for Android",
+      "breakdown": "Named histogram trigger UAF \u2192 arbitrary kernel write harness for Android",
+      "whatBroke": "Named histogram trigger UAF \u2192 arbitrary kernel write harness for Android",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at AwesomeHyper/CVE-2026-97935.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/AwesomeHyper/CVE-2026-97935\ncd CVE-2026-97935\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Android",
+        "Mobile",
+        "Memory Corruption"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 5,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/AwesomeHyper/CVE-2026-97935"
         ]
       ]
     }
