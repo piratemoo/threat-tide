@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:38:29Z",
+  "updatedAt": "2026-12-27T18:25:07Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -376,14 +376,14 @@
       "pocUrl": "https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC",
       "pocValidation": {
         "valid": true,
-        "score": 12,
+        "score": 11,
         "codeFiles": [
           "CVE-2026-63077.py"
         ],
         "attackFiles": [
           "CVE-2026-63077.py"
         ],
-        "hasUsage": true,
+        "hasUsage": false,
         "cveRefs": [
           "CVE-2026-63077"
         ],
@@ -558,6 +558,71 @@
         [
           "Vendor Advisory",
           "https://mikrotik.com/supportsec/september-2026-vulnerability"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-39987",
+      "title": "Marimo Remote Code Execution Vulnerability",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "aslanl33t_CVE-2026-39987.py"
+        ],
+        "attackFiles": [
+          "aslanl33t_CVE-2026-39987.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-39987"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "TheAslanDev",
+      "researcherUrl": "https://github.com/TheAslanDev",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "7:41 AM CST",
+      "firstSeenAt": "2026-12-27T13:41:56Z",
+      "language": "Python",
+      "summary": "Marimo contains an pre-authorization remote code execution vulnerability, allowing an unauthenticated attacked to shell access and execute arbitrary system commands.",
+      "technicalSummary": "Marimo contains an pre-authorization remote code execution vulnerability, allowing an unauthenticated attacked to shell access and execute arbitrary system commands.",
+      "breakdown": "Marimo contains an pre-authorization remote code execution vulnerability, allowing an unauthenticated attacked to shell access and execute arbitrary system commands.",
+      "whatBroke": "Marimo contains an pre-authorization remote code execution vulnerability, allowing an unauthenticated attacked to shell access and execute arbitrary system commands.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE\ncd CVE-2026-39987-marimo-Pre-Auth-RCE\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed Marimo",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "RCE",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 99,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE"
+        ],
+        [
+          "Vendor Advisory",
+          "https://github.com/marimo-team/marimo/security/advisories/GHSA-2679-6mx9-h9xc"
         ]
       ]
     },
@@ -756,152 +821,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-152079",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          "cve_2026_152070.py",
-          "cve_2026_152079.py",
-          "exploit.py",
-          "lab/setup_lab.sh",
-          "lab/setup_rp.sh",
-          "tools/verify_cmdinj.py",
-          "tools/verify_gate.py"
-        ],
-        "attackFiles": [
-          "exploit.py",
-          "tools/verify_cmdinj.py",
-          "tools/verify_gate.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-152070",
-          "CVE-2026-152079"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Christbowel",
-      "researcherUrl": "https://github.com/Christbowel",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "2:38 AM CST",
-      "firstSeenAt": "2026-12-27T08:38:29Z",
-      "language": "Python",
-      "summary": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152070, )",
-      "technicalSummary": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152070, )",
-      "breakdown": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152070, )",
-      "whatBroke": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152070, )",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Christbowel/CVE-2026-152070-152079-POC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Christbowel/CVE-2026-152070-152079-POC\ncd CVE-2026-152070-152079-POC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed Acronis Backup",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 75,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Christbowel/CVE-2026-152070-152079-POC"
-        ],
-        [
-          "Vendor Advisory",
-          "https://security-advisory.acronis.com/advisories/SEC-12778"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-152070",
-      "title": "Acronis Backup Improper Authorization Vulnerability",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "cve_2026_152070.py",
-          "cve_2026_152079.py",
-          "exploit.py",
-          "lab/setup_lab.sh",
-          "lab/setup_rp.sh",
-          "tools/verify_cmdinj.py",
-          "tools/verify_gate.py"
-        ],
-        "attackFiles": [
-          "exploit.py",
-          "tools/verify_cmdinj.py",
-          "tools/verify_gate.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-152070",
-          "CVE-2026-152079"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Christbowel",
-      "researcherUrl": "https://github.com/Christbowel",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "2:38 AM CST",
-      "firstSeenAt": "2026-12-27T08:38:29Z",
-      "language": "Python",
-      "summary": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152079)",
-      "technicalSummary": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152079)",
-      "breakdown": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152079)",
-      "whatBroke": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152079)",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Christbowel/CVE-2026-152070-152079-POC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Christbowel/CVE-2026-152070-152079-POC\ncd CVE-2026-152070-152079-POC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed Acronis Backup",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "Local LPE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Christbowel/CVE-2026-152070-152079-POC"
-        ],
-        [
-          "Vendor Advisory",
-          "https://security-advisory.acronis.com/advisories/SEC-12765"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-146294",
       "title": "Linux kernel LPE (CVE-2026-146294): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts.",
       "ecosystem": "linux",
@@ -911,7 +830,7 @@
       "pocUrl": "https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF",
       "pocValidation": {
         "valid": true,
-        "score": 12,
+        "score": 11,
         "codeFiles": [
           "scripts/build-kernel.sh",
           "scripts/run-poc.sh",
@@ -923,7 +842,7 @@
           "scripts/run-poc.sh",
           "src/perf_lpe.c"
         ],
-        "hasUsage": true,
+        "hasUsage": false,
         "cveRefs": [
           "CVE-2026-146294"
         ],
@@ -978,14 +897,14 @@
       "pocUrl": "https://github.com/dinosn/CVE-2026-126983",
       "pocValidation": {
         "valid": true,
-        "score": 11,
+        "score": 12,
         "codeFiles": [
           "poc.py"
         ],
         "attackFiles": [
           "poc.py"
         ],
-        "hasUsage": false,
+        "hasUsage": true,
         "cveRefs": [
           "CVE-2026-126983"
         ],
@@ -1026,71 +945,6 @@
         [
           "Vendor Advisory",
           "https://access.redhat.com/errata/RHSA-2026:119884"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-88235",
-      "title": "TrustFall (CVE-2026-88235) proof of concept for CBS privileged file operations from an interactive Windows.",
-      "ecosystem": "windows",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/godylockz/CVE-2026-88235",
-      "pocValidation": {
-        "valid": true,
-        "score": 9,
-        "codeFiles": [
-          ".github/dependabot.yml",
-          "build.sh",
-          "callback_dll.c",
-          "chain.py",
-          "run.ps1",
-          "trustfall.c"
-        ],
-        "attackFiles": [],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-88235"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "godylockz",
-      "researcherUrl": "https://github.com/godylockz",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "8:42 AM CST",
-      "firstSeenAt": "2026-12-22T14:42:10Z",
-      "language": "C",
-      "summary": "TrustFall () proof of concept for CBS privileged file operations from an interactive Windows session",
-      "technicalSummary": "TrustFall () proof of concept for CBS privileged file operations from an interactive Windows session",
-      "breakdown": "TrustFall () proof of concept for CBS privileged file operations from an interactive Windows session",
-      "whatBroke": "TrustFall () proof of concept for CBS privileged file operations from an interactive Windows session",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at godylockz/CVE-2026-88235.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/godylockz/CVE-2026-88235\ncd CVE-2026-88235\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Webstack",
-        "Session Theft"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 5,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/godylockz/CVE-2026-88235"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88235"
         ]
       ]
     },
@@ -1284,42 +1138,42 @@
       ]
     },
     {
-      "cve": "CVE-2026-143204",
+      "cve": "CVE-2026-143210",
       "title": "arm64 Linux kernel local privilege escalation",
       "ecosystem": "linux",
       "category": "kernel",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/FuckYourAndroid/CVE-2026-143204",
+      "pocUrl": "https://github.com/FuckYourAndroid/CVE-2026-143210",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "uar_143204_lpe.c"
+          "uar_143210_lpe.c"
         ],
         "attackFiles": [
-          "uar_143204_lpe.c"
+          "uar_143210_lpe.c"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-143204"
+          "CVE-2026-143210"
         ],
-        "language": "C"
+        "language": "Makefile"
       },
       "reliability": "reliable exploit",
       "researcher": "FuckYourAndroid",
       "researcherUrl": "https://github.com/FuckYourAndroid",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "2:38 AM CST",
-      "firstSeenAt": "2026-12-27T08:38:29Z",
-      "language": "C",
+      "added": "9:21 AM CST",
+      "firstSeenAt": "2026-12-23T15:21:47Z",
+      "language": "Makefile",
       "summary": "arm64 Linux kernel local privilege escalation",
       "technicalSummary": "arm64 Linux kernel local privilege escalation",
       "breakdown": "arm64 Linux kernel local privilege escalation",
       "whatBroke": "arm64 Linux kernel local privilege escalation",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at FuckYourAndroid/CVE-2026-143204.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/FuckYourAndroid/CVE-2026-143204\ncd CVE-2026-143204\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at FuckYourAndroid/CVE-2026-143210.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/FuckYourAndroid/CVE-2026-143210\ncd CVE-2026-143210\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "local privilege escalation after a foothold",
@@ -1333,11 +1187,145 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 0,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
-          "https://github.com/FuckYourAndroid/CVE-2026-143204"
+          "https://github.com/FuckYourAndroid/CVE-2026-143210"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/40dcabded2b48671af9276dd5372d8bfb401e339"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-145930",
+      "title": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Luscious8/-CVE-2026-145930",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "CVE-2026-145930.cpp"
+        ],
+        "attackFiles": [
+          "CVE-2026-145930.cpp"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-145930"
+        ],
+        "language": "C++"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Luscious8",
+      "researcherUrl": "https://github.com/Luscious8",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:43 AM CST",
+      "firstSeenAt": "2026-12-26T16:43:26Z",
+      "language": "C++",
+      "summary": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "technicalSummary": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "breakdown": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "whatBroke": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Luscious8/-CVE-2026-145930.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Luscious8/-CVE-2026-145930\ncd -CVE-2026-145930\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local LPE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Luscious8/-CVE-2026-145930"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-158826",
+      "title": "\u2014 Flextype CMS Entries REST API authorization bypass \u2014 technical write-up, PoC, evidence",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/jennofrie/cve-2026-158826",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "poc/poc-http.sh",
+          "poc/poc-setup.php",
+          "poc/router.php"
+        ],
+        "attackFiles": [
+          "poc/poc-http.sh",
+          "poc/poc-setup.php",
+          "poc/router.php"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-158826"
+        ],
+        "language": "HTML"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "jennofrie",
+      "researcherUrl": "https://github.com/jennofrie",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:30 PM CST",
+      "firstSeenAt": "2026-12-24T04:30:55Z",
+      "language": "HTML",
+      "summary": "\u2014 Flextype CMS Entries REST API authorization bypass \u2014 technical write-up, PoC, evidence",
+      "technicalSummary": "\u2014 Flextype CMS Entries REST API authorization bypass \u2014 technical write-up, PoC, evidence",
+      "breakdown": "\u2014 Flextype CMS Entries REST API authorization bypass \u2014 technical write-up, PoC, evidence",
+      "whatBroke": "\u2014 Flextype CMS Entries REST API authorization bypass \u2014 technical write-up, PoC, evidence",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at jennofrie/cve-2026-158826.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/jennofrie/cve-2026-158826\ncd cve-2026-158826\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "Auth Bypass"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 4,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/jennofrie/cve-2026-158826"
+        ],
+        [
+          "Vendor Advisory",
+          "https://github.com/flextype/flextype/blob/v1.0.0-alpha.3/src/flextype/core/Endpoints/Api.php#L104-L142"
         ]
       ]
     }
