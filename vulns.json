@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:17:32Z",
+  "updatedAt": "2026-12-29T09:22:48Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -93,7 +93,7 @@
       "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
       "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
       "publishedAt": "2026-12-28T15:00:14Z",
-      "dayOffset": 0,
+      "dayOffset": 1,
       "ecosystem": "research",
       "category": "rmm",
       "topic": "research",
@@ -109,7 +109,7 @@
       "url": "https://www.huntress.com/blog/halo2shell-halopsa",
       "summary": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
       "publishedAt": "2026-12-28T00:00:00Z",
-      "dayOffset": 1,
+      "dayOffset": 2,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -123,7 +123,7 @@
       "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
       "summary": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
       "publishedAt": "2026-12-24T08:00:08Z",
-      "dayOffset": 4,
+      "dayOffset": 5,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -137,7 +137,7 @@
       "url": "https://www.sonarsource.com/blog/claude-opus-5-6-and-sonnet-5-6-evaluation/",
       "summary": "Opus 5.6 and Sonnet 5.6 pass more tests than the versions they replace, and the code they write has fewer issues per line. Yet SonarQube still found about as many vulnerabilities in their output as before. We ran both models through the Java benchmark we use.",
       "publishedAt": "2026-12-22T14:00:00Z",
-      "dayOffset": 6,
+      "dayOffset": 7,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -151,7 +151,7 @@
       "url": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis",
       "summary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian industries, including retail, hospitality, healthcare, financial services, logistics, technology, and government, highlighting the.",
       "publishedAt": "2026-12-22T10:22:53Z",
-      "dayOffset": 6,
+      "dayOffset": 7,
       "ecosystem": "phishing",
       "category": "phishing",
       "topic": "phishing",
@@ -163,22 +163,6 @@
       "tags": [
         "Phishing",
         "RCE"
-      ]
-    },
-    {
-      "title": "5 Questions That Catch an AI-Written Phishing Email",
-      "source": "Cofense",
-      "sourceUrl": "https://cofense.com/",
-      "url": "https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email",
-      "summary": "By: Max Gannon, Intelligence Team The warning signs that once exposed a phishing email (poor grammar, awkward formatting, and mismatched branding) have been erased by artificial intelligence and machine learning (ML). Threat actors now write malicious emails.",
-      "publishedAt": "2026-12-22T06:00:00Z",
-      "dayOffset": 6,
-      "ecosystem": "phishing",
-      "category": "phishing",
-      "topic": "phishing",
-      "cves": [],
-      "tags": [
-        "Phishing"
       ]
     }
   ],
@@ -236,7 +220,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -249,71 +233,6 @@
         [
           "Vendor Advisory",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-63077",
-      "title": "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
-      "ecosystem": "web",
-      "category": "devops",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "CVE-2026-63077.py"
-        ],
-        "attackFiles": [
-          "CVE-2026-63077.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-63077"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "estebanzarate",
-      "researcherUrl": "https://github.com/estebanzarate",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "9:14 AM CST",
-      "firstSeenAt": "2026-12-25T15:14:10Z",
-      "language": "Python",
-      "summary": "Unauthenticated remote code execution vulnerability in JetBrains TeamCity.",
-      "technicalSummary": "Unauthenticated remote code execution vulnerability in JetBrains TeamCity.",
-      "breakdown": "Unauthenticated remote code execution vulnerability in JetBrains TeamCity.",
-      "whatBroke": "Unauthenticated remote code execution vulnerability in JetBrains TeamCity.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC\ncd CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed TeamCity",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "DevOps",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC"
-        ],
-        [
-          "Vendor Advisory",
-          "https://blog.jetbrains.com/teamcity/2026/07/cve-2026-63077/;"
         ]
       ]
     },
@@ -369,7 +288,7 @@
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 0,
+      "dayOffset": 1,
       "links": [
         [
           "GitHub",
@@ -439,7 +358,7 @@
       ],
       "confidence": 98,
       "weaponization": 74,
-      "dayOffset": 5,
+      "dayOffset": 6,
       "links": [
         [
           "GitHub",
@@ -502,7 +421,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 5,
+      "dayOffset": 6,
       "links": [
         [
           "GitHub",
@@ -563,7 +482,7 @@
       ],
       "confidence": 98,
       "weaponization": 74,
-      "dayOffset": 0,
+      "dayOffset": 1,
       "links": [
         [
           "GitHub",
@@ -572,70 +491,6 @@
         [
           "Vendor Advisory",
           "https://git.kernel.org/stable/c/14200d435af9a9eeb444f529fc2f689a236b7962;"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-147724",
-      "title": "Bricksforge <= 4.1.0 unauthenticated arbitrary file upload to RCE via ThreeJs model ZIP extraction \u2014 PoC,.",
-      "ecosystem": "web",
-      "category": "kubernetes",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/im0xfay/CVE-2026-147724",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "lab/docker-compose.yml",
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-147724"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "im0xfay",
-      "researcherUrl": "https://github.com/im0xfay",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "11:26 AM CST",
-      "firstSeenAt": "2026-12-25T17:26:23Z",
-      "language": "Python",
-      "summary": "Bricksforge <= 4.1.0 unauthenticated arbitrary file upload to RCE via ThreeJs model ZIP extraction \u2014 PoC, Docker lab, analysis",
-      "technicalSummary": "Bricksforge <= 4.1.0 unauthenticated arbitrary file upload to RCE via ThreeJs model ZIP extraction \u2014 PoC, Docker lab, analysis",
-      "breakdown": "Bricksforge <= 4.1.0 unauthenticated arbitrary file upload to RCE via ThreeJs model ZIP extraction \u2014 PoC, Docker lab, analysis",
-      "whatBroke": "Bricksforge <= 4.1.0 unauthenticated arbitrary file upload to RCE via ThreeJs model ZIP extraction \u2014 PoC, Docker lab, analysis",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at im0xfay/CVE-2026-147724.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/im0xfay/CVE-2026-147724\ncd CVE-2026-147724\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Kubernetes",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/im0xfay/CVE-2026-147724"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/NhatVD1311/WordPressPlugin/blob/main/bricksforge_v4.0.1.zip"
         ]
       ]
     },
@@ -694,7 +549,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 2,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
@@ -755,7 +610,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 4,
+      "dayOffset": 5,
       "links": [
         [
           "GitHub",
@@ -764,6 +619,70 @@
         [
           "Vendor Advisory",
           "https://access.redhat.com/errata/RHSA-2026:119884"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-149118",
+      "title": "Apache ActiveMQ Classic WebSocket unauthenticated RCE checker and confirmed PoC",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Christbowel/CVE-2026-149118-POC",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "exploit.py"
+        ],
+        "attackFiles": [
+          "exploit.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-149118"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Christbowel",
+      "researcherUrl": "https://github.com/Christbowel",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "1:58 AM CST",
+      "firstSeenAt": "2026-12-28T07:58:26Z",
+      "language": "Python",
+      "summary": "Apache ActiveMQ Classic WebSocket unauthenticated RCE checker and confirmed PoC",
+      "technicalSummary": "Apache ActiveMQ Classic WebSocket unauthenticated RCE checker and confirmed PoC",
+      "breakdown": "Apache ActiveMQ Classic WebSocket unauthenticated RCE checker and confirmed PoC",
+      "whatBroke": "Apache ActiveMQ Classic WebSocket unauthenticated RCE checker and confirmed PoC",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Christbowel/CVE-2026-149118-POC.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Christbowel/CVE-2026-149118-POC\ncd CVE-2026-149118-POC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Christbowel/CVE-2026-149118-POC"
+        ],
+        [
+          "Vendor Advisory",
+          "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
         ]
       ]
     },
@@ -823,7 +742,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 1,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
@@ -837,43 +756,41 @@
     },
     {
       "cve": "CVE-2026-145930",
-      "title": "DirtyWrap (CVE-2026-145930) LPE for ALT Linux 11.2 / kernel 6.12.96-6.12-alt1 \u2014 single static exp2 binary",
+      "title": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
       "ecosystem": "linux",
       "category": "kernel",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/hylivibecoder/6.12.96-altlinux-temp-root",
+      "pocUrl": "https://github.com/Luscious8/-CVE-2026-145930",
       "pocValidation": {
         "valid": true,
-        "score": 8,
+        "score": 11,
         "codeFiles": [
-          "exp2.c",
-          "reference/dirtywrap/dirtywrap.py",
-          "reference/dirtywrap/lab/lib.sh",
-          "reference/dirtywrap/lab/test_debian13.sh",
-          "reference/dirtywrap/lab/test_ubuntu2404.sh"
+          "CVE-2026-145930.cpp"
         ],
-        "attackFiles": [],
-        "hasUsage": true,
+        "attackFiles": [
+          "CVE-2026-145930.cpp"
+        ],
+        "hasUsage": false,
         "cveRefs": [
           "CVE-2026-145930"
         ],
-        "language": "C"
+        "language": "C++"
       },
       "reliability": "reliable exploit",
-      "researcher": "hylivibecoder",
-      "researcherUrl": "https://github.com/hylivibecoder",
+      "researcher": "Luscious8",
+      "researcherUrl": "https://github.com/Luscious8",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "7:58 AM CST",
-      "firstSeenAt": "2026-12-28T13:58:16Z",
-      "language": "C",
-      "summary": "DirtyWrap () LPE for ALT Linux 11.2 / kernel 6.12.96-6.12-alt1 \u2014 single static exp2 binary",
-      "technicalSummary": "DirtyWrap () LPE for ALT Linux 11.2 / kernel 6.12.96-6.12-alt1 \u2014 single static exp2 binary",
-      "breakdown": "DirtyWrap () LPE for ALT Linux 11.2 / kernel 6.12.96-6.12-alt1 \u2014 single static exp2 binary",
-      "whatBroke": "DirtyWrap () LPE for ALT Linux 11.2 / kernel 6.12.96-6.12-alt1 \u2014 single static exp2 binary",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at hylivibecoder/6.12.96-altlinux-temp-root.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/hylivibecoder/6.12.96-altlinux-temp-root\ncd 6.12.96-altlinux-temp-root\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "10:43 AM CST",
+      "firstSeenAt": "2026-12-26T16:43:26Z",
+      "language": "C++",
+      "summary": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "technicalSummary": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "breakdown": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "whatBroke": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Luscious8/-CVE-2026-145930.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Luscious8/-CVE-2026-145930\ncd -CVE-2026-145930\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "local privilege escalation after a foothold",
@@ -887,11 +804,11 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 0,
+      "dayOffset": 3,
       "links": [
         [
           "GitHub",
-          "https://github.com/hylivibecoder/6.12.96-altlinux-temp-root"
+          "https://github.com/Luscious8/-CVE-2026-145930"
         ],
         [
           "Vendor Advisory",
@@ -948,7 +865,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 4,
+      "dayOffset": 5,
       "links": [
         [
           "GitHub",
@@ -1018,7 +935,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -1088,7 +1005,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -1150,7 +1067,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 5,
+      "dayOffset": 6,
       "links": [
         [
           "GitHub",
@@ -1194,8 +1111,8 @@
       "researcherUrl": "https://github.com/banshpalharsh",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "11:15 AM CST",
-      "firstSeenAt": "2026-12-22T17:15:00Z",
+      "added": "3:22 AM CST",
+      "firstSeenAt": "2026-12-29T09:22:48Z",
       "language": "Shell",
       "summary": "and CVE-2026-155802 PoC: GNU Emacs arbitrary code execution exploit",
       "technicalSummary": "and CVE-2026-155802 PoC: GNU Emacs arbitrary code execution exploit",
@@ -1218,7 +1135,7 @@
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 6,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
@@ -1231,68 +1148,66 @@
       ]
     },
     {
-      "cve": "CVE-2026-114015",
-      "title": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy.",
-      "ecosystem": "ios",
-      "category": "mobile",
+      "cve": "CVE-2026-114938",
+      "title": "Bounded trigger PoC + cross-version reproduction for CVE-2026-114938 (Java4Shell): OpenJDK AVX-512 Base64.",
+      "ecosystem": "cloud",
+      "category": "webstack",
       "severity": "high",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm",
+      "pocUrl": "https://github.com/shanon00/CVE-2026-114938-poc",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "scripts/rollback_udr.py",
-          "scripts/setup_udr.py",
-          "scripts/start_mitm.sh",
-          "scripts/stop_mitm.sh",
-          "scripts/unifi_common.py",
-          "scripts/verify.sh"
+          "poc/Base64Trigger.java",
+          "poc/run_matrix.sh"
         ],
         "attackFiles": [
-          "scripts/verify.sh"
+          "poc/Base64Trigger.java",
+          "poc/run_matrix.sh"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-114015"
+          "CVE-2026-114938"
         ],
-        "language": "Python"
+        "language": "Java"
       },
       "reliability": "reliable exploit",
-      "researcher": "stevenyu113228",
-      "researcherUrl": "https://github.com/stevenyu113228",
+      "researcher": "shanon00",
+      "researcherUrl": "https://github.com/shanon00",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "3:34 AM CST",
-      "firstSeenAt": "2026-12-25T09:34:11Z",
-      "language": "Python",
-      "summary": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy --boringfail \u2014 no VPN, no proxy config on the target..",
-      "technicalSummary": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy --boringfail \u2014 no VPN, no proxy config on the target..",
-      "breakdown": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy --boringfail \u2014 no VPN, no proxy config on the target..",
-      "whatBroke": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy --boringfail \u2014 no VPN, no proxy config on the target..",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at stevenyu113228/cve-2026-114015-unifi-mitm.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm\ncd cve-2026-114015-unifi-mitm\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "1:20 AM CST",
+      "firstSeenAt": "2026-12-28T07:20:46Z",
+      "language": "Java",
+      "summary": "Bounded trigger PoC + cross-version reproduction for (Java4Shell): OpenJDK AVX-512 Base64 decoder OOB write. Patched 2026-11-17.",
+      "technicalSummary": "Bounded trigger PoC + cross-version reproduction for (Java4Shell): OpenJDK AVX-512 Base64 decoder OOB write. Patched 2026-11-17.",
+      "breakdown": "Bounded trigger PoC + cross-version reproduction for (Java4Shell): OpenJDK AVX-512 Base64 decoder OOB write. Patched 2026-11-17.",
+      "whatBroke": "Bounded trigger PoC + cross-version reproduction for (Java4Shell): OpenJDK AVX-512 Base64 decoder OOB write. Patched 2026-11-17.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at shanon00/CVE-2026-114938-poc.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/shanon00/CVE-2026-114938-poc\ncd CVE-2026-114938-poc\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "iOS",
-        "Mobile",
+        "Cloud",
+        "Webstack",
         "Exploit"
       ],
       "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 3,
+      "weaponization": 99,
+      "dayOffset": 1,
       "links": [
         [
           "GitHub",
-          "https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm"
+          "https://github.com/shanon00/CVE-2026-114938-poc"
         ],
         [
           "Vendor Advisory",
-          "https://support.apple.com/en-us/150281"
+          "https://www.oracle.com/security-alerts/cspunov2026.html"
         ]
       ]
     },
@@ -1348,7 +1263,7 @@
       ],
       "confidence": 98,
       "weaponization": 80,
-      "dayOffset": 3,
+      "dayOffset": 4,
       "links": [
         [
           "GitHub",
@@ -1357,6 +1272,68 @@
         [
           "Vendor Advisory",
           "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-2cqq-rpvq-g5qj"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-155101",
+      "title": "MongoDB Ops Manager password reset",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/gagaltotal/CVE-2026-155101-poc",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "CVE-2026-155101.py"
+        ],
+        "attackFiles": [
+          "CVE-2026-155101.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-155101"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "gagaltotal",
+      "researcherUrl": "https://github.com/gagaltotal",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "4:32 AM CST",
+      "firstSeenAt": "2026-12-25T10:32:51Z",
+      "language": "Python",
+      "summary": "MongoDB Ops Manager password reset",
+      "technicalSummary": "MongoDB Ops Manager password reset",
+      "breakdown": "MongoDB Ops Manager password reset",
+      "whatBroke": "MongoDB Ops Manager password reset",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at gagaltotal/CVE-2026-155101-poc.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/gagaltotal/CVE-2026-155101-poc\ncd CVE-2026-155101-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "Exploit"
+      ],
+      "confidence": 98,
+      "weaponization": 80,
+      "dayOffset": 4,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/gagaltotal/CVE-2026-155101-poc"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
         ]
       ]
     }
