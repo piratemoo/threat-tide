@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:22:48Z",
+  "updatedAt": "2026-12-29T20:43:04Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -87,6 +87,23 @@
   ],
   "research": [
     {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source": "GitHub Security Lab",
+      "sourceUrl": "https://github.com/github/securitylab",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo.",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "dayOffset": 0,
+      "ecosystem": "windows",
+      "category": "webstack",
+      "topic": "research",
+      "cves": [],
+      "tags": [
+        "Windows",
+        "Webstack"
+      ]
+    },
+    {
       "title": "Abuse With RMMs: The Needle in a Haystack",
       "source": "Unit 42",
       "sourceUrl": "https://unit42.paloaltonetworks.com/",
@@ -129,174 +146,72 @@
       "topic": "research",
       "cves": [],
       "tags": []
-    },
-    {
-      "title": "Claude Opus 5.6 and Sonnet 5.6: An evaluation of code quality and security",
-      "source": "SonarSource",
-      "sourceUrl": "https://x.com/SonarSource",
-      "url": "https://www.sonarsource.com/blog/claude-opus-5-6-and-sonnet-5-6-evaluation/",
-      "summary": "Opus 5.6 and Sonnet 5.6 pass more tests than the versions they replace, and the code they write has fewer issues per line. Yet SonarQube still found about as many vulnerabilities in their output as before. We ran both models through the Java benchmark we use.",
-      "publishedAt": "2026-12-22T14:00:00Z",
-      "dayOffset": 7,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [],
-      "tags": []
-    },
-    {
-      "title": "Australia\u2019s Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
-      "source": "Qualys Research",
-      "sourceUrl": "https://blog.qualys.com/",
-      "url": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis",
-      "summary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian industries, including retail, hospitality, healthcare, financial services, logistics, technology, and government, highlighting the.",
-      "publishedAt": "2026-12-22T10:22:53Z",
-      "dayOffset": 7,
-      "ecosystem": "phishing",
-      "category": "phishing",
-      "topic": "phishing",
-      "cves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748",
-        "CVE-2026-145705"
-      ],
-      "tags": [
-        "Phishing",
-        "RCE"
-      ]
     }
   ],
   "vulns": [
     {
-      "cve": "CVE-2026-142748",
-      "title": "Microsoft .NET Framework Code Injection Vulnerability",
-      "ecosystem": "windows",
-      "category": "framework",
-      "severity": "high",
+      "cve": "CVE-2026-125615",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE",
+      "pocUrl": "https://github.com/Christbowel/movabletype2shell",
       "pocValidation": {
         "valid": true,
-        "score": 11,
+        "score": 9,
         "codeFiles": [
-          "CVE-2026-142748.py"
+          "exploit.py"
         ],
         "attackFiles": [
-          "CVE-2026-142748.py"
+          "exploit.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-142748"
+          "CVE-2026-125615",
+          "CVE-2026-139968"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "Qualys Research",
-      "researcherUrl": "https://blog.qualys.com/",
+      "researcher": "Christbowel",
+      "researcherUrl": "https://github.com/Christbowel",
       "pocWorks": "Yes",
       "difficulty": "easy",
-      "added": "1:02 PM CST",
-      "firstSeenAt": "2026-12-26T19:02:11Z",
+      "added": "4:13 AM CST",
+      "firstSeenAt": "2026-12-29T10:13:30Z",
       "language": "Python",
-      "summary": "Python proof-of-concept for a critical unauthenticated remote code execution vulnerability in classic ASP.NET on Microsoft.NET Framework.",
-      "technicalSummary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
-      "breakdown": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian.",
-      "whatBroke": "Python proof-of-concept for a critical unauthenticated remote code execution vulnerability in classic ASP.NET on Microsoft.NET Framework.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE\ncd CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "movabletype2shell: Movable Type unauthenticated RCE checker and exploit (+ CVE-2026-139968)",
+      "technicalSummary": "movabletype2shell: Movable Type unauthenticated RCE checker and exploit (+ CVE-2026-139968)",
+      "breakdown": "movabletype2shell: Movable Type unauthenticated RCE checker and exploit (+ CVE-2026-139968)",
+      "whatBroke": "movabletype2shell: Movable Type unauthenticated RCE checker and exploit (+ CVE-2026-139968)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Christbowel/movabletype2shell.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Christbowel/movabletype2shell\ncd movabletype2shell\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
-        "initial access through exposed .NET Framework",
+        "initial access through exposed Movable Type",
         "credential access from service context",
         "webshell or command execution follow-up",
-        "local privilege escalation after a foothold",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
-        "Framework",
+        "Cloud",
+        "Webstack",
         "RCE",
         "KEV"
       ],
       "confidence": 98,
       "weaponization": 99,
-      "dayOffset": 3,
+      "dayOffset": 0,
       "links": [
         [
           "GitHub",
-          "https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE"
-        ],
-        [
-          "Technical Paper",
-          "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis"
+          "https://github.com/Christbowel/movabletype2shell"
         ],
         [
           "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-123158",
-      "title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-      "ecosystem": "linux",
-      "category": "ssh",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/d0t0toxin/cve-2026-123158-poc",
-      "pocValidation": {
-        "valid": true,
-        "score": 12,
-        "codeFiles": [
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": true,
-        "cveRefs": [
-          "CVE-2026-123158"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "d0t0toxin",
-      "researcherUrl": "https://github.com/d0t0toxin",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "12:54 PM CST",
-      "firstSeenAt": "2026-12-28T18:54:52Z",
-      "language": "Python",
-      "summary": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
-      "technicalSummary": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
-      "breakdown": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
-      "whatBroke": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at d0t0toxin/cve-2026-123158-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/d0t0toxin/cve-2026-123158-poc\ncd cve-2026-123158-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed OpenSSH",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "SSH",
-        "Auth Bypass",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 1,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/d0t0toxin/cve-2026-123158-poc"
-        ],
-        [
-          "Vendor Advisory",
-          "https://www.openssh.org/releasenotes.html"
+          "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html"
         ]
       ]
     },
@@ -367,6 +282,72 @@
         [
           "Vendor Advisory",
           "https://support.apple.com/en-us/150281"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "title": "Six Apart Movable Type Code Injection Vulnerability",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Christbowel/movabletype2shell",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          "exploit.py"
+        ],
+        "attackFiles": [
+          "exploit.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-125615",
+          "CVE-2026-139968"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Christbowel",
+      "researcherUrl": "https://github.com/Christbowel",
+      "pocWorks": "Yes",
+      "difficulty": "easy",
+      "added": "4:13 AM CST",
+      "firstSeenAt": "2026-12-29T10:13:30Z",
+      "language": "Python",
+      "summary": "movabletype2shell: Movable Type unauthenticated RCE checker and exploit (CVE-2026-125615 + )",
+      "technicalSummary": "movabletype2shell: Movable Type unauthenticated RCE checker and exploit (CVE-2026-125615 + )",
+      "breakdown": "movabletype2shell: Movable Type unauthenticated RCE checker and exploit (CVE-2026-125615 + )",
+      "whatBroke": "movabletype2shell: Movable Type unauthenticated RCE checker and exploit (CVE-2026-125615 + )",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Christbowel/movabletype2shell.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Christbowel/movabletype2shell\ncd movabletype2shell\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed Movable Type",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Cloud",
+        "Webstack",
+        "RCE",
+        "KEV"
+      ],
+      "confidence": 98,
+      "weaponization": 80,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Christbowel/movabletype2shell"
+        ],
+        [
+          "Vendor Advisory",
+          "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
         ]
       ]
     },
@@ -445,6 +426,7 @@
         "valid": true,
         "score": 9,
         "codeFiles": [
+          "tools/app_win_probe.c",
           "tools/exp53362.c"
         ],
         "attackFiles": [],
@@ -462,10 +444,10 @@
       "added": "11:18 AM CST",
       "firstSeenAt": "2026-12-28T17:18:55Z",
       "language": "C",
-      "summary": "IPv6 fraggap heap OOB write -> sock_rmem_free arbitrary 32-bit add/sub -> full shell-domain KernelSU load (OnePlus PYB110, 6.18.21)",
-      "technicalSummary": "IPv6 fraggap heap OOB write -> sock_rmem_free arbitrary 32-bit add/sub -> full shell-domain KernelSU load (OnePlus PYB110, 6.18.21)",
-      "breakdown": "IPv6 fraggap heap OOB write -> sock_rmem_free arbitrary 32-bit add/sub -> full shell-domain KernelSU load (OnePlus PYB110, 6.18.21)",
-      "whatBroke": "IPv6 fraggap heap OOB write -> sock_rmem_free arbitrary 32-bit add/sub -> full shell-domain KernelSU load (OnePlus PYB110, 6.18.21)",
+      "summary": "IPv6 fraggap heap OOB write -> sock_rmem_free arbitrary 32-bit add/sub -> full shell-domain KernelSU load",
+      "technicalSummary": "IPv6 fraggap heap OOB write -> sock_rmem_free arbitrary 32-bit add/sub -> full shell-domain KernelSU load",
+      "breakdown": "IPv6 fraggap heap OOB write -> sock_rmem_free arbitrary 32-bit add/sub -> full shell-domain KernelSU load",
+      "whatBroke": "IPv6 fraggap heap OOB write -> sock_rmem_free arbitrary 32-bit add/sub -> full shell-domain KernelSU load",
       "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at AwesomeHyper/CVE-2026-53362.",
       "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/AwesomeHyper/CVE-2026-53362\ncd CVE-2026-53362\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
@@ -495,130 +477,74 @@
       ]
     },
     {
-      "cve": "CVE-2026-146294",
-      "title": "Linux kernel LPE (CVE-2026-146294): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts.",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "scripts/build-kernel.sh",
-          "scripts/run-poc.sh",
-          "src/perf_init_mod.c",
-          "src/perf_lpe.c",
-          "src/rootshell.c"
-        ],
-        "attackFiles": [
-          "scripts/run-poc.sh",
-          "src/perf_lpe.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-146294"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "tsalulsatou",
-      "researcherUrl": "https://github.com/tsalulsatou",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "12:20 AM CST",
-      "firstSeenAt": "2026-12-26T06:20:36Z",
-      "language": "C",
-      "summary": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
-      "technicalSummary": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
-      "breakdown": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
-      "whatBroke": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF\ncd CVE-2026-146294-PoC-perf-remove-on-exec-UAF\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Local LPE"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/11c77d21cc5b1822ab70b40f0a88535364141541"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-126983",
-      "title": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a.",
-      "ecosystem": "windows",
-      "category": "exchange",
+      "cve": "CVE-2026-161211",
+      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "ecosystem": "cloud",
+      "category": "webstack",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/dinosn/CVE-2026-126983",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-161211",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "poc.py"
+          "exploit/exploit.py",
+          "lab/model.py",
+          "lab/service.py",
+          "poc/exploit.py",
+          "poc/poc.py",
+          "run-lab.sh"
         ],
         "attackFiles": [
-          "poc.py"
+          "exploit/exploit.py",
+          "poc/exploit.py",
+          "poc/poc.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-126983"
+          "CVE-2026-161211"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "dinosn",
-      "researcherUrl": "https://github.com/dinosn",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "9:31 AM CST",
-      "firstSeenAt": "2026-12-24T15:31:23Z",
+      "added": "5:04 PM CST",
+      "firstSeenAt": "2026-12-28T23:04:54Z",
       "language": "Python",
-      "summary": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a multichannel session bind and forges a signed CREATE+WRITE. Validated on Windows 11 24H2 / Server 2022 / 2025..",
-      "technicalSummary": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a multichannel session bind and forges a signed CREATE+WRITE. Validated on Windows 11 24H2 / Server 2022 / 2025..",
-      "breakdown": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a multichannel session bind and forges a signed CREATE+WRITE. Validated on Windows 11 24H2 / Server 2022 / 2025..",
-      "whatBroke": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a multichannel session bind and forges a signed CREATE+WRITE. Validated on Windows 11 24H2 / Server 2022 / 2025..",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dinosn/CVE-2026-126983.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dinosn/CVE-2026-126983\ncd CVE-2026-126983\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+      "technicalSummary": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+      "breakdown": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+      "whatBroke": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-161211.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-161211\ncd CVE-2026-161211\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
-        "initial access through exposed the affected product",
+        "initial access through exposed Nu.Validator",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Windows",
-        "Exchange",
-        "Session Theft"
+        "Cloud",
+        "Webstack",
+        "RCE",
+        "KEV"
       ],
       "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 5,
+      "weaponization": 75,
+      "dayOffset": 1,
       "links": [
         [
           "GitHub",
-          "https://github.com/dinosn/CVE-2026-126983"
+          "https://github.com/googlesky/CVE-2026-161211"
         ],
         [
           "Vendor Advisory",
-          "https://access.redhat.com/errata/RHSA-2026:119884"
+          "https://github.com/validator/validator/releases/tag/26.12.22"
         ]
       ]
     },
@@ -687,70 +613,63 @@
       ]
     },
     {
-      "cve": "CVE-2026-143204",
-      "title": "(Linux TCP ehash/lhash2 UAF) \u2014 Pixel 4 XL (coral) Android 13 / 4.14.276 temporary root exploit + su helper",
-      "ecosystem": "android",
-      "category": "mobile",
-      "severity": "high",
+      "cve": "CVE-2026-126983",
+      "title": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a.",
+      "ecosystem": "windows",
+      "category": "exchange",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/xkou/Pixel4XL-CVE143204",
+      "pocUrl": "https://github.com/dinosn/CVE-2026-126983",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 11,
         "codeFiles": [
-          "exploit.c",
-          "parse_kallsyms.py",
-          "perf_collect.c",
-          "perf_regs2.c",
-          "run.sh",
-          "solve_slide.py",
-          "trigger.c"
+          "poc.py"
         ],
         "attackFiles": [
-          "exploit.c",
-          "trigger.c"
+          "poc.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-143204"
+          "CVE-2026-126983"
         ],
-        "language": "C"
+        "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "xkou",
-      "researcherUrl": "https://github.com/xkou",
+      "researcher": "dinosn",
+      "researcherUrl": "https://github.com/dinosn",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "11:19 PM CST",
-      "firstSeenAt": "2026-12-28T05:19:44Z",
-      "language": "C",
-      "summary": "(Linux TCP ehash/lhash2 UAF) \u2014 Pixel 4 XL (coral) Android 13 / 4.14.276 temporary root exploit + su helper",
-      "technicalSummary": "(Linux TCP ehash/lhash2 UAF) \u2014 Pixel 4 XL (coral) Android 13 / 4.14.276 temporary root exploit + su helper",
-      "breakdown": "(Linux TCP ehash/lhash2 UAF) \u2014 Pixel 4 XL (coral) Android 13 / 4.14.276 temporary root exploit + su helper",
-      "whatBroke": "(Linux TCP ehash/lhash2 UAF) \u2014 Pixel 4 XL (coral) Android 13 / 4.14.276 temporary root exploit + su helper",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at xkou/Pixel4XL-CVE143204.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/xkou/Pixel4XL-CVE143204\ncd Pixel4XL-CVE143204\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "9:31 AM CST",
+      "firstSeenAt": "2026-12-24T15:31:23Z",
+      "language": "Python",
+      "summary": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a multichannel session bind and forges a signed CREATE+WRITE. Validated on Windows 11 24H2 / Server 2022 / 2025..",
+      "technicalSummary": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a multichannel session bind and forges a signed CREATE+WRITE. Validated on Windows 11 24H2 / Server 2022 / 2025..",
+      "breakdown": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a multichannel session bind and forges a signed CREATE+WRITE. Validated on Windows 11 24H2 / Server 2022 / 2025..",
+      "whatBroke": "/ ADV260003: on-path MITM PoC for SMB 3.1.1 AES-128-GMAC signing nonce reuse \u2014 recovers the GHASH key from a multichannel session bind and forges a signed CREATE+WRITE. Validated on Windows 11 24H2 / Server 2022 / 2025..",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at dinosn/CVE-2026-126983.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/dinosn/CVE-2026-126983\ncd CVE-2026-126983\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Android",
-        "Mobile",
-        "Memory Corruption"
+        "Windows",
+        "Exchange",
+        "Session Theft"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 2,
+      "dayOffset": 5,
       "links": [
         [
           "GitHub",
-          "https://github.com/xkou/Pixel4XL-CVE143204"
+          "https://github.com/dinosn/CVE-2026-126983"
         ],
         [
           "Vendor Advisory",
-          "https://git.kernel.org/stable/c/0b29f696c06a21f8bce84345d57ffbe82a11e11b"
+          "https://access.redhat.com/errata/RHSA-2026:119884"
         ]
       ]
     },
@@ -813,6 +732,73 @@
         [
           "Vendor Advisory",
           "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-146294",
+      "title": "Linux kernel LPE (CVE-2026-146294): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts.",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "scripts/build-kernel.sh",
+          "scripts/run-poc.sh",
+          "src/perf_init_mod.c",
+          "src/perf_lpe.c",
+          "src/rootshell.c"
+        ],
+        "attackFiles": [
+          "scripts/run-poc.sh",
+          "src/perf_lpe.c"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-146294"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "tsalulsatou",
+      "researcherUrl": "https://github.com/tsalulsatou",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "12:20 AM CST",
+      "firstSeenAt": "2026-12-26T06:20:36Z",
+      "language": "C",
+      "summary": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
+      "technicalSummary": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
+      "breakdown": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
+      "whatBroke": "Linux kernel LPE (): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts and recorded run",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF\ncd CVE-2026-146294-PoC-perf-remove-on-exec-UAF\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local LPE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 3,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/11c77d21cc5b1822ab70b40f0a88535364141541"
         ]
       ]
     },
@@ -1010,10 +996,6 @@
         [
           "GitHub",
           "https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/173914501b97236d7ea7dc2af7f30feddd4e1436"
         ]
       ]
     },
@@ -1072,78 +1054,137 @@
         [
           "GitHub",
           "https://github.com/FuckYourAndroid/CVE-2026-143210"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/40dcabded2b48671af9276dd5372d8bfb401e339"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-155801",
-      "title": "and CVE-2026-155802 PoC: GNU Emacs arbitrary code execution exploit",
+      "cve": "CVE-2026-160591",
+      "title": "Vim < 9.2.1608 modeline key-code injection \u2014 PoC/exploit, bilingual docs and Docker lab |.",
       "ecosystem": "cloud",
-      "category": "webstack",
+      "category": "kubernetes",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/banshpalharsh/emacs-ses-etags-rce-poc",
+      "pocUrl": "https://github.com/YuzuSa1t/CVE-2026-160591-vim",
       "pocValidation": {
         "valid": true,
-        "score": 9,
+        "score": 11,
         "codeFiles": [
-          "CVE-2026-155801-ses/check.sh",
-          "CVE-2026-155802-etags-regen/check.sh",
-          "CVE-2026-155802-etags-regen/make_repo.sh"
+          "docker-compose.yml",
+          "exploit.py",
+          "scripts/build.sh"
         ],
         "attackFiles": [
-          "CVE-2026-155801-ses/check.sh",
-          "CVE-2026-155802-etags-regen/check.sh"
+          "exploit.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-155801",
-          "CVE-2026-155802"
+          "CVE-2026-160591"
         ],
-        "language": "Shell"
+        "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "banshpalharsh",
-      "researcherUrl": "https://github.com/banshpalharsh",
+      "researcher": "YuzuSa1t",
+      "researcherUrl": "https://github.com/YuzuSa1t",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "3:22 AM CST",
-      "firstSeenAt": "2026-12-29T09:22:48Z",
-      "language": "Shell",
-      "summary": "and CVE-2026-155802 PoC: GNU Emacs arbitrary code execution exploit",
-      "technicalSummary": "and CVE-2026-155802 PoC: GNU Emacs arbitrary code execution exploit",
-      "breakdown": "and CVE-2026-155802 PoC: GNU Emacs arbitrary code execution exploit",
-      "whatBroke": "and CVE-2026-155802 PoC: GNU Emacs arbitrary code execution exploit",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at banshpalharsh/emacs-ses-etags-rce-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/banshpalharsh/emacs-ses-etags-rce-poc\ncd emacs-ses-etags-rce-poc\nbash <script>.sh https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "5:52 AM CST",
+      "firstSeenAt": "2026-12-28T11:52:45Z",
+      "language": "Python",
+      "summary": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the.",
+      "technicalSummary": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the.",
+      "breakdown": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the.",
+      "whatBroke": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at YuzuSa1t/CVE-2026-160591-vim.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/YuzuSa1t/CVE-2026-160591-vim\ncd CVE-2026-160591-vim\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "credential access from service context",
         "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
         "Cloud",
-        "Webstack",
+        "Kubernetes",
         "RCE"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 0,
+      "dayOffset": 1,
       "links": [
         [
           "GitHub",
-          "https://github.com/banshpalharsh/emacs-ses-etags-rce-poc"
+          "https://github.com/YuzuSa1t/CVE-2026-160591-vim"
         ],
         [
           "Vendor Advisory",
-          "https://access.redhat.com/security/cve/CVE-2026-155801"
+          "https://github.com/vim/vim/commit/d94aed75ce6b32b93d5f76e8a748ae1fd93ef268"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-159153",
+      "title": "Platypush <= 1.4.1 unauthenticated path traversal to RCE. PoC, local Docker lab (vulnerable and patched.",
+      "ecosystem": "web",
+      "category": "kubernetes",
+      "severity": "medium",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Keller-EC/CVE-2026-159153",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "CVE-2026-159153.py",
+          "config/config.yaml",
+          "docker-compose.yml",
+          "lab/seed_user.py"
+        ],
+        "attackFiles": [
+          "CVE-2026-159153.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-159153"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Keller-EC",
+      "researcherUrl": "https://github.com/Keller-EC",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "1:43 PM CST",
+      "firstSeenAt": "2026-12-28T19:43:25Z",
+      "language": "Python",
+      "summary": "Platypush <= 1.4.1 unauthenticated path traversal to RCE. PoC, local Docker lab (vulnerable and patched versions), and tests. FOR AUTHORIZED TESTING ONLY!",
+      "technicalSummary": "Platypush <= 1.4.1 unauthenticated path traversal to RCE. PoC, local Docker lab (vulnerable and patched versions), and tests. FOR AUTHORIZED TESTING ONLY!",
+      "breakdown": "Platypush <= 1.4.1 unauthenticated path traversal to RCE. PoC, local Docker lab (vulnerable and patched versions), and tests. FOR AUTHORIZED TESTING ONLY!",
+      "whatBroke": "Platypush <= 1.4.1 unauthenticated path traversal to RCE. PoC, local Docker lab (vulnerable and patched versions), and tests. FOR AUTHORIZED TESTING ONLY!",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Keller-EC/CVE-2026-159153.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Keller-EC/CVE-2026-159153\ncd CVE-2026-159153\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Kubernetes",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Keller-EC/CVE-2026-159153"
+        ],
+        [
+          "Vendor Advisory",
+          "https://cwasecurity.com/research/platypush-ghsa-8722-g7jc-8v8r/"
         ]
       ]
     },
@@ -1204,50 +1245,53 @@
         [
           "GitHub",
           "https://github.com/shanon00/CVE-2026-114938-poc"
-        ],
-        [
-          "Vendor Advisory",
-          "https://www.oracle.com/security-alerts/cspunov2026.html"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-33439",
-      "title": "A proof-of-concept exploit for CVE-2026-33439, an unauthenticated RCE vulnerability in OpenAM",
-      "ecosystem": "web",
+      "cve": "CVE-2026-160087",
+      "title": "authentik auth bypass (CVE-2026-160087, CRITICAL): federated JWT username matching. Differential: vuln takes.",
+      "ecosystem": "cloud",
       "category": "webstack",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/waelswaid/CVE-2026-33439",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-160087",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "exploit.py"
+          "exploit/exploit.py",
+          "lab/model.py",
+          "lab/service.py",
+          "poc/exploit.py",
+          "poc/poc.py",
+          "run-lab.sh"
         ],
         "attackFiles": [
-          "exploit.py"
+          "exploit/exploit.py",
+          "poc/exploit.py",
+          "poc/poc.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-33439"
+          "CVE-2026-160087"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "waelswaid",
-      "researcherUrl": "https://github.com/waelswaid",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
       "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "3:10 AM CST",
-      "firstSeenAt": "2026-12-25T09:10:42Z",
+      "difficulty": "moderate",
+      "added": "11:04 PM CST",
+      "firstSeenAt": "2026-12-26T05:04:12Z",
       "language": "Python",
-      "summary": "A proof-of-concept exploit for an unauthenticated RCE vulnerability in OpenAM",
-      "technicalSummary": "A proof-of-concept exploit for an unauthenticated RCE vulnerability in OpenAM",
-      "breakdown": "A proof-of-concept exploit for an unauthenticated RCE vulnerability in OpenAM",
-      "whatBroke": "A proof-of-concept exploit for an unauthenticated RCE vulnerability in OpenAM",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at waelswaid/CVE-2026-33439.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/waelswaid/CVE-2026-33439\ncd CVE-2026-33439\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "authentik auth bypass (CRITICAL): federated JWT username matching. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit.",
+      "technicalSummary": "authentik auth bypass (CRITICAL): federated JWT username matching. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit.",
+      "breakdown": "authentik auth bypass (CRITICAL): federated JWT username matching. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit.",
+      "whatBroke": "authentik auth bypass (CRITICAL): federated JWT username matching. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-160087.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-160087\ncd CVE-2026-160087\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "credential access from service context",
@@ -1257,83 +1301,21 @@
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Web",
-        "Webstack",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 80,
-      "dayOffset": 4,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/waelswaid/CVE-2026-33439"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-2cqq-rpvq-g5qj"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-155101",
-      "title": "MongoDB Ops Manager password reset",
-      "ecosystem": "cloud",
-      "category": "webstack",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/gagaltotal/CVE-2026-155101-poc",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "CVE-2026-155101.py"
-        ],
-        "attackFiles": [
-          "CVE-2026-155101.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-155101"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "gagaltotal",
-      "researcherUrl": "https://github.com/gagaltotal",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "4:32 AM CST",
-      "firstSeenAt": "2026-12-25T10:32:51Z",
-      "language": "Python",
-      "summary": "MongoDB Ops Manager password reset",
-      "technicalSummary": "MongoDB Ops Manager password reset",
-      "breakdown": "MongoDB Ops Manager password reset",
-      "whatBroke": "MongoDB Ops Manager password reset",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at gagaltotal/CVE-2026-155101-poc.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/gagaltotal/CVE-2026-155101-poc\ncd CVE-2026-155101-poc\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
         "Cloud",
         "Webstack",
-        "Exploit"
+        "Auth Bypass"
       ],
       "confidence": 98,
-      "weaponization": 80,
+      "weaponization": 73,
       "dayOffset": 4,
       "links": [
         [
           "GitHub",
-          "https://github.com/gagaltotal/CVE-2026-155101-poc"
+          "https://github.com/googlesky/CVE-2026-160087"
         ],
         [
           "Vendor Advisory",
-          "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
+          "https://github.com/goauthentik/authentik/blob/version/2026.5.8/authentik/providers/oauth2/views/token.py#L577-L605"
         ]
       ]
     }
