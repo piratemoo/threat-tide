@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:12:49Z",
+  "updatedAt": "2026-12-30T20:09:54Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -127,20 +127,6 @@
       "summary": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
       "publishedAt": "2026-12-28T00:00:00Z",
       "dayOffset": 3,
-      "ecosystem": "research",
-      "category": "research",
-      "topic": "research",
-      "cves": [],
-      "tags": []
-    },
-    {
-      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-      "source": "Kaspersky GReAT",
-      "sourceUrl": "https://securelist.com/",
-      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
-      "summary": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-      "publishedAt": "2026-12-24T08:00:08Z",
-      "dayOffset": 6,
       "ecosystem": "research",
       "category": "research",
       "topic": "research",
@@ -281,72 +267,74 @@
       ]
     },
     {
-      "cve": "CVE-2026-145459",
-      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "ecosystem": "ios",
-      "category": "mobile",
-      "severity": "high",
+      "cve": "CVE-2026-161211",
+      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "ecosystem": "cloud",
+      "category": "webstack",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/acheong08/CVE-2026-145459",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-161211",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "artifacts/ba2_trigger.py",
-          "artifacts/build_acol2721.py",
-          "artifacts/gen_payload.py",
-          "artifacts/probe.c",
-          "artifacts/run_acol2721.py",
-          "media/demo.sh"
+          "exploit/exploit.py",
+          "lab/model.py",
+          "lab/service.py",
+          "poc/exploit.py",
+          "poc/poc.py",
+          "run-lab.sh"
         ],
         "attackFiles": [
-          "artifacts/ba2_trigger.py",
-          "artifacts/gen_payload.py"
+          "exploit/exploit.py",
+          "poc/exploit.py",
+          "poc/poc.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-145459"
+          "CVE-2026-161211"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "acheong08",
-      "researcherUrl": "https://github.com/acheong08",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "3:12 AM CST",
-      "firstSeenAt": "2026-12-30T09:12:49Z",
+      "added": "5:04 PM CST",
+      "firstSeenAt": "2026-12-28T23:04:54Z",
       "language": "Python",
-      "summary": "Research dump on trying to reproduce",
-      "technicalSummary": "Research dump on trying to reproduce",
-      "breakdown": "Research dump on trying to reproduce",
-      "whatBroke": "Research dump on trying to reproduce",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at acheong08/CVE-2026-145459.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/acheong08/CVE-2026-145459\ncd CVE-2026-145459\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+      "technicalSummary": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+      "breakdown": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+      "whatBroke": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-161211.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-161211\ncd CVE-2026-161211\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
-        "initial access through exposed iOS and iPadOS",
+        "initial access through exposed Nu.Validator",
         "credential access from service context",
         "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "iOS",
-        "Mobile",
+        "Cloud",
+        "Webstack",
         "RCE",
         "KEV"
       ],
       "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 0,
+      "weaponization": 78,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/acheong08/CVE-2026-145459"
+          "https://github.com/googlesky/CVE-2026-161211"
         ],
         [
           "Vendor Advisory",
-          "https://support.apple.com/en-us/150281"
+          "https://github.com/validator/validator/releases/tag/26.12.22"
         ]
       ]
     },
@@ -542,121 +530,43 @@
       ]
     },
     {
-      "cve": "CVE-2026-161211",
-      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-      "ecosystem": "cloud",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/googlesky/CVE-2026-161211",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "exploit/exploit.py",
-          "lab/model.py",
-          "lab/service.py",
-          "poc/exploit.py",
-          "poc/poc.py",
-          "run-lab.sh"
-        ],
-        "attackFiles": [
-          "exploit/exploit.py",
-          "poc/exploit.py",
-          "poc/poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-161211"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "googlesky",
-      "researcherUrl": "https://github.com/googlesky",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:04 PM CST",
-      "firstSeenAt": "2026-12-28T23:04:54Z",
-      "language": "Python",
-      "summary": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
-      "technicalSummary": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
-      "breakdown": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
-      "whatBroke": "nu.validator RCE (CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-161211.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-161211\ncd CVE-2026-161211\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed Nu.Validator",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "Webstack",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 75,
-      "dayOffset": 2,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/googlesky/CVE-2026-161211"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/validator/validator/releases/tag/26.12.22"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-160651",
-      "title": "sshpiper auth bypass (CVE-2026-160651, CRITICAL): TestPassword returns true without htpasswd. Differential:.",
-      "ecosystem": "cloud",
+      "cve": "CVE-2026-160577",
+      "title": "path traversal in Lektor child slug artifact name leading to arbitrary file write and Jinja template RCE..",
+      "ecosystem": "web",
       "category": "kubernetes",
-      "severity": "critical",
+      "severity": "medium",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/googlesky/CVE-2026-160651",
+      "pocUrl": "https://github.com/zapstiko/CVE-2026-160577",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "exploit/exploit.py",
-          "lab/model.py",
-          "lab/service.py",
-          "poc/exploit.py",
-          "poc/poc.py",
-          "run-lab.sh"
+          "exploit.py",
+          "lab/docker-compose.yml"
         ],
         "attackFiles": [
-          "exploit/exploit.py",
-          "poc/exploit.py",
-          "poc/poc.py"
+          "exploit.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-160651"
+          "CVE-2026-160577"
         ],
         "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "googlesky",
-      "researcherUrl": "https://github.com/googlesky",
+      "researcher": "zapstiko",
+      "researcherUrl": "https://github.com/zapstiko",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "11:04 PM CST",
-      "firstSeenAt": "2026-12-28T05:04:44Z",
+      "added": "8:41 AM CST",
+      "firstSeenAt": "2026-12-27T14:41:00Z",
       "language": "Python",
-      "summary": "sshpiper auth bypass (CRITICAL): TestPassword returns true without htpasswd. Differential: vuln accepts any password, fixed rejects. Includes lab, PoC, exploit.",
-      "technicalSummary": "sshpiper auth bypass (CRITICAL): TestPassword returns true without htpasswd. Differential: vuln accepts any password, fixed rejects. Includes lab, PoC, exploit.",
-      "breakdown": "sshpiper auth bypass (CRITICAL): TestPassword returns true without htpasswd. Differential: vuln accepts any password, fixed rejects. Includes lab, PoC, exploit.",
-      "whatBroke": "sshpiper auth bypass (CRITICAL): TestPassword returns true without htpasswd. Differential: vuln accepts any password, fixed rejects. Includes lab, PoC, exploit.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-160651.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-160651\ncd CVE-2026-160651\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "summary": "path traversal in Lektor child slug artifact name leading to arbitrary file write and Jinja template RCE. Working exploit + self-contained Docker lab (Lektor 3.4.0b15 and 3.3.14). For authorized testing only.",
+      "technicalSummary": "path traversal in Lektor child slug artifact name leading to arbitrary file write and Jinja template RCE. Working exploit + self-contained Docker lab (Lektor 3.4.0b15 and 3.3.14). For authorized testing only.",
+      "breakdown": "path traversal in Lektor child slug artifact name leading to arbitrary file write and Jinja template RCE. Working exploit + self-contained Docker lab (Lektor 3.4.0b15 and 3.3.14). For authorized testing only.",
+      "whatBroke": "path traversal in Lektor child slug artifact name leading to arbitrary file write and Jinja template RCE. Working exploit + self-contained Docker lab (Lektor 3.4.0b15 and 3.3.14). For authorized testing only.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at zapstiko/CVE-2026-160577.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/zapstiko/CVE-2026-160577\ncd CVE-2026-160577\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "credential access from service context",
@@ -665,9 +575,9 @@
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Cloud",
+        "Web",
         "Kubernetes",
-        "Auth Bypass"
+        "RCE"
       ],
       "confidence": 98,
       "weaponization": 74,
@@ -675,73 +585,78 @@
       "links": [
         [
           "GitHub",
-          "https://github.com/googlesky/CVE-2026-160651"
+          "https://github.com/zapstiko/CVE-2026-160577"
         ],
         [
           "Vendor Advisory",
-          "https://github.com/tg123/sshpiper/blob/v1.6.3/plugin/kubernetes/skel.go#L156-L177"
+          "https://github.com/lektor/lektor/blob/v3.3.14/lektor/build_programs.py#L164-L176"
         ]
       ]
     },
     {
-      "cve": "CVE-2026-145930",
-      "title": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
+      "cve": "CVE-2026-84255",
+      "title": "\u2014 WordPress PrivateContent (Free < 1.6.0, Pro 7.0-9.3.9) unauthenticated account takeover PoC with admin.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/Luscious8/-CVE-2026-145930",
+      "pocUrl": "https://github.com/Mushr00w/CVE-2026-84255",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "CVE-2026-145930.cpp"
+          "CVE-2026-84255.py",
+          "Dork.js",
+          "Rainbow.php",
+          "RainbowLite.php",
+          "RainbowMini.php",
+          "RainbowUploader.php"
         ],
         "attackFiles": [
-          "CVE-2026-145930.cpp"
+          "CVE-2026-84255.py"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-145930"
+          "CVE-2026-84255"
         ],
-        "language": "C++"
+        "language": "Python"
       },
       "reliability": "reliable exploit",
-      "researcher": "Luscious8",
-      "researcherUrl": "https://github.com/Luscious8",
+      "researcher": "Mushr00w",
+      "researcherUrl": "https://github.com/Mushr00w",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "10:43 AM CST",
-      "firstSeenAt": "2026-12-26T16:43:26Z",
-      "language": "C++",
-      "summary": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
-      "technicalSummary": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
-      "breakdown": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
-      "whatBroke": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Luscious8/-CVE-2026-145930.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Luscious8/-CVE-2026-145930\ncd -CVE-2026-145930\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "3:51 PM CST",
+      "firstSeenAt": "2026-12-28T21:51:24Z",
+      "language": "Python",
+      "summary": "\u2014 WordPress PrivateContent (Free < 1.6.0, Pro 7.0-9.3.9) unauthenticated account takeover PoC with admin creation and shell upload",
+      "technicalSummary": "\u2014 WordPress PrivateContent (Free < 1.6.0, Pro 7.0-9.3.9) unauthenticated account takeover PoC with admin creation and shell upload",
+      "breakdown": "\u2014 WordPress PrivateContent (Free < 1.6.0, Pro 7.0-9.3.9) unauthenticated account takeover PoC with admin creation and shell upload",
+      "whatBroke": "\u2014 WordPress PrivateContent (Free < 1.6.0, Pro 7.0-9.3.9) unauthenticated account takeover PoC with admin creation and shell upload",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Mushr00w/CVE-2026-84255.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Mushr00w/CVE-2026-84255\ncd CVE-2026-84255\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
+        "internal pivot from an internet-facing control point",
         "lateral movement if secrets or management access are recovered"
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Linux",
-        "Kernel",
-        "Local LPE"
+        "Web",
+        "Webstack",
+        "Session Theft"
       ],
       "confidence": 98,
       "weaponization": 73,
-      "dayOffset": 4,
+      "dayOffset": 2,
       "links": [
         [
           "GitHub",
-          "https://github.com/Luscious8/-CVE-2026-145930"
+          "https://github.com/Mushr00w/CVE-2026-84255"
         ],
         [
           "Vendor Advisory",
-          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
+          "https://wpscan.com/vulnerability/6d45e49b-6ee0-4371-8de2-aa4c9f127058/"
         ]
       ]
     },
@@ -1076,129 +991,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-143210",
-      "title": "arm64 Linux kernel local privilege escalation",
-      "ecosystem": "linux",
-      "category": "kernel",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/FuckYourAndroid/CVE-2026-143210",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "uar_143210_lpe.c"
-        ],
-        "attackFiles": [
-          "uar_143210_lpe.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-143210"
-        ],
-        "language": "Makefile"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "FuckYourAndroid",
-      "researcherUrl": "https://github.com/FuckYourAndroid",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "3:12 AM CST",
-      "firstSeenAt": "2026-12-30T09:12:49Z",
-      "language": "Makefile",
-      "summary": "arm64 Linux kernel local privilege escalation",
-      "technicalSummary": "arm64 Linux kernel local privilege escalation",
-      "breakdown": "arm64 Linux kernel local privilege escalation",
-      "whatBroke": "arm64 Linux kernel local privilege escalation",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at FuckYourAndroid/CVE-2026-143210.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/FuckYourAndroid/CVE-2026-143210\ncd CVE-2026-143210\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Local LPE"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/FuckYourAndroid/CVE-2026-143210"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-160591",
-      "title": "Vim < 9.2.1608 modeline key-code injection \u2014 PoC/exploit, bilingual docs and Docker lab |.",
-      "ecosystem": "cloud",
-      "category": "kubernetes",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/YuzuSa1t/CVE-2026-160591-vim",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "docker-compose.yml",
-          "exploit.py",
-          "scripts/build.sh"
-        ],
-        "attackFiles": [
-          "exploit.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-160591"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "YuzuSa1t",
-      "researcherUrl": "https://github.com/YuzuSa1t",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "5:52 AM CST",
-      "firstSeenAt": "2026-12-28T11:52:45Z",
-      "language": "Python",
-      "summary": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the.",
-      "technicalSummary": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the.",
-      "breakdown": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the.",
-      "whatBroke": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at YuzuSa1t/CVE-2026-160591-vim.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/YuzuSa1t/CVE-2026-160591-vim\ncd CVE-2026-160591-vim\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Cloud",
-        "Kubernetes",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 2,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/YuzuSa1t/CVE-2026-160591-vim"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/vim/vim/commit/d94aed75ce6b32b93d5f76e8a748ae1fd93ef268"
-        ]
-      ]
-    },
-    {
       "cve": "CVE-2026-159153",
       "title": "Platypush <= 1.4.1 unauthenticated path traversal to RCE. PoC, local Docker lab (vulnerable and patched.",
       "ecosystem": "web",
@@ -1325,6 +1117,204 @@
         [
           "Vendor Advisory",
           "https://github.com/goauthentik/authentik/blob/version/2026.5.8/internal/outpost/proxyv2/application/mode_forward.go#L147-L151"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-160887",
+      "title": "Pangolin before 1.26.0: cross-resource auth bypass via verifyResourceSession cache keyed only by token.",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/googlesky/CVE-2026-160887",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "exploit/exploit.py",
+          "lab/model.js",
+          "lab/service.py",
+          "poc/exploit.py",
+          "poc/poc.py",
+          "run-lab.sh"
+        ],
+        "attackFiles": [
+          "exploit/exploit.py",
+          "poc/exploit.py",
+          "poc/poc.py"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-160887"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "googlesky",
+      "researcherUrl": "https://github.com/googlesky",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:03 AM CST",
+      "firstSeenAt": "2026-12-29T11:03:24Z",
+      "language": "Python",
+      "summary": "Pangolin before 1.26.0: cross-resource auth bypass via verifyResourceSession cache keyed only by token (CWE-287); differential lab proves bypass on vulnerable build and block on fixed build.",
+      "technicalSummary": "Pangolin before 1.26.0: cross-resource auth bypass via verifyResourceSession cache keyed only by token (CWE-287); differential lab proves bypass on vulnerable build and block on fixed build.",
+      "breakdown": "Pangolin before 1.26.0: cross-resource auth bypass via verifyResourceSession cache keyed only by token (CWE-287); differential lab proves bypass on vulnerable build and block on fixed build.",
+      "whatBroke": "Pangolin before 1.26.0: cross-resource auth bypass via verifyResourceSession cache keyed only by token (CWE-287); differential lab proves bypass on vulnerable build and block on fixed build.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-160887.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-160887\ncd CVE-2026-160887\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "Auth Bypass"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 1,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/googlesky/CVE-2026-160887"
+        ],
+        [
+          "Vendor Advisory",
+          "https://github.com/fosrl/pangolin/blob/1.25.0/server/routers/badger/verifySession.ts#L723-L735"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-114015",
+      "title": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy.",
+      "ecosystem": "ios",
+      "category": "mobile",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "scripts/rollback_udr.py",
+          "scripts/setup_udr.py",
+          "scripts/start_mitm.sh",
+          "scripts/stop_mitm.sh",
+          "scripts/unifi_common.py",
+          "scripts/verify.sh"
+        ],
+        "attackFiles": [
+          "scripts/verify.sh"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-114015"
+        ],
+        "language": "Python"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "stevenyu113228",
+      "researcherUrl": "https://github.com/stevenyu113228",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "3:34 AM CST",
+      "firstSeenAt": "2026-12-25T09:34:11Z",
+      "language": "Python",
+      "summary": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy --boringfail \u2014 no VPN, no proxy config on the target..",
+      "technicalSummary": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy --boringfail \u2014 no VPN, no proxy config on the target..",
+      "breakdown": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy --boringfail \u2014 no VPN, no proxy config on the target..",
+      "whatBroke": "Lab PoC: intercept one device's HTTPS via UniFi custom NAT (DNAT + hairpin MASQUERADE) and mitmproxy --boringfail \u2014 no VPN, no proxy config on the target..",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at stevenyu113228/cve-2026-114015-unifi-mitm.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm\ncd cve-2026-114015-unifi-mitm\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "iOS",
+        "Mobile",
+        "Exploit"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 5,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm"
+        ],
+        [
+          "Vendor Advisory",
+          "https://support.apple.com/en-us/150281"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-145930",
+      "title": "Proof-of-concept for Dirty Wrap (CVE-2026-145930), a Linux kTLS page-cache write bug. Overwrites the.",
+      "ecosystem": "linux",
+      "category": "webstack",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/K3ysTr0K3R/CVE-2026-145930",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "build_shellcode.sh",
+          "main.go",
+          "sc/sc.c",
+          "shell_code.go"
+        ],
+        "attackFiles": [
+          "shell_code.go"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-145930"
+        ],
+        "language": "Go"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "K3ysTr0K3R",
+      "researcherUrl": "https://github.com/K3ysTr0K3R",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "5:52 PM CST",
+      "firstSeenAt": "2026-12-28T23:52:59Z",
+      "language": "Go",
+      "summary": "Proof-of-concept for Dirty Wrap (), a Linux kTLS page-cache write bug. Overwrites the in-memory page cache of a SUID binary (e.g. /bin/su) to gain root \u2014 no disk writes. Research/education only.",
+      "technicalSummary": "Proof-of-concept for Dirty Wrap (), a Linux kTLS page-cache write bug. Overwrites the in-memory page cache of a SUID binary (e.g. /bin/su) to gain root \u2014 no disk writes. Research/education only.",
+      "breakdown": "Proof-of-concept for Dirty Wrap (), a Linux kTLS page-cache write bug. Overwrites the in-memory page cache of a SUID binary (e.g. /bin/su) to gain root \u2014 no disk writes. Research/education only.",
+      "whatBroke": "Proof-of-concept for Dirty Wrap (), a Linux kTLS page-cache write bug. Overwrites the in-memory page cache of a SUID binary (e.g. /bin/su) to gain root \u2014 no disk writes. Research/education only.",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at K3ysTr0K3R/CVE-2026-145930.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/K3ysTr0K3R/CVE-2026-145930\ncd CVE-2026-145930\ngo run . --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Webstack",
+        "Exploit"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 2,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/K3ysTr0K3R/CVE-2026-145930"
         ]
       ]
     }
