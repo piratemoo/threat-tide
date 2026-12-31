@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:14:38Z",
+  "updatedAt": "2026-12-31T20:29:03Z",
   "cadence": "3x daily",
   "proofPolicy": "verified working public pocs",
   "sources": [
@@ -87,6 +87,22 @@
   ],
   "research": [
     {
+      "title": "Qualys Leads the Inaugural Frost Radar\u2122 for Exposure Assessment and Prioritization",
+      "source": "Qualys Research",
+      "sourceUrl": "https://blog.qualys.com/",
+      "url": "https://blog.qualys.com/product-tech/2026/12/31/qualys-leads-the-inaugural-frost-radar-for-exposure-assessment-and-prioritization",
+      "summary": "Named a Visionary Leader with the highest Innovation score of 5.00 among all 21 vendors evaluated, as exposure management pairs prediction with proof Key Takeaways Qualys leads the Radar on Innovation. Frost & Sullivan named Qualys a Visionary Leader in the.",
+      "publishedAt": "2026-12-31T12:46:57Z",
+      "dayOffset": 0,
+      "ecosystem": "windows",
+      "category": "research",
+      "topic": "research",
+      "cves": [],
+      "tags": [
+        "Windows"
+      ]
+    },
+    {
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "source": "GitHub Security Lab",
       "sourceUrl": "https://github.com/github/securitylab",
@@ -135,71 +151,6 @@
     }
   ],
   "vulns": [
-    {
-      "cve": "CVE-2026-142748",
-      "title": "Microsoft .NET Framework Code Injection Vulnerability",
-      "ecosystem": "windows",
-      "category": "framework",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "CVE-2026-142748.py"
-        ],
-        "attackFiles": [
-          "CVE-2026-142748.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-142748"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "estebanzarate",
-      "researcherUrl": "https://github.com/estebanzarate",
-      "pocWorks": "Yes",
-      "difficulty": "easy",
-      "added": "1:02 PM CST",
-      "firstSeenAt": "2026-12-26T19:02:11Z",
-      "language": "Python",
-      "summary": "Python proof-of-concept for a critical unauthenticated remote code execution vulnerability in classic ASP.NET on Microsoft.NET Framework.",
-      "technicalSummary": "Python proof-of-concept for a critical unauthenticated remote code execution vulnerability in classic ASP.NET on Microsoft.NET Framework.",
-      "breakdown": "Python proof-of-concept for a critical unauthenticated remote code execution vulnerability in classic ASP.NET on Microsoft.NET Framework.",
-      "whatBroke": "Python proof-of-concept for a critical unauthenticated remote code execution vulnerability in classic ASP.NET on Microsoft.NET Framework.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE\ncd CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed .NET Framework",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "local privilege escalation after a foothold",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Windows",
-        "Framework",
-        "RCE",
-        "KEV"
-      ],
-      "confidence": 98,
-      "weaponization": 99,
-      "dayOffset": 5,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE"
-        ],
-        [
-          "Vendor Advisory",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
-        ]
-      ]
-    },
     {
       "cve": "CVE-2026-125615",
       "title": "Six Apart Movable Type OS Command Injection Vulnerability",
@@ -595,49 +546,42 @@
       ]
     },
     {
-      "cve": "CVE-2026-160639",
-      "title": "Skyhook Radar RCE (CVE-2026-160639, CRITICAL): kubeconfig exec plugin runs on operator machine..",
-      "ecosystem": "web",
+      "cve": "CVE-2026-160662",
+      "title": "(CVSS 8.6, CWE-78) \u2014 Atlantis 0.30.0 before 0.50.0 OS Command Injection via External Team Allowlist",
+      "ecosystem": "cloud",
       "category": "webstack",
       "severity": "critical",
       "proof": "working public poc",
-      "pocUrl": "https://github.com/googlesky/CVE-2026-160639",
+      "pocUrl": "https://github.com/superslop/CVE-2026-160662",
       "pocValidation": {
         "valid": true,
         "score": 11,
         "codeFiles": [
-          "exploit/exploit.py",
-          "lab/model.py",
-          "lab/service.py",
-          "poc/exploit.py",
-          "poc/poc.py",
-          "run-lab.sh"
+          "cve-2026-160662.java"
         ],
         "attackFiles": [
-          "exploit/exploit.py",
-          "poc/exploit.py",
-          "poc/poc.py"
+          "cve-2026-160662.java"
         ],
         "hasUsage": false,
         "cveRefs": [
-          "CVE-2026-160639"
+          "CVE-2026-160662"
         ],
-        "language": "Python"
+        "language": "Java"
       },
       "reliability": "reliable exploit",
-      "researcher": "googlesky",
-      "researcherUrl": "https://github.com/googlesky",
+      "researcher": "superslop",
+      "researcherUrl": "https://github.com/superslop",
       "pocWorks": "Yes",
       "difficulty": "moderate",
-      "added": "8:04 PM CST",
-      "firstSeenAt": "2026-12-28T02:04:18Z",
-      "language": "Python",
-      "summary": "Skyhook Radar RCE (CRITICAL): kubeconfig exec plugin runs on operator machine. Differential: vuln connects, fixed refuses. Includes lab, PoC, exploit.",
-      "technicalSummary": "Skyhook Radar RCE (CRITICAL): kubeconfig exec plugin runs on operator machine. Differential: vuln connects, fixed refuses. Includes lab, PoC, exploit.",
-      "breakdown": "Skyhook Radar RCE (CRITICAL): kubeconfig exec plugin runs on operator machine. Differential: vuln connects, fixed refuses. Includes lab, PoC, exploit.",
-      "whatBroke": "Skyhook Radar RCE (CRITICAL): kubeconfig exec plugin runs on operator machine. Differential: vuln connects, fixed refuses. Includes lab, PoC, exploit.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-160639.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-160639\ncd CVE-2026-160639\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "added": "9:29 PM CST",
+      "firstSeenAt": "2026-12-28T03:29:01Z",
+      "language": "Java",
+      "summary": "(CVSS 8.6, CWE-78) \u2014 Atlantis 0.30.0 before 0.50.0 OS Command Injection via External Team Allowlist",
+      "technicalSummary": "(CVSS 8.6, CWE-78) \u2014 Atlantis 0.30.0 before 0.50.0 OS Command Injection via External Team Allowlist",
+      "breakdown": "(CVSS 8.6, CWE-78) \u2014 Atlantis 0.30.0 before 0.50.0 OS Command Injection via External Team Allowlist",
+      "whatBroke": "(CVSS 8.6, CWE-78) \u2014 Atlantis 0.30.0 before 0.50.0 OS Command Injection via External Team Allowlist",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at superslop/CVE-2026-160662.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/superslop/CVE-2026-160662\ncd CVE-2026-160662\njava -jar <poc>.jar https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
       "chains": [
         "initial access through exposed the affected product",
         "credential access from service context",
@@ -647,21 +591,83 @@
       ],
       "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
       "tags": [
-        "Web",
+        "Cloud",
         "Webstack",
         "RCE"
       ],
       "confidence": 98,
-      "weaponization": 73,
+      "weaponization": 76,
       "dayOffset": 4,
       "links": [
         [
           "GitHub",
-          "https://github.com/googlesky/CVE-2026-160639"
+          "https://github.com/superslop/CVE-2026-160662"
         ],
         [
           "Vendor Advisory",
-          "https://github.com/skyhook-io/radar/blob/v1.21.4/internal/server/server.go#L5473-L5571"
+          "https://github.com/runatlantis/atlantis/blob/v0.49.0/server/core/runtime/external_team_allowlist_runner.go#L23-L25"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-161715",
+      "title": "arm64 Linux kernel local privilege escalation",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/FuckYourAndroid/CVE-2026-161715",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "uar_161715_lpe.c"
+        ],
+        "attackFiles": [
+          "uar_161715_lpe.c"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-161715"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "FuckYourAndroid",
+      "researcherUrl": "https://github.com/FuckYourAndroid",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "7:20 AM CST",
+      "firstSeenAt": "2026-12-31T13:20:36Z",
+      "language": "C",
+      "summary": "arm64 Linux kernel local privilege escalation",
+      "technicalSummary": "arm64 Linux kernel local privilege escalation",
+      "breakdown": "arm64 Linux kernel local privilege escalation",
+      "whatBroke": "arm64 Linux kernel local privilege escalation",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at FuckYourAndroid/CVE-2026-161715.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/FuckYourAndroid/CVE-2026-161715\ncd CVE-2026-161715\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local LPE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/FuckYourAndroid/CVE-2026-161715"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/041f42b4fad1e0c98f136e7ecae31cc89aad7647"
         ]
       ]
     },
@@ -733,6 +739,68 @@
       ]
     },
     {
+      "cve": "CVE-2026-145930",
+      "title": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "ecosystem": "linux",
+      "category": "kernel",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Luscious8/-CVE-2026-145930",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "CVE-2026-145930.cpp"
+        ],
+        "attackFiles": [
+          "CVE-2026-145930.cpp"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-145930"
+        ],
+        "language": "C++"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Luscious8",
+      "researcherUrl": "https://github.com/Luscious8",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:43 AM CST",
+      "firstSeenAt": "2026-12-26T16:43:26Z",
+      "language": "C++",
+      "summary": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "technicalSummary": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "breakdown": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "whatBroke": "Linux Kernel Security \u2022 Memory Corruption \u2022 Local Privilege Escalation*",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Luscious8/-CVE-2026-145930.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Luscious8/-CVE-2026-145930\ncd -CVE-2026-145930\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "local privilege escalation after a foothold",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Local LPE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 5,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Luscious8/-CVE-2026-145930"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988"
+        ]
+      ]
+    },
+    {
       "cve": "CVE-2026-146294",
       "title": "Linux kernel LPE (CVE-2026-146294): perf remove_on_exec owner-list UAF - exploit, reproducer build scripts.",
       "ecosystem": "linux",
@@ -796,67 +864,6 @@
         [
           "Vendor Advisory",
           "https://git.kernel.org/stable/c/11c77d21cc5b1822ab70b40f0a88535364141541"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-89791",
-      "title": "arm64 Android LPE",
-      "ecosystem": "android",
-      "category": "mobile",
-      "severity": "high",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/FuckYourAndroid/CVE-2026-89791",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "uar_89791_lpe.c"
-        ],
-        "attackFiles": [
-          "uar_89791_lpe.c"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-89791"
-        ],
-        "language": "C"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "FuckYourAndroid",
-      "researcherUrl": "https://github.com/FuckYourAndroid",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "3:14 AM CST",
-      "firstSeenAt": "2026-12-31T09:14:38Z",
-      "language": "C",
-      "summary": "arm64 Android LPE",
-      "technicalSummary": "arm64 Android LPE",
-      "breakdown": "arm64 Android LPE",
-      "whatBroke": "arm64 Android LPE",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at FuckYourAndroid/CVE-2026-89791.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/FuckYourAndroid/CVE-2026-89791\ncd CVE-2026-89791\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Android",
-        "Mobile",
-        "Local LPE"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 0,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/FuckYourAndroid/CVE-2026-89791"
-        ],
-        [
-          "Vendor Advisory",
-          "https://git.kernel.org/stable/c/0c739f54f1c77f3a4643160cd2e031b6c2f2aab6"
         ]
       ]
     },
@@ -1128,6 +1135,138 @@
       ]
     },
     {
+      "cve": "CVE-2026-160569",
+      "title": "(CVSS 8.7, CWE-502) \u2014 ESPnet before 202609.post2 RCE via Unsafe YAML Load of ParallelWaveGAN Config",
+      "ecosystem": "web",
+      "category": "webstack",
+      "severity": "critical",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/superslop/CVE-2026-160569",
+      "pocValidation": {
+        "valid": true,
+        "score": 11,
+        "codeFiles": [
+          "cve-2026-160569.php"
+        ],
+        "attackFiles": [
+          "cve-2026-160569.php"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-160569"
+        ],
+        "language": "PHP"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "superslop",
+      "researcherUrl": "https://github.com/superslop",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "11:30 AM CST",
+      "firstSeenAt": "2026-12-27T17:30:40Z",
+      "language": "PHP",
+      "summary": "(CVSS 8.7, CWE-502) \u2014 ESPnet before 202609.post2 RCE via Unsafe YAML Load of ParallelWaveGAN Config",
+      "technicalSummary": "(CVSS 8.7, CWE-502) \u2014 ESPnet before 202609.post2 RCE via Unsafe YAML Load of ParallelWaveGAN Config",
+      "breakdown": "(CVSS 8.7, CWE-502) \u2014 ESPnet before 202609.post2 RCE via Unsafe YAML Load of ParallelWaveGAN Config",
+      "whatBroke": "(CVSS 8.7, CWE-502) \u2014 ESPnet before 202609.post2 RCE via Unsafe YAML Load of ParallelWaveGAN Config",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at superslop/CVE-2026-160569.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/superslop/CVE-2026-160569\ncd CVE-2026-160569\n# use the repo README invocation against https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "credential access from service context",
+        "webshell or command execution follow-up",
+        "internal pivot from an internet-facing control point",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Web",
+        "Webstack",
+        "RCE"
+      ],
+      "confidence": 98,
+      "weaponization": 73,
+      "dayOffset": 4,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/superslop/CVE-2026-160569"
+        ],
+        [
+          "Vendor Advisory",
+          "https://github.com/espnet/espnet/blob/v.202609-patch2/espnet2/tts/utils/parallel_wavegan_pretrained_vocoder.py#L33-L38"
+        ]
+      ]
+    },
+    {
+      "cve": "CVE-2026-43499",
+      "title": "TEMPRoot (CVE-2026-43499 / Root My Galaxy payload port) for Samsung Galaxy S25 SM-S931B on S931BXXU1AYB4.",
+      "ecosystem": "android",
+      "category": "mobile",
+      "severity": "high",
+      "proof": "working public poc",
+      "pocUrl": "https://github.com/Sasni/s25-ayb4-temproot",
+      "pocValidation": {
+        "valid": true,
+        "score": 9,
+        "codeFiles": [
+          ".github/ISSUE_TEMPLATE/port_request.yml",
+          "scripts/run-ayb4.sh",
+          "src/fops.c",
+          "src/main.c",
+          "src/pipe.c",
+          "src/preload.c",
+          "src/root.c",
+          "src/slide.c"
+        ],
+        "attackFiles": [
+          "src/targets/a53x-A536EXXSNGZG3/payload.c"
+        ],
+        "hasUsage": false,
+        "cveRefs": [
+          "CVE-2026-43499"
+        ],
+        "language": "C"
+      },
+      "reliability": "reliable exploit",
+      "researcher": "Sasni",
+      "researcherUrl": "https://github.com/Sasni",
+      "pocWorks": "Yes",
+      "difficulty": "moderate",
+      "added": "10:48 AM CST",
+      "firstSeenAt": "2026-12-31T16:48:09Z",
+      "language": "C",
+      "summary": "TEMPRoot (/ Root My Galaxy payload port) for Samsung Galaxy S25 SM-S931B on S931BXXU1AYB4 (Android 15, One UI 7, kernel 6.6.30, locked bootloader)",
+      "technicalSummary": "TEMPRoot (/ Root My Galaxy payload port) for Samsung Galaxy S25 SM-S931B on S931BXXU1AYB4 (Android 15, One UI 7, kernel 6.6.30, locked bootloader)",
+      "breakdown": "TEMPRoot (/ Root My Galaxy payload port) for Samsung Galaxy S25 SM-S931B on S931BXXU1AYB4 (Android 15, One UI 7, kernel 6.6.30, locked bootloader)",
+      "whatBroke": "TEMPRoot (/ Root My Galaxy payload port) for Samsung Galaxy S25 SM-S931B on S931BXXU1AYB4 (Android 15, One UI 7, kernel 6.6.30, locked bootloader)",
+      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Sasni/s25-ayb4-temproot.",
+      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Sasni/s25-ayb4-temproot\ncd s25-ayb4-temproot\nmake\n./<compiled-poc> <authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
+      "chains": [
+        "initial access through exposed the affected product",
+        "lateral movement if secrets or management access are recovered"
+      ],
+      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
+      "tags": [
+        "Android",
+        "Mobile",
+        "Memory Corruption"
+      ],
+      "confidence": 98,
+      "weaponization": 74,
+      "dayOffset": 0,
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/Sasni/s25-ayb4-temproot"
+        ],
+        [
+          "Vendor Advisory",
+          "https://git.kernel.org/stable/c/3bfdc63936dd4773109b7b8c280c0f3b5ae7d349"
+        ]
+      ]
+    },
+    {
       "cve": "CVE-2026-53361",
       "title": "af_unix: Set gc_in_progress to true in unix_gc()",
       "ecosystem": "android",
@@ -1193,141 +1332,6 @@
         [
           "Vendor Advisory",
           "https://git.kernel.org/stable/c/0cfa78c050662784fc8e3ab26dbfd1dc632b2082"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-160086",
-      "title": "\u2014 authentik nginx forward-auth authentication bypass",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/Dannners/CVE-2026-160086_POC",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "poc.py"
-        ],
-        "attackFiles": [
-          "poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-160086"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "Dannners",
-      "researcherUrl": "https://github.com/Dannners",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "11:35 PM CST",
-      "firstSeenAt": "2026-12-27T05:35:22Z",
-      "language": "Python",
-      "summary": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send.",
-      "technicalSummary": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send.",
-      "breakdown": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send.",
-      "whatBroke": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at Dannners/CVE-2026-160086_POC.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/Dannners/CVE-2026-160086_POC\ncd CVE-2026-160086_POC\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "Auth Bypass"
-      ],
-      "confidence": 98,
-      "weaponization": 73,
-      "dayOffset": 5,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/Dannners/CVE-2026-160086_POC"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/goauthentik/authentik/blob/version/2026.5.8/internal/outpost/proxyv2/application/mode_forward.go#L147-L151"
-        ]
-      ]
-    },
-    {
-      "cve": "CVE-2026-160697",
-      "title": "Leed unauthenticated RCE (CVE-2026-160697, CRITICAL): installPlugin missing auth check. Differential: vuln.",
-      "ecosystem": "web",
-      "category": "webstack",
-      "severity": "critical",
-      "proof": "working public poc",
-      "pocUrl": "https://github.com/googlesky/CVE-2026-160697",
-      "pocValidation": {
-        "valid": true,
-        "score": 11,
-        "codeFiles": [
-          "exploit/exploit.py",
-          "lab/model.py",
-          "lab/service.py",
-          "poc/exploit.py",
-          "poc/poc.py",
-          "run-lab.sh"
-        ],
-        "attackFiles": [
-          "exploit/exploit.py",
-          "poc/exploit.py",
-          "poc/poc.py"
-        ],
-        "hasUsage": false,
-        "cveRefs": [
-          "CVE-2026-160697"
-        ],
-        "language": "Python"
-      },
-      "reliability": "reliable exploit",
-      "researcher": "googlesky",
-      "researcherUrl": "https://github.com/googlesky",
-      "pocWorks": "Yes",
-      "difficulty": "moderate",
-      "added": "2:05 AM CST",
-      "firstSeenAt": "2026-12-28T08:05:13Z",
-      "language": "Python",
-      "summary": "Leed unauthenticated RCE (CRITICAL): installPlugin missing auth check. Differential: vuln installs, fixed rejects. Includes lab, PoC, exploit.",
-      "technicalSummary": "Leed unauthenticated RCE (CRITICAL): installPlugin missing auth check. Differential: vuln installs, fixed rejects. Includes lab, PoC, exploit.",
-      "breakdown": "Leed unauthenticated RCE (CRITICAL): installPlugin missing auth check. Differential: vuln installs, fixed rejects. Includes lab, PoC, exploit.",
-      "whatBroke": "Leed unauthenticated RCE (CRITICAL): installPlugin missing auth check. Differential: vuln installs, fixed rejects. Includes lab, PoC, exploit.",
-      "reality": "Realistic when the affected product is exposed and unpatched. The updater only includes this because public tooling signal was found at googlesky/CVE-2026-160697.",
-      "exploitSyntax": "# authorized lab / owned targets only\ngit clone https://github.com/googlesky/CVE-2026-160697\ncd CVE-2026-160697\npython3 <script>.py --target https://<authorized-target>\n# confirm exact flags in the linked GitHub README before validation",
-      "chains": [
-        "initial access through exposed the affected product",
-        "credential access from service context",
-        "webshell or command execution follow-up",
-        "internal pivot from an internet-facing control point",
-        "lateral movement if secrets or management access are recovered"
-      ],
-      "weaponized": "Likely worth tracking because public tooling exists and recent source activity was observed.",
-      "tags": [
-        "Web",
-        "Webstack",
-        "RCE"
-      ],
-      "confidence": 98,
-      "weaponization": 74,
-      "dayOffset": 3,
-      "links": [
-        [
-          "GitHub",
-          "https://github.com/googlesky/CVE-2026-160697"
-        ],
-        [
-          "Vendor Advisory",
-          "https://github.com/LeedRSS/Leed/commit/2018afbb629d27d72eb4111da4475414f1806293"
         ]
       ]
     }
